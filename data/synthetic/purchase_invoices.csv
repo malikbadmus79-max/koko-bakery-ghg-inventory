@@ -1,0 +1,356 @@
+invoice_no,date,supplier,item,quantity,unit,amount_ngn
+INV1210,2025-08-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1129,2025-05-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1083,kg,2815800
+INV1189,2025-07-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1097,kg,2852200
+INV1080,2025-03-29,Mainland Bakery Supplies (fictional),Sugar (refined),1314,kg,1708200
+INV1013,2025-01-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",272,bags,20400000
+INV1113,2025-04-29,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1174,2025-06-30,Mainland Bakery Supplies (fictional),Bread bags (LDPE),181,kg,543000
+INV1081,2025-03-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1052,kg,2735200
+INV1213,2025-08-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1046,kg,2719600
+INV1177,2025-07-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1097,kg,2852200
+INV1238,2025-09-01,Mainland Bakery Supplies (fictional),Yeast (fresh),531,kg,1858500
+INV1008,2025-01-08,Mainland Bakery Supplies (fictional),Sugar (refined),1358,kg,1765400
+INV1171,2025-06-30,Mainland Bakery Supplies (fictional),Margarine (bakery),1016,kg,2641600
+INV1079,2025-03-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",263,bags,19725000
+INV1069,2025-03-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1052,kg,2735200
+INV1257,2025-09-22,Mainland Bakery Supplies (fictional),Salt,232,kg,92800
+INV1121,2025-05-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1261,2025-09-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1061,kg,2758600
+INV1243,2025-09-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1061,kg,2758600
+INV1259,2025-09-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",265,bags,19875000
+INV1016,2025-01-15,Mainland Bakery Supplies (fictional),Yeast (fresh),543,kg,1900500
+INV1215,2025-08-08,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1128,2025-05-15,Mainland Bakery Supplies (fictional),Sugar (refined),1354,kg,1760200
+INV1184,2025-07-08,Mainland Bakery Supplies (fictional),Yeast (fresh),548,kg,1918000
+INV1280,2025-10-15,Mainland Bakery Supplies (fictional),Yeast (fresh),540,kg,1890000
+INV1212,2025-08-08,Mainland Bakery Supplies (fictional),Sugar (refined),1308,kg,1700400
+INV1194,2025-07-22,Mainland Bakery Supplies (fictional),Sugar (refined),1371,kg,1782300
+INV1162,2025-06-16,Mainland Bakery Supplies (fictional),Bread bags (LDPE),181,kg,543000
+INV1076,2025-03-22,Mainland Bakery Supplies (fictional),Yeast (fresh),526,kg,1841000
+INV1342,2025-12-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),197,kg,591000
+INV1256,2025-09-22,Mainland Bakery Supplies (fictional),Yeast (fresh),531,kg,1858500
+INV1157,2025-06-16,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",254,bags,19050000
+INV1247,2025-09-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",265,bags,19875000
+INV1316,2025-11-22,Mainland Bakery Supplies (fictional),Yeast (fresh),504,kg,1764000
+INV1066,2025-03-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),188,kg,564000
+INV1344,2025-12-22,Mainland Bakery Supplies (fictional),Sugar (refined),1379,kg,1792700
+INV1116,2025-05-01,Mainland Bakery Supplies (fictional),Sugar (refined),1354,kg,1760200
+INV1179,2025-07-01,Mainland Bakery Supplies (fictional),Salt,240,kg,96000
+INV1108,2025-04-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1022,2025-01-22,Mainland Bakery Supplies (fictional),Yeast (fresh),543,kg,1900500
+INV1232,2025-08-29,Mainland Bakery Supplies (fictional),Yeast (fresh),523,kg,1830500
+INV1131,2025-05-15,Mainland Bakery Supplies (fictional),Salt,237,kg,94800
+INV1085,2025-04-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1048,2025-02-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),214,kg,642000
+INV1209,2025-08-01,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1188,2025-07-15,Mainland Bakery Supplies (fictional),Sugar (refined),1371,kg,1782300
+INV1134,2025-05-22,Mainland Bakery Supplies (fictional),Sugar (refined),1354,kg,1760200
+INV1233,2025-08-29,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1156,2025-06-09,Mainland Bakery Supplies (fictional),Bread bags (LDPE),181,kg,543000
+INV1350,2025-12-29,Mainland Bakery Supplies (fictional),Sugar (refined),1379,kg,1792700
+INV1186,2025-07-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),196,kg,588000
+INV1347,2025-12-22,Mainland Bakery Supplies (fictional),Salt,241,kg,96400
+INV1062,2025-03-08,Mainland Bakery Supplies (fictional),Sugar (refined),1314,kg,1708200
+INV1253,2025-09-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",265,bags,19875000
+INV1345,2025-12-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1103,kg,2867800
+INV1268,2025-10-01,Mainland Bakery Supplies (fictional),Yeast (fresh),540,kg,1890000
+INV1242,2025-09-08,Mainland Bakery Supplies (fictional),Sugar (refined),1326,kg,1723800
+INV1322,2025-11-29,Mainland Bakery Supplies (fictional),Yeast (fresh),504,kg,1764000
+INV1336,2025-12-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),197,kg,591000
+INV1348,2025-12-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),197,kg,591000
+INV1099,2025-04-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1048,kg,2724800
+INV1173,2025-06-30,Mainland Bakery Supplies (fictional),Salt,222,kg,88800
+INV1289,2025-10-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",270,bags,20250000
+INV1341,2025-12-15,Mainland Bakery Supplies (fictional),Salt,241,kg,96400
+INV1092,2025-04-08,Mainland Bakery Supplies (fictional),Sugar (refined),1310,kg,1703000
+INV1196,2025-07-22,Mainland Bakery Supplies (fictional),Yeast (fresh),548,kg,1918000
+INV1111,2025-04-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1048,kg,2724800
+INV1267,2025-10-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1079,kg,2805400
+INV1260,2025-09-29,Mainland Bakery Supplies (fictional),Sugar (refined),1326,kg,1723800
+INV1164,2025-06-23,Mainland Bakery Supplies (fictional),Sugar (refined),1270,kg,1651000
+INV1236,2025-09-01,Mainland Bakery Supplies (fictional),Sugar (refined),1326,kg,1723800
+INV1149,2025-06-02,Mainland Bakery Supplies (fictional),Salt,222,kg,88800
+INV1266,2025-10-01,Mainland Bakery Supplies (fictional),Sugar (refined),1349,kg,1753700
+INV1106,2025-04-22,Mainland Bakery Supplies (fictional),Yeast (fresh),524,kg,1834000
+INV1018,2025-01-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),194,kg,582000
+INV1219,2025-08-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1046,kg,2719600
+INV1172,2025-06-30,Mainland Bakery Supplies (fictional),Yeast (fresh),508,kg,1778000
+INV1319,2025-11-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",252,bags,18900000
+INV1031,2025-02-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",300,bags,22500000
+INV1090,2025-04-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1315,2025-11-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1009,kg,2623400
+INV1330,2025-12-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),197,kg,591000
+INV1101,2025-04-15,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1015,2025-01-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1087,kg,2826200
+INV1354,2025-12-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),197,kg,591000
+INV1197,2025-07-22,Mainland Bakery Supplies (fictional),Salt,240,kg,96000
+INV1051,2025-02-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1200,kg,3120000
+INV1339,2025-12-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1103,kg,2867800
+INV1014,2025-01-15,Mainland Bakery Supplies (fictional),Sugar (refined),1358,kg,1765400
+INV1328,2025-12-01,Mainland Bakery Supplies (fictional),Yeast (fresh),552,kg,1932000
+INV1231,2025-08-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1046,kg,2719600
+INV1178,2025-07-01,Mainland Bakery Supplies (fictional),Yeast (fresh),548,kg,1918000
+INV1258,2025-09-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),189,kg,567000
+INV1167,2025-06-23,Mainland Bakery Supplies (fictional),Salt,222,kg,88800
+INV1176,2025-07-01,Mainland Bakery Supplies (fictional),Sugar (refined),1371,kg,1782300
+INV1228,2025-08-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1124,2025-05-08,Mainland Bakery Supplies (fictional),Yeast (fresh),542,kg,1897000
+INV1181,2025-07-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",274,bags,20550000
+INV1353,2025-12-29,Mainland Bakery Supplies (fictional),Salt,241,kg,96400
+INV1198,2025-07-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),196,kg,588000
+INV1047,2025-02-15,Mainland Bakery Supplies (fictional),Salt,262,kg,104800
+INV1112,2025-04-29,Mainland Bakery Supplies (fictional),Yeast (fresh),524,kg,1834000
+INV1057,2025-03-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1052,kg,2735200
+INV1020,2025-01-22,Mainland Bakery Supplies (fictional),Sugar (refined),1358,kg,1765400
+INV1017,2025-01-15,Mainland Bakery Supplies (fictional),Salt,238,kg,95200
+INV1185,2025-07-08,Mainland Bakery Supplies (fictional),Salt,240,kg,96000
+INV1072,2025-03-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),188,kg,564000
+INV1281,2025-10-15,Mainland Bakery Supplies (fictional),Salt,236,kg,94400
+INV1150,2025-06-02,Mainland Bakery Supplies (fictional),Bread bags (LDPE),181,kg,543000
+INV1098,2025-04-15,Mainland Bakery Supplies (fictional),Sugar (refined),1310,kg,1703000
+INV1026,2025-01-29,Mainland Bakery Supplies (fictional),Sugar (refined),1358,kg,1765400
+INV1313,2025-11-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",252,bags,18900000
+INV1147,2025-06-02,Mainland Bakery Supplies (fictional),Margarine (bakery),1016,kg,2641600
+INV1088,2025-04-01,Mainland Bakery Supplies (fictional),Yeast (fresh),524,kg,1834000
+INV1226,2025-08-22,Mainland Bakery Supplies (fictional),Yeast (fresh),523,kg,1830500
+INV1103,2025-04-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1117,2025-05-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1083,kg,2815800
+INV1097,2025-04-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1211,2025-08-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1004,2025-01-01,Mainland Bakery Supplies (fictional),Yeast (fresh),543,kg,1900500
+INV1140,2025-05-29,Mainland Bakery Supplies (fictional),Sugar (refined),1354,kg,1760200
+INV1071,2025-03-15,Mainland Bakery Supplies (fictional),Salt,230,kg,92000
+INV1240,2025-09-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),189,kg,567000
+INV1195,2025-07-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1097,kg,2852200
+INV1327,2025-12-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1103,kg,2867800
+INV1036,2025-02-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),214,kg,642000
+INV1301,2025-11-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",252,bags,18900000
+INV1007,2025-01-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",272,bags,20400000
+INV1166,2025-06-23,Mainland Bakery Supplies (fictional),Yeast (fresh),508,kg,1778000
+INV1309,2025-11-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1009,kg,2623400
+INV1234,2025-08-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1030,2025-01-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),194,kg,582000
+INV1148,2025-06-02,Mainland Bakery Supplies (fictional),Yeast (fresh),508,kg,1778000
+INV1138,2025-05-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1094,2025-04-08,Mainland Bakery Supplies (fictional),Yeast (fresh),524,kg,1834000
+INV1145,2025-06-02,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",254,bags,19050000
+INV1061,2025-03-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",263,bags,19725000
+INV1169,2025-06-30,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",254,bags,19050000
+INV1109,2025-04-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1054,2025-02-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),214,kg,642000
+INV1136,2025-05-22,Mainland Bakery Supplies (fictional),Yeast (fresh),542,kg,1897000
+INV1190,2025-07-15,Mainland Bakery Supplies (fictional),Yeast (fresh),548,kg,1918000
+INV1152,2025-06-09,Mainland Bakery Supplies (fictional),Sugar (refined),1270,kg,1651000
+INV1321,2025-11-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1009,kg,2623400
+INV1123,2025-05-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1083,kg,2815800
+INV1299,2025-11-01,Mainland Bakery Supplies (fictional),Salt,221,kg,88400
+INV1271,2025-10-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",270,bags,20250000
+INV1050,2025-02-22,Mainland Bakery Supplies (fictional),Sugar (refined),1500,kg,1950000
+INV1263,2025-09-29,Mainland Bakery Supplies (fictional),Salt,232,kg,92800
+INV1049,2025-02-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",300,bags,22500000
+INV1292,2025-10-29,Mainland Bakery Supplies (fictional),Yeast (fresh),540,kg,1890000
+INV1351,2025-12-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1103,kg,2867800
+INV1067,2025-03-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",263,bags,19725000
+INV1221,2025-08-15,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1011,2025-01-08,Mainland Bakery Supplies (fictional),Salt,238,kg,95200
+INV1288,2025-10-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1146,2025-06-02,Mainland Bakery Supplies (fictional),Sugar (refined),1270,kg,1651000
+INV1244,2025-09-08,Mainland Bakery Supplies (fictional),Yeast (fresh),531,kg,1858500
+INV1225,2025-08-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1046,kg,2719600
+INV1012,2025-01-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),194,kg,582000
+INV1163,2025-06-23,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",254,bags,19050000
+INV1251,2025-09-15,Mainland Bakery Supplies (fictional),Salt,232,kg,92800
+INV1298,2025-11-01,Mainland Bakery Supplies (fictional),Yeast (fresh),504,kg,1764000
+INV1084,2025-03-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),188,kg,564000
+INV1337,2025-12-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",276,bags,20700000
+INV1297,2025-11-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1009,kg,2623400
+INV1290,2025-10-29,Mainland Bakery Supplies (fictional),Sugar (refined),1349,kg,1753700
+INV1005,2025-01-01,Mainland Bakery Supplies (fictional),Salt,238,kg,95200
+INV1218,2025-08-15,Mainland Bakery Supplies (fictional),Sugar (refined),1308,kg,1700400
+INV1294,2025-10-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1352,2025-12-29,Mainland Bakery Supplies (fictional),Yeast (fresh),552,kg,1932000
+INV1287,2025-10-22,Mainland Bakery Supplies (fictional),Salt,236,kg,94400
+INV1331,2025-12-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",276,bags,20700000
+INV1053,2025-02-22,Mainland Bakery Supplies (fictional),Salt,262,kg,104800
+INV1273,2025-10-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1079,kg,2805400
+INV1039,2025-02-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1200,kg,3120000
+INV1082,2025-03-29,Mainland Bakery Supplies (fictional),Yeast (fresh),526,kg,1841000
+INV1126,2025-05-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1312,2025-11-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),180,kg,540000
+INV1279,2025-10-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1079,kg,2805400
+INV1105,2025-04-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1048,kg,2724800
+INV1137,2025-05-22,Mainland Bakery Supplies (fictional),Salt,237,kg,94800
+INV1208,2025-08-01,Mainland Bakery Supplies (fictional),Yeast (fresh),523,kg,1830500
+INV1183,2025-07-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1097,kg,2852200
+INV1041,2025-02-08,Mainland Bakery Supplies (fictional),Salt,262,kg,104800
+INV1306,2025-11-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),180,kg,540000
+INV1010,2025-01-08,Mainland Bakery Supplies (fictional),Yeast (fresh),543,kg,1900500
+INV1087,2025-04-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1048,kg,2724800
+INV1182,2025-07-08,Mainland Bakery Supplies (fictional),Sugar (refined),1371,kg,1782300
+INV1144,2025-05-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1314,2025-11-22,Mainland Bakery Supplies (fictional),Sugar (refined),1261,kg,1639300
+INV1023,2025-01-22,Mainland Bakery Supplies (fictional),Salt,238,kg,95200
+INV1058,2025-03-01,Mainland Bakery Supplies (fictional),Yeast (fresh),526,kg,1841000
+INV1141,2025-05-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1083,kg,2815800
+INV1324,2025-11-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),180,kg,540000
+INV1276,2025-10-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1073,2025-03-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",263,bags,19725000
+INV1335,2025-12-08,Mainland Bakery Supplies (fictional),Salt,241,kg,96400
+INV1203,2025-07-29,Mainland Bakery Supplies (fictional),Salt,240,kg,96000
+INV1200,2025-07-29,Mainland Bakery Supplies (fictional),Sugar (refined),1371,kg,1782300
+INV1032,2025-02-01,Mainland Bakery Supplies (fictional),Sugar (refined),1500,kg,1950000
+INV1118,2025-05-01,Mainland Bakery Supplies (fictional),Yeast (fresh),542,kg,1897000
+INV1230,2025-08-29,Mainland Bakery Supplies (fictional),Sugar (refined),1308,kg,1700400
+INV1165,2025-06-23,Mainland Bakery Supplies (fictional),Margarine (bakery),1016,kg,2641600
+INV1168,2025-06-23,Mainland Bakery Supplies (fictional),Bread bags (LDPE),181,kg,543000
+INV1293,2025-10-29,Mainland Bakery Supplies (fictional),Salt,236,kg,94400
+INV1270,2025-10-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1217,2025-08-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1046,2025-02-15,Mainland Bakery Supplies (fictional),Yeast (fresh),600,kg,2100000
+INV1333,2025-12-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1103,kg,2867800
+INV1038,2025-02-08,Mainland Bakery Supplies (fictional),Sugar (refined),1500,kg,1950000
+INV1083,2025-03-29,Mainland Bakery Supplies (fictional),Salt,230,kg,92000
+INV1114,2025-04-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1334,2025-12-08,Mainland Bakery Supplies (fictional),Yeast (fresh),552,kg,1932000
+INV1122,2025-05-08,Mainland Bakery Supplies (fictional),Sugar (refined),1354,kg,1760200
+INV1201,2025-07-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1097,kg,2852200
+INV1161,2025-06-16,Mainland Bakery Supplies (fictional),Salt,222,kg,88800
+INV1042,2025-02-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),214,kg,642000
+INV1035,2025-02-01,Mainland Bakery Supplies (fictional),Salt,262,kg,104800
+INV1323,2025-11-29,Mainland Bakery Supplies (fictional),Salt,221,kg,88400
+INV1296,2025-11-01,Mainland Bakery Supplies (fictional),Sugar (refined),1261,kg,1639300
+INV1262,2025-09-29,Mainland Bakery Supplies (fictional),Yeast (fresh),531,kg,1858500
+INV1329,2025-12-01,Mainland Bakery Supplies (fictional),Salt,241,kg,96400
+INV1115,2025-05-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1286,2025-10-22,Mainland Bakery Supplies (fictional),Yeast (fresh),540,kg,1890000
+INV1078,2025-03-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),188,kg,564000
+INV1325,2025-12-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",276,bags,20700000
+INV1255,2025-09-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1061,kg,2758600
+INV1158,2025-06-16,Mainland Bakery Supplies (fictional),Sugar (refined),1270,kg,1651000
+INV1075,2025-03-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1052,kg,2735200
+INV1192,2025-07-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),196,kg,588000
+INV1143,2025-05-29,Mainland Bakery Supplies (fictional),Salt,237,kg,94800
+INV1170,2025-06-30,Mainland Bakery Supplies (fictional),Sugar (refined),1270,kg,1651000
+INV1227,2025-08-22,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1349,2025-12-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",276,bags,20700000
+INV1096,2025-04-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1155,2025-06-09,Mainland Bakery Supplies (fictional),Salt,222,kg,88800
+INV1104,2025-04-22,Mainland Bakery Supplies (fictional),Sugar (refined),1310,kg,1703000
+INV1055,2025-03-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",263,bags,19725000
+INV1110,2025-04-29,Mainland Bakery Supplies (fictional),Sugar (refined),1310,kg,1703000
+INV1291,2025-10-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1079,kg,2805400
+INV1275,2025-10-08,Mainland Bakery Supplies (fictional),Salt,236,kg,94400
+INV1056,2025-03-01,Mainland Bakery Supplies (fictional),Sugar (refined),1314,kg,1708200
+INV1028,2025-01-29,Mainland Bakery Supplies (fictional),Yeast (fresh),543,kg,1900500
+INV1237,2025-09-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1061,kg,2758600
+INV1159,2025-06-16,Mainland Bakery Supplies (fictional),Margarine (bakery),1016,kg,2641600
+INV1135,2025-05-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1083,kg,2815800
+INV1264,2025-09-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),189,kg,567000
+INV1311,2025-11-15,Mainland Bakery Supplies (fictional),Salt,221,kg,88400
+INV1027,2025-01-29,Mainland Bakery Supplies (fictional),Margarine (bakery),1087,kg,2826200
+INV1224,2025-08-22,Mainland Bakery Supplies (fictional),Sugar (refined),1308,kg,1700400
+INV1252,2025-09-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),189,kg,567000
+INV1100,2025-04-15,Mainland Bakery Supplies (fictional),Yeast (fresh),524,kg,1834000
+INV1269,2025-10-01,Mainland Bakery Supplies (fictional),Salt,236,kg,94400
+INV1202,2025-07-29,Mainland Bakery Supplies (fictional),Yeast (fresh),548,kg,1918000
+INV1091,2025-04-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1095,2025-04-08,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1151,2025-06-09,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",254,bags,19050000
+INV1343,2025-12-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",276,bags,20700000
+INV1338,2025-12-15,Mainland Bakery Supplies (fictional),Sugar (refined),1379,kg,1792700
+INV1034,2025-02-01,Mainland Bakery Supplies (fictional),Yeast (fresh),600,kg,2100000
+INV1199,2025-07-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",274,bags,20550000
+INV1300,2025-11-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),180,kg,540000
+INV1214,2025-08-08,Mainland Bakery Supplies (fictional),Yeast (fresh),523,kg,1830500
+INV1332,2025-12-08,Mainland Bakery Supplies (fictional),Sugar (refined),1379,kg,1792700
+INV1222,2025-08-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1107,2025-04-22,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1130,2025-05-15,Mainland Bakery Supplies (fictional),Yeast (fresh),542,kg,1897000
+INV1024,2025-01-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),194,kg,582000
+INV1127,2025-05-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1282,2025-10-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1059,2025-03-01,Mainland Bakery Supplies (fictional),Salt,230,kg,92000
+INV1285,2025-10-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1079,kg,2805400
+INV1320,2025-11-29,Mainland Bakery Supplies (fictional),Sugar (refined),1261,kg,1639300
+INV1272,2025-10-08,Mainland Bakery Supplies (fictional),Sugar (refined),1349,kg,1753700
+INV1302,2025-11-08,Mainland Bakery Supplies (fictional),Sugar (refined),1261,kg,1639300
+INV1207,2025-08-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1046,kg,2719600
+INV1304,2025-11-08,Mainland Bakery Supplies (fictional),Yeast (fresh),504,kg,1764000
+INV1102,2025-04-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1006,2025-01-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),194,kg,582000
+INV1308,2025-11-15,Mainland Bakery Supplies (fictional),Sugar (refined),1261,kg,1639300
+INV1044,2025-02-15,Mainland Bakery Supplies (fictional),Sugar (refined),1500,kg,1950000
+INV1235,2025-09-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",265,bags,19875000
+INV1021,2025-01-22,Mainland Bakery Supplies (fictional),Margarine (bakery),1087,kg,2826200
+INV1245,2025-09-08,Mainland Bakery Supplies (fictional),Salt,232,kg,92800
+INV1003,2025-01-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1087,kg,2826200
+INV1274,2025-10-08,Mainland Bakery Supplies (fictional),Yeast (fresh),540,kg,1890000
+INV1248,2025-09-15,Mainland Bakery Supplies (fictional),Sugar (refined),1326,kg,1723800
+INV1025,2025-01-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",272,bags,20400000
+INV1001,2025-01-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",272,bags,20400000
+INV1318,2025-11-22,Mainland Bakery Supplies (fictional),Bread bags (LDPE),180,kg,540000
+INV1346,2025-12-22,Mainland Bakery Supplies (fictional),Yeast (fresh),552,kg,1932000
+INV1187,2025-07-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",274,bags,20550000
+INV1326,2025-12-01,Mainland Bakery Supplies (fictional),Sugar (refined),1379,kg,1792700
+INV1119,2025-05-01,Mainland Bakery Supplies (fictional),Salt,237,kg,94800
+INV1060,2025-03-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),188,kg,564000
+INV1239,2025-09-01,Mainland Bakery Supplies (fictional),Salt,232,kg,92800
+INV1045,2025-02-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1200,kg,3120000
+INV1120,2025-05-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1002,2025-01-01,Mainland Bakery Supplies (fictional),Sugar (refined),1358,kg,1765400
+INV1040,2025-02-08,Mainland Bakery Supplies (fictional),Yeast (fresh),600,kg,2100000
+INV1250,2025-09-15,Mainland Bakery Supplies (fictional),Yeast (fresh),531,kg,1858500
+INV1223,2025-08-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1249,2025-09-15,Mainland Bakery Supplies (fictional),Margarine (bakery),1061,kg,2758600
+INV1043,2025-02-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",300,bags,22500000
+INV1246,2025-09-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),189,kg,567000
+INV1180,2025-07-01,Mainland Bakery Supplies (fictional),Bread bags (LDPE),196,kg,588000
+INV1070,2025-03-15,Mainland Bakery Supplies (fictional),Yeast (fresh),526,kg,1841000
+INV1125,2025-05-08,Mainland Bakery Supplies (fictional),Salt,237,kg,94800
+INV1284,2025-10-22,Mainland Bakery Supplies (fictional),Sugar (refined),1349,kg,1753700
+INV1065,2025-03-08,Mainland Bakery Supplies (fictional),Salt,230,kg,92000
+INV1037,2025-02-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",300,bags,22500000
+INV1160,2025-06-16,Mainland Bakery Supplies (fictional),Yeast (fresh),508,kg,1778000
+INV1193,2025-07-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",274,bags,20550000
+INV1133,2025-05-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1154,2025-06-09,Mainland Bakery Supplies (fictional),Yeast (fresh),508,kg,1778000
+INV1093,2025-04-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1048,kg,2724800
+INV1153,2025-06-09,Mainland Bakery Supplies (fictional),Margarine (bakery),1016,kg,2641600
+INV1064,2025-03-08,Mainland Bakery Supplies (fictional),Yeast (fresh),526,kg,1841000
+INV1074,2025-03-22,Mainland Bakery Supplies (fictional),Sugar (refined),1314,kg,1708200
+INV1033,2025-02-01,Mainland Bakery Supplies (fictional),Margarine (bakery),1200,kg,3120000
+INV1317,2025-11-22,Mainland Bakery Supplies (fictional),Salt,221,kg,88400
+INV1340,2025-12-15,Mainland Bakery Supplies (fictional),Yeast (fresh),552,kg,1932000
+INV1283,2025-10-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",270,bags,20250000
+INV1241,2025-09-08,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",265,bags,19875000
+INV1019,2025-01-22,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",272,bags,20400000
+INV1303,2025-11-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1009,kg,2623400
+INV1254,2025-09-22,Mainland Bakery Supplies (fictional),Sugar (refined),1326,kg,1723800
+INV1009,2025-01-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1087,kg,2826200
+INV1205,2025-08-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1277,2025-10-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",270,bags,20250000
+INV1086,2025-04-01,Mainland Bakery Supplies (fictional),Sugar (refined),1310,kg,1703000
+INV1220,2025-08-15,Mainland Bakery Supplies (fictional),Yeast (fresh),523,kg,1830500
+INV1295,2025-11-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",252,bags,18900000
+INV1310,2025-11-15,Mainland Bakery Supplies (fictional),Yeast (fresh),504,kg,1764000
+INV1068,2025-03-15,Mainland Bakery Supplies (fictional),Sugar (refined),1314,kg,1708200
+INV1175,2025-07-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",274,bags,20550000
+INV1206,2025-08-01,Mainland Bakery Supplies (fictional),Sugar (refined),1308,kg,1700400
+INV1229,2025-08-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",262,bags,19650000
+INV1278,2025-10-15,Mainland Bakery Supplies (fictional),Sugar (refined),1349,kg,1753700
+INV1089,2025-04-01,Mainland Bakery Supplies (fictional),Salt,229,kg,91600
+INV1052,2025-02-22,Mainland Bakery Supplies (fictional),Yeast (fresh),600,kg,2100000
+INV1029,2025-01-29,Mainland Bakery Supplies (fictional),Salt,238,kg,95200
+INV1265,2025-10-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",270,bags,20250000
+INV1115,2025-05-01,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1216,2025-08-08,Mainland Bakery Supplies (fictional),Bread bags (LDPE),187,kg,561000
+INV1139,2025-05-29,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",271,bags,20325000
+INV1204,2025-07-29,Mainland Bakery Supplies (fictional),Bread bags (LDPE),196,kg,588000
+INV1305,2025-11-08,Mainland Bakery Supplies (fictional),Salt,221,kg,88400
+INV1077,2025-03-22,Mainland Bakery Supplies (fictional),Salt,230,kg,92000
+INV1132,2025-05-15,Mainland Bakery Supplies (fictional),Bread bags (LDPE),193,kg,579000
+INV1063,2025-03-08,Mainland Bakery Supplies (fictional),Margarine (bakery),1052,kg,2735200
+INV1191,2025-07-15,Mainland Bakery Supplies (fictional),Salt,240,kg,96000
+INV1142,2025-05-29,Mainland Bakery Supplies (fictional),Yeast (fresh),542,kg,1897000
+INV1307,2025-11-15,Lagos Flour Mills (fictional),"Flour (wheat, 50 kg bags)",252,bags,18900000

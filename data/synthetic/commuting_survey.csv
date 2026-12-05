@@ -1,0 +1,46 @@
+staff_id,main_mode,one_way_km,days_per_week
+S01,motorcycle,13.2,6
+S02,danfo bus,4.7,6
+S03,motorcycle,9.3,6
+S04,danfo bus,11.0,6
+S05,danfo bus,5.1,6
+S06,tricycle,6.5,6
+S07,tricycle,14.6,6
+S08,motorcycle,8.1,6
+S09,motorcycle,15.0,6
+S10,tricycle,13.2,6
+S11,danfo bus,7.6,6
+S12,private car,4.1,6
+S13,tricycle,13.9,6
+S14,motorcycle,12.2,6
+S15,danfo bus,5.6,6
+S16,tricycle,10.5,6
+S17,danfo bus,12.0,6
+S18,danfo bus,10.2,6
+S19,walk,0,6
+S20,danfo bus,11.5,6
+S21,danfo bus,11.3,6
+S22,danfo bus,8.8,6
+S23,tricycle,13.4,6
+S24,motorcycle,9.6,6
+S25,danfo bus,8.1,6
+S26,danfo bus,15.4,6
+S27,danfo bus,6.9,6
+S28,tricycle,11.7,6
+S29,danfo bus,13.2,6
+S30,danfo bus,11.5,6
+S31,walk,0,6
+S32,walk,0,6
+S33,danfo bus,10.9,6
+S34,danfo bus,9.8,6
+S35,danfo bus,12.1,6
+S36,danfo bus,7.9,6
+S37,private car,4.1,6
+S38,private car,10.6,6
+S39,walk,0,6
+S40,danfo bus,11.7,6
+S41,danfo bus,15.3,6
+S42,tricycle,5.4,6
+S43,walk,0,6
+S44,motorcycle,8.3,6
+S45,danfo bus,5.8,6

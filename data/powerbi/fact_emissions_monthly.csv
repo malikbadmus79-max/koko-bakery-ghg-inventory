@@ -1,0 +1,325 @@
+month,line,tCO2e,monthly_method
+2025-01,1.1,32.82162425007294,"Receipts by month, scaled for tank stock change"
+2025-02,1.1,28.396870616622,"Receipts by month, scaled for tank stock change"
+2025-03,1.1,32.56102855945682,"Receipts by month, scaled for tank stock change"
+2025-04,1.1,30.892678828811384,"Receipts by month, scaled for tank stock change"
+2025-05,1.1,33.07684683366604,"Receipts by month, scaled for tank stock change"
+2025-06,1.1,32.045210285247606,"Receipts by month, scaled for tank stock change"
+2025-07,1.1,34.366392519189084,"Receipts by month, scaled for tank stock change"
+2025-08,1.1,33.3589349523742,"Receipts by month, scaled for tank stock change"
+2025-09,1.1,33.517441609553074,"Receipts by month, scaled for tank stock change"
+2025-10,1.1,32.95057881862524,"Receipts by month, scaled for tank stock change"
+2025-11,1.1,29.350597113206746,"Receipts by month, scaled for tank stock change"
+2025-12,1.1,33.61684408947881,"Receipts by month, scaled for tank stock change"
+2025-01,1.2,2.30876453808,Fuel-card statements by month
+2025-02,1.2,2.12823937872,Fuel-card statements by month
+2025-03,1.2,2.38217085288,Fuel-card statements by month
+2025-04,1.2,2.2785863864400002,Fuel-card statements by month
+2025-05,1.2,2.30251140756,Fuel-card statements by month
+2025-06,1.2,2.15923315608,Fuel-card statements by month
+2025-07,1.2,2.4139802559600008,Fuel-card statements by month
+2025-08,1.2,2.4305646456,Fuel-card statements by month
+2025-09,1.2,2.4398084037600003,Fuel-card statements by month
+2025-10,1.2,2.4406240294800003,Fuel-card statements by month
+2025-11,1.2,2.141017515,Fuel-card statements by month
+2025-12,1.2,2.34546769548,Fuel-card statements by month
+2025-01,1.3,0.9118839485476801,Fuel-card statements by month
+2025-02,1.3,0.7758518780338801,Fuel-card statements by month
+2025-03,1.3,0.8546566637108399,Fuel-card statements by month
+2025-04,1.3,0.8384735380807501,Fuel-card statements by month
+2025-05,1.3,0.90555142112721,Fuel-card statements by month
+2025-06,1.3,0.7857024762435001,Fuel-card statements by month
+2025-07,1.3,0.89616989902281,Fuel-card statements by month
+2025-08,1.3,0.8384735380807501,Fuel-card statements by month
+2025-09,1.3,0.8140815806093099,Fuel-card statements by month
+2025-10,1.3,0.85184220707952,Fuel-card statements by month
+2025-11,1.3,0.8541875876056201,Fuel-card statements by month
+2025-12,1.3,0.8802213114453301,Fuel-card statements by month
+2025-01,1.4,0.0,Service date
+2025-02,1.4,0.0,Service date
+2025-03,1.4,1.3533,Service date
+2025-04,1.4,0.0,Service date
+2025-05,1.4,0.0,Service date
+2025-06,1.4,0.0,Service date
+2025-07,1.4,0.0,Service date
+2025-08,1.4,0.9022000000000001,Service date
+2025-09,1.4,0.0,Service date
+2025-10,1.4,0.0,Service date
+2025-11,1.4,0.0,Service date
+2025-12,1.4,0.0,Service date
+2025-01,1.5,0.0,Service date
+2025-02,1.5,0.0,Service date
+2025-03,1.5,0.0,Service date
+2025-04,1.5,0.0,Service date
+2025-05,1.5,0.0,Service date
+2025-06,1.5,4.728,Service date
+2025-07,1.5,0.0,Service date
+2025-08,1.5,0.0,Service date
+2025-09,1.5,0.0,Service date
+2025-10,1.5,0.0,Service date
+2025-11,1.5,0.0,Service date
+2025-12,1.5,0.0,Service date
+2025-01,2.1,6.427060095908573,Electricity bills (July estimated)
+2025-02,2.1,5.802888751817144,Electricity bills (July estimated)
+2025-03,2.1,6.041348578697145,Electricity bills (July estimated)
+2025-04,2.1,6.016074034834287,Electricity bills (July estimated)
+2025-05,2.1,5.951971930834287,Electricity bills (July estimated)
+2025-06,2.1,5.353075130605715,Electricity bills (July estimated)
+2025-07,2.1,5.286408942445716,Electricity bills (July estimated)
+2025-08,2.1,5.219376456548573,Electricity bills (July estimated)
+2025-09,2.1,5.4574699856914295,Electricity bills (July estimated)
+2025-10,2.1,6.422298225325716,Electricity bills (July estimated)
+2025-11,2.1,5.979077963382859,Electricity bills (July estimated)
+2025-12,2.1,6.888595244708573,Electricity bills (July estimated)
+2025-01,3.1a,53.788000000000004,Invoice month
+2025-02,3.1a,47.46,Invoice month
+2025-03,3.1a,52.008250000000004,Invoice month
+2025-04,3.1a,51.8105,Invoice month
+2025-05,3.1a,53.590250000000005,Invoice month
+2025-06,3.1a,50.228500000000004,Invoice month
+2025-07,3.1a,54.1835,Invoice month
+2025-08,3.1a,51.8105,Invoice month
+2025-09,3.1a,52.403749999999995,Invoice month
+2025-10,3.1a,53.392500000000005,Invoice month
+2025-11,3.1a,49.833,Invoice month
+2025-12,3.1a,54.579,Invoice month
+2025-01,3.1b,21.728,Invoice month
+2025-02,3.1b,19.200000000000003,Invoice month
+2025-03,3.1b,21.024,Invoice month
+2025-04,3.1b,20.96,Invoice month
+2025-05,3.1b,21.664,Invoice month
+2025-06,3.1b,20.32,Invoice month
+2025-07,3.1b,21.936,Invoice month
+2025-08,3.1b,20.928,Invoice month
+2025-09,3.1b,21.216,Invoice month
+2025-10,3.1b,21.584000000000003,Invoice month
+2025-11,3.1b,20.176000000000002,Invoice month
+2025-12,3.1b,22.064,Invoice month
+2025-01,3.1c,14.0223,Invoice month
+2025-02,3.1c,12.383999999999999,Invoice month
+2025-03,3.1c,13.570799999999998,Invoice month
+2025-04,3.1c,13.5192,Invoice month
+2025-05,3.1c,13.970699999999999,Invoice month
+2025-06,3.1c,13.106399999999999,Invoice month
+2025-07,3.1c,14.151299999999999,Invoice month
+2025-08,3.1c,13.4934,Invoice month
+2025-09,3.1c,13.6869,Invoice month
+2025-10,3.1c,13.919099999999998,Invoice month
+2025-11,3.1c,13.0161,Invoice month
+2025-12,3.1c,14.2287,Invoice month
+2025-01,3.1d,5.728649999999999,Invoice month
+2025-02,3.1d,5.064,Invoice month
+2025-03,3.1d,5.5493,Invoice month
+2025-04,3.1d,5.528199999999999,Invoice month
+2025-05,3.1d,5.7181,Invoice month
+2025-06,3.1d,5.3594,Invoice month
+2025-07,3.1d,5.7814,Invoice month
+2025-08,3.1d,5.51765,Invoice month
+2025-09,3.1d,5.602049999999999,Invoice month
+2025-10,3.1d,5.697,Invoice month
+2025-11,3.1d,5.3172,Invoice month
+2025-12,3.1d,5.8236,Invoice month
+2025-01,3.1e,0.75208,Invoice month
+2025-02,3.1e,0.662336,Invoice month
+2025-03,3.1e,0.7268,Invoice month
+2025-04,3.1e,0.72364,Invoice month
+2025-05,3.1e,0.74892,Invoice month
+2025-06,3.1e,0.70152,Invoice month
+2025-07,3.1e,0.7584,Invoice month
+2025-08,3.1e,0.72364,Invoice month
+2025-09,3.1e,0.73312,Invoice month
+2025-10,3.1e,0.7457600000000001,Invoice month
+2025-11,3.1e,0.6983600000000001,Invoice month
+2025-12,3.1e,0.7615599999999999,Invoice month
+2025-01,3.1f,2.876125563,Invoice month
+2025-02,3.1f,2.5381066824,Invoice month
+2025-03,3.1f,2.787173226,Invoice month
+2025-04,3.1f,2.7723478365000003,Invoice month
+2025-05,3.1f,2.8613001735000005,Invoice month
+2025-06,3.1f,2.6833954995000004,Invoice month
+2025-07,3.1f,2.9057763420000002,Invoice month
+2025-08,3.1f,2.7723478365000003,Invoice month
+2025-09,3.1f,2.8019986155000005,Invoice month
+2025-10,3.1f,2.8613001735000005,Invoice month
+2025-11,3.1f,2.66857011,Invoice month
+2025-12,3.1f,2.9206017315,Invoice month
+2025-01,3.3a,8.243081707230871,Diesel use by month
+2025-02,3.3a,7.162147985324779,Diesel use by month
+2025-03,3.3a,8.198920763765582,Diesel use by month
+2025-04,3.3a,7.783113937508839,Diesel use by month
+2025-05,3.3a,8.301563413791332,Diesel use by month
+2025-06,3.3a,8.026062213630022,Diesel use by month
+2025-07,3.3a,8.63024700729727,Diesel use by month
+2025-08,3.3a,8.397518835235196,Diesel use by month
+2025-09,3.3a,8.436885161981396,Diesel use by month
+2025-10,3.3a,8.303960722150878,Diesel use by month
+2025-11,3.3a,7.3890721476742725,Diesel use by month
+2025-12,3.3a,8.438336164409543,Diesel use by month
+2025-01,3.3b,0.23482122264,Petrol use by month
+2025-02,3.3b,0.19979130774,Petrol use by month
+2025-03,3.3b,0.22008449981999997,Petrol use by month
+2025-04,3.3b,0.21591714787500002,Petrol use by month
+2025-05,3.3b,0.233190519705,Petrol use by month
+2025-06,3.3b,0.20232795675,Petrol use by month
+2025-07,3.3b,0.230774663505,Petrol use by month
+2025-08,3.3b,0.21591714787500002,Petrol use by month
+2025-09,3.3b,0.20963592175499995,Petrol use by month
+2025-10,3.3b,0.21935974296,Petrol use by month
+2025-11,3.3b,0.21996370701,Petrol use by month
+2025-12,3.3b,0.22666770796500002,Petrol use by month
+2025-01,3.3c,0.5808195564020696,Electricity bills
+2025-02,3.3c,0.5244125961769969,Electricity bills
+2025-03,3.3c,0.5459624383756603,Electricity bills
+2025-04,3.3c,0.5436783537186591,Electricity bills
+2025-05,3.3c,0.5378853853856851,Electricity bills
+2025-06,3.3c,0.48376250981761343,Electricity bills
+2025-07,3.3c,0.47773782275132054,Electricity bills
+2025-08,3.3c,0.4716800330088391,Electricity bills
+2025-09,3.3c,0.49319677253131405,Electricity bills
+2025-10,3.3c,0.5803892216116202,Electricity bills
+2025-11,3.3c,0.5403349834236284,Electricity bills
+2025-12,3.3c,0.6225289283994826,Electricity bills
+2025-01,3.3d,1.0255858580914265,Electricity bills
+2025-02,3.3d,0.9259849061828554,Electricity bills
+2025-03,3.3d,0.9640366783028554,Electricity bills
+2025-04,3.3d,0.9600035411657125,Electricity bills
+2025-05,3.3d,0.9497745701657125,Electricity bills
+2025-06,3.3d,0.854206755394284,Electricity bills
+2025-07,3.3d,0.8435686255542841,Electricity bills
+2025-08,3.3d,0.8328720444514269,Electricity bills
+2025-09,3.3d,0.8708653653085698,Electricity bills
+2025-10,3.3d,1.024825991674284,Electricity bills
+2025-11,3.3d,0.9540999636171412,Electricity bills
+2025-12,3.3d,1.0992344492914266,Electricity bills
+2025-01,3.4a,0.9890464,Flour invoice month
+2025-02,3.4a,0.872688,Flour invoice month
+2025-03,3.4a,0.9563206000000001,Flour invoice month
+2025-04,3.4a,0.9526844,Flour invoice month
+2025-05,3.4a,0.9854102000000001,Flour invoice month
+2025-06,3.4a,0.9235948,Flour invoice month
+2025-07,3.4a,0.9963188000000002,Flour invoice month
+2025-08,3.4a,0.9526844,Flour invoice month
+2025-09,3.4a,0.963593,Flour invoice month
+2025-10,3.4a,0.981774,Flour invoice month
+2025-11,3.4a,0.9163224,Flour invoice month
+2025-12,3.4a,1.0035912,Flour invoice month
+2025-01,3.4b,0.15544754999999996,Invoice month
+2025-02,3.4b,0.13730291199999997,Invoice month
+2025-03,3.4b,0.15044777499999998,Invoice month
+2025-04,3.4b,0.149902345,Invoice month
+2025-05,3.4b,0.1549475725,Invoice month
+2025-06,3.4b,0.1453116425,Invoice month
+2025-07,3.4b,0.15690203,Invoice month
+2025-08,3.4b,0.14967508249999997,Invoice month
+2025-09,3.4b,0.1517658975,Invoice month
+2025-10,3.4b,0.1544021425,Invoice month
+2025-11,3.4b,0.14431168749999998,Invoice month
+2025-12,3.4b,0.15781108,Invoice month
+2025-01,3.5a,2.0378987826,Waste notes
+2025-02,3.5a,1.7997937701999998,Waste notes
+2025-03,3.5a,1.9748709852,Waste notes
+2025-04,3.5a,1.9678678966,Waste notes
+2025-05,3.5a,2.030895694,Waste notes
+2025-06,3.5a,1.9048400991999999,Waste notes
+2025-07,3.5a,2.0589080483999997,Waste notes
+2025-08,3.5a,1.9608648079999997,Waste notes
+2025-09,3.5a,1.9888771624,Waste notes
+2025-10,3.5a,2.0238926054,Waste notes
+2025-11,3.5a,1.8908339220000001,Waste notes
+2025-12,3.5a,2.065911137,Waste notes
+2025-01,3.5b,0.00017966220000000002,Waste notes
+2025-02,3.5b,0.00017966220000000002,Waste notes
+2025-03,3.5b,0.00017966220000000002,Waste notes
+2025-04,3.5b,0.00017966220000000002,Waste notes
+2025-05,3.5b,0.00017966220000000002,Waste notes
+2025-06,3.5b,0.00017966220000000002,Waste notes
+2025-07,3.5b,0.00017966220000000002,Waste notes
+2025-08,3.5b,0.00017966220000000002,Waste notes
+2025-09,3.5b,0.00017966220000000002,Waste notes
+2025-10,3.5b,0.00017966220000000002,Waste notes
+2025-11,3.5b,0.00017966220000000002,Waste notes
+2025-12,3.5b,0.00017966220000000002,Waste notes
+2025-01,3.6a,0.0,Flight dates
+2025-02,3.6a,0.152216064,Flight dates
+2025-03,3.6a,0.0,Flight dates
+2025-04,3.6a,0.0,Flight dates
+2025-05,3.6a,0.152216064,Flight dates
+2025-06,3.6a,0.0,Flight dates
+2025-07,3.6a,0.0,Flight dates
+2025-08,3.6a,0.152216064,Flight dates
+2025-09,3.6a,0.0,Flight dates
+2025-10,3.6a,0.0,Flight dates
+2025-11,3.6a,0.152216064,Flight dates
+2025-12,3.6a,0.0,Flight dates
+2025-01,3.6b,0.02307490734824281,Spread by production days
+2025-02,3.6b,0.02051102875399361,Spread by production days
+2025-03,3.6b,0.022220281150159744,Spread by production days
+2025-04,3.6b,0.022220281150159744,Spread by production days
+2025-05,3.6b,0.02307490734824281,Spread by production days
+2025-06,3.6b,0.02136565495207668,Spread by production days
+2025-07,3.6b,0.02307490734824281,Spread by production days
+2025-08,3.6b,0.022220281150159744,Spread by production days
+2025-09,3.6b,0.022220281150159744,Spread by production days
+2025-10,3.6b,0.02307490734824281,Spread by production days
+2025-11,3.6b,0.02136565495207668,Spread by production days
+2025-12,3.6b,0.02307490734824281,Spread by production days
+2025-01,3.7a,1.1166206814057507,Spread by production days
+2025-02,3.7a,0.9925517168051118,Spread by production days
+2025-03,3.7a,1.0752643598722045,Spread by production days
+2025-04,3.7a,1.0752643598722045,Spread by production days
+2025-05,3.7a,1.1166206814057507,Spread by production days
+2025-06,3.7a,1.033908038338658,Spread by production days
+2025-07,3.7a,1.1166206814057507,Spread by production days
+2025-08,3.7a,1.0752643598722045,Spread by production days
+2025-09,3.7a,1.0752643598722045,Spread by production days
+2025-10,3.7a,1.1166206814057507,Spread by production days
+2025-11,3.7a,1.033908038338658,Spread by production days
+2025-12,3.7a,1.1166206814057507,Spread by production days
+2025-01,3.7b,0.1229013445111821,Spread by production days
+2025-02,3.7b,0.10924563956549521,Spread by production days
+2025-03,3.7b,0.11834944286261981,Spread by production days
+2025-04,3.7b,0.11834944286261981,Spread by production days
+2025-05,3.7b,0.1229013445111821,Spread by production days
+2025-06,3.7b,0.11379754121405751,Spread by production days
+2025-07,3.7b,0.1229013445111821,Spread by production days
+2025-08,3.7b,0.11834944286261981,Spread by production days
+2025-09,3.7b,0.11834944286261981,Spread by production days
+2025-10,3.7b,0.1229013445111821,Spread by production days
+2025-11,3.7b,0.11379754121405751,Spread by production days
+2025-12,3.7b,0.1229013445111821,Spread by production days
+2025-01,3.7c,0.3129024141086262,Spread by production days
+2025-02,3.7c,0.2781354792076677,Spread by production days
+2025-03,3.7c,0.30131343580830666,Spread by production days
+2025-04,3.7c,0.30131343580830666,Spread by production days
+2025-05,3.7c,0.3129024141086262,Spread by production days
+2025-06,3.7c,0.2897244575079872,Spread by production days
+2025-07,3.7c,0.3129024141086262,Spread by production days
+2025-08,3.7c,0.30131343580830666,Spread by production days
+2025-09,3.7c,0.30131343580830666,Spread by production days
+2025-10,3.7c,0.3129024141086262,Spread by production days
+2025-11,3.7c,0.2897244575079872,Spread by production days
+2025-12,3.7c,0.3129024141086262,Spread by production days
+2025-01,3.7d,0.16163904122683703,Spread by production days
+2025-02,3.7d,0.14367914775718846,Spread by production days
+2025-03,3.7d,0.15565241007028752,Spread by production days
+2025-04,3.7d,0.15565241007028752,Spread by production days
+2025-05,3.7d,0.16163904122683703,Spread by production days
+2025-06,3.7d,0.149665778913738,Spread by production days
+2025-07,3.7d,0.16163904122683703,Spread by production days
+2025-08,3.7d,0.15565241007028752,Spread by production days
+2025-09,3.7d,0.15565241007028752,Spread by production days
+2025-10,3.7d,0.16163904122683703,Spread by production days
+2025-11,3.7d,0.149665778913738,Spread by production days
+2025-12,3.7d,0.16163904122683703,Spread by production days
+2025-01,3.12,0.0087136167,Bag purchase month
+2025-02,3.12,0.007689542159999999,Bag purchase month
+2025-03,3.12,0.0084441234,Bag purchase month
+2025-04,3.12,0.00839920785,Bag purchase month
+2025-05,3.12,0.00866870115,Bag purchase month
+2025-06,3.12,0.00812971455,Bag purchase month
+2025-07,3.12,0.0088034478,Bag purchase month
+2025-08,3.12,0.00839920785,Bag purchase month
+2025-09,3.12,0.00848903895,Bag purchase month
+2025-10,3.12,0.00866870115,Bag purchase month
+2025-11,3.12,0.008084799,Bag purchase month
+2025-12,3.12,0.00884836335,Bag purchase month

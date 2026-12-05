@@ -1,0 +1,11 @@
+scope,source,quantity,unit
+Scope 1,Stationary diesel (generator and ovens),143734.0,L
+Scope 1,Van diesel,10214.6,L
+Scope 1,Tricycle petrol,4352.0,L
+Scope 2,Grid electricity,193410.0,kWh
+Scope 3 cat. 1,Bread bags (LDPE),11281.0,kg
+Scope 3 cat. 1,"Flour (wheat, 50 kg bags)",790250.0,kg
+Scope 3 cat. 1,Margarine (bakery),63205.0,kg
+Scope 3 cat. 1,Salt,13823.0,kg
+Scope 3 cat. 1,Sugar (refined),79000.0,kg
+Scope 3 cat. 1,Yeast (fresh),31605.0,kg

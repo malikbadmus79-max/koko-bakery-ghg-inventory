@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Third-party downloads (not redistributed; see docs/factor_register.md for sources)
+*conversion-factors*.xlsx
+*conversion_factors*.xlsx
+ghg-conversion-factors*.xlsx
+Agribalyse*.csv
+agribalyse*.csv
+*ember*.csv
+*Ember*.csv

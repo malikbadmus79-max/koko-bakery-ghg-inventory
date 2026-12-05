@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.xlsx binary
+*.pdf binary
+
+# Frozen synthetic records: keep byte-exact (CRLF from Python's csv module)
+# so the SHA-256 hashes in docs/data_freeze.md verify on a fresh clone.
+data/synthetic/*.csv -text

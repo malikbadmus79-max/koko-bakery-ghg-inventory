@@ -1,0 +1,13 @@
+month,account,kwh,tariff_ngn_per_kwh,amount_ngn,estimated
+2025-01,Ikeja distribution company (fictional account),17546.0,70.0,1228199.0,False
+2025-02,Ikeja distribution company (fictional account),15842.0,70.0,1108954.0,False
+2025-03,Ikeja distribution company (fictional account),16493.0,70.0,1154527.0,False
+2025-04,Ikeja distribution company (fictional account),16424.0,70.0,1149698.0,False
+2025-05,Ikeja distribution company (fictional account),16249.0,70.0,1137462.0,False
+2025-06,Ikeja distribution company (fictional account),14614.0,70.0,1023003.0,False
+2025-07,,14432.0,,,True
+2025-08,Ikeja distribution company (fictional account),14249.0,70.0,997430.0,False
+2025-09,Ikeja distribution company (fictional account),14899.0,70.0,1042938.0,False
+2025-10,Ikeja distribution company (fictional account),17533.0,70.0,1227311.0,False
+2025-11,Ikeja distribution company (fictional account),16323.0,70.0,1142594.0,False
+2025-12,Ikeja distribution company (fictional account),18806.0,70.0,1316416.0,False

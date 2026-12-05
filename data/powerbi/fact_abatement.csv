@@ -1,0 +1,10 @@
+option,scope,tCO2e_avoided,capex_ngn_m,life_years,annual_cost_ngn_m,ngn_per_tCO2e,note
+Thinner bread bags (6 g to 5 g),3,5.591730375635001,0.0,1,-5.6405,-1008721.7410513039,Supplier specification change
+Cut unsold bread from 3% to 2%,"1,3",24.71302169863723,1.0,3,-17.347403642918874,-701953.9680117497,Demand forecasting with distributors
+"Oven efficiency (scheduling, burner tuning)",1,42.0341150328204,3.0,5,-16.599233269282085,-394899.0779589706,10% of oven diesel; JRC best practice 7.5–11%
+Recipe: sugar from 10% to 8% of flour,3,50.56,0.0,1,-18.54,-366693.0379746835,₦2m a year for product testing; customer acceptance risk
+Oven fuel switch: diesel to LPG,1,87.02593392597294,8.0,10,-29.998756476222965,-344710.53768570727,Burner conversion of 2 rack ovens (capex judgement)
+Solar + battery to replace the generator,1,57.46815954809999,0.0,10,-16.550591500000003,-287995.85074840277,Cost via Hidden Power Plant LCOE; diesel saving incl. 10% maintenance
+Delivery route planning,1,3.4227616925040003,0.0,1,-0.9536056773333333,-278607.09070741676,Route software
+Refrigerant leak checks,1,3.4917499999999997,0.0,1,0.3,85916.80389489511,Quarterly checks by a certified technician
+Electric tricycles (6),"1,2",9.835703412800655,30.0,6,3.8805567970215034,394537.8011267767,₦5m each (judgement)

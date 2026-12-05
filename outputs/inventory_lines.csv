@@ -1,0 +1,28 @@
+line,scope,category,source,activity,unit,factor,factor_unit,tCO2e,factor_ids,dq_reliability,dq_completeness,dq_time,dq_geography,dq_technology,dq_mean,share_%
+1.1,Scope 1,Stationary combustion,"Diesel, generator and ovens",143734.0,L,2.6921608559999997,kg CO2e/L,386.95504847630394,F1 F2 F5 F8,2,1,1,2,2,1.6,21.167113983686495
+1.2,Scope 1,Mobile combustion,"Diesel, delivery vans",10214.6,L,2.7187524,kg CO2e/L,27.770968265040004,F1 F2 F6 F8,1,1,1,2,2,1.4,1.5191202518693572
+1.3,Scope 1,Mobile combustion,"Petrol, tricycles",4352.0,L,2.3453805261,kg CO2e/L,10.2070960495872,F3 F4 F7 F9,1,1,1,2,3,1.6,0.5583459018684414
+1.4,Scope 1,Fugitive,R-410A recharged (AC),1.0,kg,2255.5,kg CO2e/kg,2.2555,G5 G6 G9,2,3,1,1,1,1.6,0.12337977183189147
+1.5,Scope 1,Fugitive,R-404A recharged (cold room),1.0,kg,4728.0,kg CO2e/kg,4.728,G6 G7 G8 G10,2,3,1,1,1,1.6,0.25862982098035153
+2.1,Scope 2,Purchased electricity (location-based),Grid electricity,193410.0,kWh,0.36629773714285724,kg CO2e/kWh,70.84564534080002,E2,2,2,1,1,4,2.0,3.8753799855601914
+3.1a,Scope 3,Cat. 1 Purchased goods,Wheat flour,790250.0,kg,0.791,kg CO2e/kg,625.08775,S1,1,1,2,4,3,2.2,34.19338681884745
+3.1b,Scope 3,Cat. 1 Purchased goods,Sugar,79000.0,kg,3.2,kg CO2e/kg,252.8,S2,1,1,3,3,3,2.2,13.828599565108476
+3.1c,Scope 3,Cat. 1 Purchased goods,Margarine,63205.0,kg,2.58,kg CO2e/kg,163.06889999999999,S3,1,1,2,4,3,2.2,8.920152371925305
+3.1d,Scope 3,Cat. 1 Purchased goods,Fresh yeast (proxy factor),31605.0,kg,2.11,kg CO2e/kg,66.68655,S4,1,1,2,4,5,2.6,3.6478702386415525
+3.1e,Scope 3,Cat. 1 Purchased goods,Salt,13823.0,kg,0.632,kg CO2e/kg,8.736136,S5,1,1,2,4,2,2.0,0.4778818294712361
+3.1f,Scope 3,Cat. 1 Purchased goods,LDPE bread bags,11.281,t,2965.0779,kg CO2e/t,33.4490437899,S6,1,1,2,3,2,1.8,1.8297208560376008
+3.3a,Scope 3,Cat. 3 Fuel and energy,"Well-to-tank, diesel (provisional)",153948.6,L,0.6320999999999999,kg CO2e/L,97.31091005999998,S8,2,1,2,3,3,2.2,5.3230759831330134
+3.3b,Scope 3,Cat. 3 Fuel and energy,"Well-to-tank, petrol (provisional)",4352.0,L,0.60396405,kg CO2e/L,2.6284515456,S8,2,1,2,3,3,2.2,0.14378086985914895
+3.3c,Scope 3,Cat. 3 Fuel and energy,Grid transmission losses,193410.0,kWh,0.03310267618842298,kg CO2e/kWh,6.4023886016028895,E1 E3,2,2,1,1,3,1.8,0.35022178889153943
+3.3d,Scope 3,Cat. 3 Fuel and energy,Upstream of grid electricity (lifecycle minus direct),193410.0,kWh,0.05845126285714275,kg CO2e/kWh,11.30505874919998,E1 E2,3,2,1,1,4,2.2,0.6184063706594644
+3.4a,Scope 3,Cat. 4 Upstream transport,"Flour, mill to bakery (40 km)",31610.0,t-km,0.36362,kg CO2e/t-km,11.4940282,S7,4,2,2,4,3,3.0,0.6287433281956667
+3.4b,Scope 3,Cat. 4 Upstream transport,Other inputs (25 km),4972.849999999999,t-km,0.36362,kg CO2e/t-km,1.8082277169999998,S7,4,2,2,4,3,3.0,0.09891320024099402
+3.5a,Scope 3,Cat. 5 Waste,Bread waste to landfill,33.85,t,700.30886,kg CO2e/t,23.705454911,S9,2,2,2,4,3,2.6,1.2967296023455426
+3.5b,Scope 3,Cat. 5 Waste,Plastic offcuts to landfill,0.24,t,8.98311,kg CO2e/t,0.0021559464,S9,2,2,2,4,3,2.6,0.00011793401680948253
+3.6a,Scope 3,Cat. 6 Business travel,Flights Lagos–Abuja (8 legs),4492.8,passenger-km,0.13552,kg CO2e/pkm,0.608864256,S11,2,1,1,4,2,2.0,0.033305933487862725
+3.6b,Scope 3,Cat. 6 Business travel,Taxis,1800.0,passenger-km,0.14861,kg CO2e/pkm,0.267498,S10,3,2,1,4,3,2.6,0.014632605721785551
+3.7a,Scope 3,Cat. 7 Commuting,Danfo bus,124646.40000000001,passenger-km,0.10385,kg CO2e/pkm,12.94452864,S10,3,2,1,4,4,2.8,0.7080882243735688
+3.7b,Scope 3,Cat. 7 Commuting,Tricycle (shared by 3),51379.2,passenger-km,0.02773,kg CO2e/pkm,1.424745216,S10,3,2,1,4,5,3.0,0.07793604064227841
+3.7c,Scope 3,Cat. 7 Commuting,Motorcycle taxi,43603.2,km,0.08319,kg CO2e/km,3.6273502079999997,S10,3,2,1,4,4,2.8,0.19842236356346887
+3.7d,Scope 3,Cat. 7 Commuting,Private car,10828.8,km,0.17304,kg CO2e/km,1.8738155519999997,S10,3,2,1,4,3,2.6,0.10250096885870527
+3.12,Scope 3,Cat. 12 End of life,Bread bags to landfill,11.281,t,8.98311,kg CO2e/t,0.10133846391,S9,2,2,2,4,3,2.6,0.005543390181782385

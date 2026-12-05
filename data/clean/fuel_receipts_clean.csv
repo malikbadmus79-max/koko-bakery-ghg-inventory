@@ -1,0 +1,227 @@
+receipt_no,date,supplier,fuel,quantity,unit,amount_ngn,used_for,litres,month,implied_price
+R5001,2025-01-01,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1804752,Generator and ovens,1325.0,2025-01,1362.0769811320754
+R5010,2025-01-01,Fuel card (fictional),Diesel (AGO),188.7,litres,249969,Delivery vans,188.7,2025-01,1324.689984101749
+R5011,2025-01-01,Fuel card (fictional),Petrol (PMS),86.4,litres,96946,Tricycles,86.4,2025-01,1122.0601851851852
+R5002,2025-01-04,Ikeja Energy Depot (fictional),Diesel (AGO),1321.0,litres,1800974,Generator and ovens,1321.0,2025-01,1363.3414080242242
+R5003,2025-01-08,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1888009,Generator and ovens,1400.0,2025-01,1348.577857142857
+R5012,2025-01-08,Fuel card (fictional),Diesel (AGO),188.7,litres,249969,Delivery vans,188.7,2025-01,1324.689984101749
+R5013,2025-01-08,Fuel card (fictional),Petrol (PMS),86.4,litres,96946,Tricycles,86.4,2025-01,1122.0601851851852
+R5004,2025-01-11,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1892416,Generator and ovens,1400.0,2025-01,1351.7257142857143
+R5005,2025-01-15,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1735182,Generator and ovens,1325.0,2025-01,1309.571320754717
+R5014,2025-01-15,Fuel card (fictional),Diesel (AGO),188.7,litres,249969,Delivery vans,188.7,2025-01,1324.689984101749
+R5015,2025-01-15,Fuel card (fictional),Petrol (PMS),86.4,litres,96946,Tricycles,86.4,2025-01,1122.0601851851852
+R5006,2025-01-18,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1748172,Generator and ovens,1325.0,2025-01,1319.3750943396226
+R5007,2025-01-22,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1866360,Generator and ovens,1400.0,2025-01,1333.1142857142856
+R5016,2025-01-22,Fuel card (fictional),Diesel (AGO),188.7,litres,249969,Delivery vans,188.7,2025-01,1324.689984101749
+R5017,2025-01-22,Fuel card (fictional),Petrol (PMS),86.4,litres,96946,Tricycles,86.4,2025-01,1122.0601851851852
+R5008,2025-01-25,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1854080,Generator and ovens,1400.0,2025-01,1324.3428571428572
+R5009,2025-01-29,Ikeja Energy Depot (fictional),Diesel (AGO),1321.0,litres,1780763,Generator and ovens,1321.0,2025-01,1348.0416351249053
+R5018,2025-01-29,Fuel card (fictional),Diesel (AGO),94.4,litres,124984,Delivery vans,94.4,2025-01,1323.9830508474574
+R5019,2025-01-29,Fuel card (fictional),Petrol (PMS),43.2,litres,48473,Tricycles,43.2,2025-01,1122.0601851851852
+R5020,2025-02-01,Ikeja Energy Depot (fictional),Diesel (AGO),1319.0,litres,1604582,Generator and ovens,1319.0,2025-02,1216.5140257771038
+R5028,2025-02-01,Fuel card (fictional),Diesel (AGO),195.7,litres,239181,Delivery vans,195.7,2025-02,1222.1819110884007
+R5029,2025-02-01,Fuel card (fictional),Petrol (PMS),82.7,litres,80667,Tricycles,82.7,2025-02,975.4171704957678
+R5021,2025-02-05,Ikeja Energy Depot (fictional),Diesel (AGO),1319.0,litres,1620564,Generator and ovens,1319.0,2025-02,1228.6307808946171
+R5022,2025-02-08,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1620044,Generator and ovens,1325.0,2025-02,1222.6747169811322
+R5030,2025-02-08,Fuel card (fictional),Diesel (AGO),195.7,litres,239181,Delivery vans,195.7,2025-02,1222.1819110884007
+R5031,2025-02-08,Fuel card (fictional),Petrol (PMS),82.7,litres,80667,Tricycles,82.7,2025-02,975.4171704957678
+R5023,2025-02-12,Ikeja Energy Depot (fictional),Diesel (AGO),1319.0,litres,1596420,Generator and ovens,1319.0,2025-02,1210.3260045489008
+R5024,2025-02-15,Ikeja Energy Depot (fictional),Diesel (AGO),1319.0,litres,1597042,Generator and ovens,1319.0,2025-02,1210.797573919636
+R5032,2025-02-15,Fuel card (fictional),Diesel (AGO),195.7,litres,239181,Delivery vans,195.7,2025-02,1222.1819110884007
+R5033,2025-02-15,Fuel card (fictional),Petrol (PMS),82.7,litres,80667,Tricycles,82.7,2025-02,975.4171704957678
+R5025,2025-02-19,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1622934,Generator and ovens,1325.0,2025-02,1224.8558490566038
+R5026,2025-02-22,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1664629,Generator and ovens,1325.0,2025-02,1256.3237735849057
+R5034,2025-02-22,Fuel card (fictional),Diesel (AGO),195.7,litres,239181,Delivery vans,195.7,2025-02,1222.1819110884007
+R5035,2025-02-22,Fuel card (fictional),Petrol (PMS),82.7,litres,80667,Tricycles,82.7,2025-02,975.4171704957678
+R5027,2025-02-26,Ikeja Energy Depot (fictional),Diesel (AGO),1319.0,litres,1600673,Generator and ovens,1319.0,2025-02,1213.5504169825626
+R5036,2025-03-01,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1952220,Generator and ovens,1400.0,2025-03,1394.442857142857
+R5045,2025-03-01,Fuel card (fictional),Diesel (AGO),202.2,litres,280367,Delivery vans,202.2,2025-03,1386.5825914935708
+R5046,2025-03-01,Fuel card (fictional),Petrol (PMS),84.1,litres,82035,Tricycles,84.1,2025-03,975.4458977407849
+R5037,2025-03-05,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1927221,Generator and ovens,1400.0,2025-03,1376.5864285714285
+R5038,2025-03-08,Ikeja Energy Depot (fictional),Diesel (AGO),1305.0,litres,1862397,Generator and ovens,1305.0,2025-03,1427.1241379310345
+R5047,2025-03-08,Fuel card (fictional),Diesel (AGO),202.2,litres,280367,Delivery vans,202.2,2025-03,1386.5825914935708
+R5048,2025-03-08,Fuel card (fictional),Petrol (PMS),84.1,litres,82035,Tricycles,84.1,2025-03,975.4458977407849
+R5039,2025-03-12,Ikeja Energy Depot (fictional),Diesel (AGO),1305.0,litres,1800760,Generator and ovens,1305.0,2025-03,1379.8927203065134
+R5040,2025-03-15,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1807038,Generator and ovens,1300.0,2025-03,1390.0292307692307
+R5049,2025-03-15,Fuel card (fictional),Diesel (AGO),202.2,litres,280367,Delivery vans,202.2,2025-03,1386.5825914935708
+R5050,2025-03-15,Fuel card (fictional),Petrol (PMS),84.1,litres,82035,Tricycles,84.1,2025-03,975.4458977407849
+R5041,2025-03-19,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1962190,Generator and ovens,1400.0,2025-03,1401.5642857142857
+R5042,2025-03-22,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1934130,Generator and ovens,1400.0,2025-03,1381.5214285714285
+R5051,2025-03-22,Fuel card (fictional),Diesel (AGO),202.2,litres,280367,Delivery vans,202.2,2025-03,1386.5825914935708
+R5052,2025-03-22,Fuel card (fictional),Petrol (PMS),84.1,litres,82035,Tricycles,84.1,2025-03,975.4458977407849
+R5043,2025-03-26,Ikeja Energy Depot (fictional),Diesel (AGO),1305.0,litres,1843400,Generator and ovens,1305.0,2025-03,1412.5670498084291
+R5044,2025-03-29,Ikeja Energy Depot (fictional),Diesel (AGO),1305.0,litres,1860086,Generator and ovens,1305.0,2025-03,1425.3532567049808
+R5053,2025-03-29,Fuel card (fictional),Diesel (AGO),67.4,litres,93456,Delivery vans,67.4,2025-03,1386.587537091988
+R5054,2025-03-29,Fuel card (fictional),Petrol (PMS),28.0,litres,27345,Tricycles,28.0,2025-03,976.6071428571429
+R5055,2025-04-01,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1792909,Generator and ovens,1200.0,2025-04,1494.0908333333334
+R5064,2025-04-01,Fuel card (fictional),Diesel (AGO),193.4,litres,288056,Delivery vans,193.4,2025-04,1489.4312306101344
+R5065,2025-04-01,Fuel card (fictional),Petrol (PMS),82.5,litres,87798,Tricycles,82.5,2025-04,1064.2181818181818
+R5056,2025-04-04,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1994282,Generator and ovens,1300.0,2025-04,1534.063076923077
+R5057,2025-04-08,Ikeja Energy Depot (fictional),Diesel (AGO),1299.0,litres,1931015,Generator and ovens,1299.0,2025-04,1486.5396458814473
+R5066,2025-04-08,Fuel card (fictional),Diesel (AGO),193.4,litres,288056,Delivery vans,193.4,2025-04,1489.4312306101344
+R5067,2025-04-08,Fuel card (fictional),Petrol (PMS),82.5,litres,87798,Tricycles,82.5,2025-04,1064.2181818181818
+R5058,2025-04-11,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1969677,Generator and ovens,1300.0,2025-04,1515.1361538461538
+R5059,2025-04-15,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1954415,Generator and ovens,1300.0,2025-04,1503.3961538461538
+R5068,2025-04-15,Fuel card (fictional),Diesel (AGO),193.4,litres,288056,Delivery vans,193.4,2025-04,1489.4312306101344
+R5069,2025-04-15,Fuel card (fictional),Petrol (PMS),82.5,litres,87798,Tricycles,82.5,2025-04,1064.2181818181818
+R5060,2025-04-18,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1912331,Generator and ovens,1300.0,2025-04,1471.023846153846
+R5061,2025-04-22,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1958860,Generator and ovens,1300.0,2025-04,1506.8153846153846
+R5070,2025-04-22,Fuel card (fictional),Diesel (AGO),193.4,litres,288056,Delivery vans,193.4,2025-04,1489.4312306101344
+R5071,2025-04-22,Fuel card (fictional),Petrol (PMS),82.5,litres,87798,Tricycles,82.5,2025-04,1064.2181818181818
+R5062,2025-04-25,Ikeja Energy Depot (fictional),Diesel (AGO),52.0,jerrycans (25 L),1977810,Generator and ovens,1300.0,2025-04,1521.3923076923077
+R5063,2025-04-29,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1836362,Generator and ovens,1200.0,2025-04,1530.3016666666667
+R5072,2025-04-29,Fuel card (fictional),Diesel (AGO),64.5,litres,96019,Delivery vans,64.5,2025-04,1488.6666666666667
+R5073,2025-04-29,Fuel card (fictional),Petrol (PMS),27.5,litres,29266,Tricycles,27.5,2025-04,1064.2181818181818
+R5074,2025-05-01,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2067801,Generator and ovens,1400.0,2025-05,1477.0007142857144
+R5083,2025-05-01,Fuel card (fictional),Diesel (AGO),188.2,litres,274498,Delivery vans,188.2,2025-05,1458.5441020191288
+R5084,2025-05-01,Fuel card (fictional),Petrol (PMS),85.8,litres,92457,Tricycles,85.8,2025-05,1077.5874125874127
+R5075,2025-05-05,Ikeja Energy Depot (fictional),Diesel (AGO),1354.0,litres,1951900,Generator and ovens,1354.0,2025-05,1441.5805022156574
+R5076,2025-05-08,Ikeja Energy Depot (fictional),Diesel (AGO),54.0,jerrycans (25 L),1966027,Generator and ovens,1350.0,2025-05,1456.3162962962963
+R5085,2025-05-08,Fuel card (fictional),Diesel (AGO),188.2,litres,274498,Delivery vans,188.2,2025-05,1458.5441020191288
+R5086,2025-05-08,Fuel card (fictional),Petrol (PMS),85.8,litres,92457,Tricycles,85.8,2025-05,1077.5874125874127
+R5077,2025-05-12,Ikeja Energy Depot (fictional),Diesel (AGO),54.0,jerrycans (25 L),1961904,Generator and ovens,1350.0,2025-05,1453.2622222222221
+R5078,2025-05-15,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2066835,Generator and ovens,1400.0,2025-05,1476.3107142857143
+R5087,2025-05-15,Fuel card (fictional),Diesel (AGO),188.2,litres,274498,Delivery vans,188.2,2025-05,1458.5441020191288
+R5088,2025-05-15,Fuel card (fictional),Petrol (PMS),85.8,litres,92457,Tricycles,85.8,2025-05,1077.5874125874127
+R5079,2025-05-19,Ikeja Energy Depot (fictional),Diesel (AGO),1354.0,litres,1950162,Generator and ovens,1354.0,2025-05,1440.2968980797637
+R5080,2025-05-22,Ikeja Energy Depot (fictional),Diesel (AGO),1354.0,litres,1961210,Generator and ovens,1354.0,2025-05,1448.4564254062038
+R5089,2025-05-22,Fuel card (fictional),Diesel (AGO),188.2,litres,274498,Delivery vans,188.2,2025-05,1458.5441020191288
+R5090,2025-05-22,Fuel card (fictional),Petrol (PMS),85.8,litres,92457,Tricycles,85.8,2025-05,1077.5874125874127
+R5081,2025-05-26,Ikeja Energy Depot (fictional),Diesel (AGO),54.0,jerrycans (25 L),1978387,Generator and ovens,1350.0,2025-05,1465.4718518518519
+R5082,2025-05-29,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2048741,Generator and ovens,1400.0,2025-05,1463.3864285714285
+R5091,2025-05-29,Fuel card (fictional),Diesel (AGO),94.1,litres,137249,Delivery vans,94.1,2025-05,1458.5441020191288
+R5092,2025-05-29,Fuel card (fictional),Petrol (PMS),42.9,litres,46229,Tricycles,42.9,2025-05,1077.5990675990677
+R5093,2025-06-02,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2075786,Generator and ovens,1313.0,2025-06,1580.948971820259
+R5102,2025-06-02,Fuel card (fictional),Diesel (AGO),190.6,litres,297009,Delivery vans,190.6,2025-06,1558.2843651626442
+R5103,2025-06-02,Fuel card (fictional),Petrol (PMS),80.4,litres,88482,Tricycles,80.4,2025-06,1100.5223880597014
+R5094,2025-06-05,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2027038,Generator and ovens,1313.0,2025-06,1543.8217821782177
+R5095,2025-06-09,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2221003,Generator and ovens,1400.0,2025-06,1586.4307142857142
+R5104,2025-06-09,Fuel card (fictional),Diesel (AGO),190.6,litres,297009,Delivery vans,190.6,2025-06,1558.2843651626442
+R5105,2025-06-09,Fuel card (fictional),Petrol (PMS),80.4,litres,88482,Tricycles,80.4,2025-06,1100.5223880597014
+R5096,2025-06-12,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),2083803,Generator and ovens,1325.0,2025-06,1572.6815094339622
+R5097,2025-06-16,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2014940,Generator and ovens,1313.0,2025-06,1534.6077684691545
+R5106,2025-06-16,Fuel card (fictional),Diesel (AGO),190.6,litres,297009,Delivery vans,190.6,2025-06,1558.2843651626442
+R5107,2025-06-16,Fuel card (fictional),Petrol (PMS),80.4,litres,88482,Tricycles,80.4,2025-06,1100.5223880597014
+R5098,2025-06-19,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2025953,Generator and ovens,1313.0,2025-06,1542.995430312262
+R5099,2025-06-23,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),2124288,Generator and ovens,1325.0,2025-06,1603.2362264150943
+R5108,2025-06-23,Fuel card (fictional),Diesel (AGO),190.6,litres,297009,Delivery vans,190.6,2025-06,1558.2843651626442
+R5109,2025-06-23,Fuel card (fictional),Petrol (PMS),80.4,litres,88482,Tricycles,80.4,2025-06,1100.5223880597014
+R5100,2025-06-26,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2073965,Generator and ovens,1313.0,2025-06,1579.5620715917746
+R5101,2025-06-30,Ikeja Energy Depot (fictional),Diesel (AGO),1313.0,litres,2084473,Generator and ovens,1313.0,2025-06,1587.5651180502666
+R5110,2025-06-30,Fuel card (fictional),Diesel (AGO),31.8,litres,49501,Delivery vans,31.8,2025-06,1556.6352201257862
+R5111,2025-06-30,Fuel card (fictional),Petrol (PMS),13.4,litres,14747,Tricycles,13.4,2025-06,1100.5223880597014
+R5112,2025-07-01,Ikeja Energy Depot (fictional),Diesel (AGO),1423.0,litres,2359341,Generator and ovens,1423.0,2025-07,1658.004919184821
+R5121,2025-07-01,Fuel card (fictional),Diesel (AGO),197.3,litres,327242,Delivery vans,197.3,2025-07,1658.6011150532183
+R5122,2025-07-01,Fuel card (fictional),Petrol (PMS),84.9,litres,93442,Tricycles,84.9,2025-07,1100.6124852767962
+R5113,2025-07-04,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2327510,Generator and ovens,1400.0,2025-07,1662.5071428571428
+R5114,2025-07-08,Ikeja Energy Depot (fictional),Diesel (AGO),1423.0,litres,2353820,Generator and ovens,1423.0,2025-07,1654.125087842586
+R5123,2025-07-08,Fuel card (fictional),Diesel (AGO),197.3,litres,327242,Delivery vans,197.3,2025-07,1658.6011150532183
+R5124,2025-07-08,Fuel card (fictional),Petrol (PMS),84.9,litres,93442,Tricycles,84.9,2025-07,1100.6124852767962
+R5115,2025-07-11,Ikeja Energy Depot (fictional),Diesel (AGO),1423.0,litres,2386631,Generator and ovens,1423.0,2025-07,1677.1827125790583
+R5116,2025-07-15,Ikeja Energy Depot (fictional),Diesel (AGO),57.0,jerrycans (25 L),2355821,Generator and ovens,1425.0,2025-07,1653.2077192982456
+R5125,2025-07-15,Fuel card (fictional),Diesel (AGO),197.3,litres,327242,Delivery vans,197.3,2025-07,1658.6011150532183
+R5126,2025-07-15,Fuel card (fictional),Petrol (PMS),84.9,litres,93442,Tricycles,84.9,2025-07,1100.6124852767962
+R5117,2025-07-18,Ikeja Energy Depot (fictional),Diesel (AGO),57.0,jerrycans (25 L),2318023,Generator and ovens,1425.0,2025-07,1626.6828070175438
+R5118,2025-07-22,Ikeja Energy Depot (fictional),Diesel (AGO),1423.0,litres,2343343,Generator and ovens,1423.0,2025-07,1646.7624736472242
+R5127,2025-07-22,Fuel card (fictional),Diesel (AGO),197.3,litres,327242,Delivery vans,197.3,2025-07,1658.6011150532183
+R5128,2025-07-22,Fuel card (fictional),Petrol (PMS),84.9,litres,93442,Tricycles,84.9,2025-07,1100.6124852767962
+R5119,2025-07-25,Ikeja Energy Depot (fictional),Diesel (AGO),57.0,jerrycans (25 L),2352586,Generator and ovens,1425.0,2025-07,1650.9375438596492
+R5120,2025-07-29,Ikeja Energy Depot (fictional),Diesel (AGO),57.0,jerrycans (25 L),2420054,Generator and ovens,1425.0,2025-07,1698.2835087719297
+R5129,2025-07-29,Fuel card (fictional),Diesel (AGO),98.7,litres,163621,Delivery vans,98.7,2025-07,1657.7608915906787
+R5130,2025-07-29,Fuel card (fictional),Petrol (PMS),42.5,litres,46721,Tricycles,42.5,2025-07,1099.3176470588235
+R5131,2025-08-01,Ikeja Energy Depot (fictional),Diesel (AGO),55.0,jerrycans (25 L),2095721,Generator and ovens,1375.0,2025-08,1524.1607272727272
+R5140,2025-08-01,Fuel card (fictional),Diesel (AGO),206.3,litres,312725,Delivery vans,206.3,2025-08,1515.874939408628
+R5141,2025-08-01,Fuel card (fictional),Petrol (PMS),82.5,litres,81073,Tricycles,82.5,2025-08,982.7030303030303
+R5132,2025-08-05,Ikeja Energy Depot (fictional),Diesel (AGO),1373.0,litres,2080567,Generator and ovens,1373.0,2025-08,1515.3437727603787
+R5133,2025-08-08,Ikeja Energy Depot (fictional),Diesel (AGO),1373.0,litres,2068727,Generator and ovens,1373.0,2025-08,1506.7203204661325
+R5142,2025-08-08,Fuel card (fictional),Diesel (AGO),206.3,litres,312725,Delivery vans,206.3,2025-08,1515.874939408628
+R5143,2025-08-08,Fuel card (fictional),Petrol (PMS),82.5,litres,81073,Tricycles,82.5,2025-08,982.7030303030303
+R5134,2025-08-12,Ikeja Energy Depot (fictional),Diesel (AGO),1373.0,litres,2141405,Generator and ovens,1373.0,2025-08,1559.654042243263
+R5135,2025-08-15,Ikeja Energy Depot (fictional),Diesel (AGO),1373.0,litres,2100403,Generator and ovens,1373.0,2025-08,1529.7909686817188
+R5144,2025-08-15,Fuel card (fictional),Diesel (AGO),206.3,litres,312725,Delivery vans,206.3,2025-08,1515.874939408628
+R5145,2025-08-15,Fuel card (fictional),Petrol (PMS),82.5,litres,81073,Tricycles,82.5,2025-08,982.7030303030303
+R5136,2025-08-19,Ikeja Energy Depot (fictional),Diesel (AGO),55.0,jerrycans (25 L),2109508,Generator and ovens,1375.0,2025-08,1534.1876363636363
+R5137,2025-08-22,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2083441,Generator and ovens,1400.0,2025-08,1488.172142857143
+R5146,2025-08-22,Fuel card (fictional),Diesel (AGO),206.3,litres,312725,Delivery vans,206.3,2025-08,1515.874939408628
+R5147,2025-08-22,Fuel card (fictional),Petrol (PMS),82.5,litres,81073,Tricycles,82.5,2025-08,982.7030303030303
+R5138,2025-08-26,Ikeja Energy Depot (fictional),Diesel (AGO),55.0,jerrycans (25 L),2055719,Generator and ovens,1375.0,2025-08,1495.0683636363635
+R5139,2025-08-29,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2094584,Generator and ovens,1400.0,2025-08,1496.1314285714286
+R5148,2025-08-29,Fuel card (fictional),Diesel (AGO),68.8,litres,104242,Delivery vans,68.8,2025-08,1515.1453488372094
+R5149,2025-08-29,Fuel card (fictional),Petrol (PMS),27.5,litres,27024,Tricycles,27.5,2025-08,982.6909090909091
+R5150,2025-09-01,Ikeja Energy Depot (fictional),Diesel (AGO),1367.0,litres,1586299,Generator and ovens,1367.0,2025-09,1160.4235552304317
+R5159,2025-09-01,Fuel card (fictional),Diesel (AGO),2071.0,litres,241912,Delivery vans,207.1,2025-09,116.8092708836311
+R5160,2025-09-01,Fuel card (fictional),Petrol (PMS),80.1,litres,76739,Tricycles,80.1,2025-09,958.039950062422
+R5151,2025-09-04,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1672594,Generator and ovens,1400.0,2025-09,1194.71
+R5152,2025-09-08,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1631564,Generator and ovens,1400.0,2025-09,1165.402857142857
+R5161,2025-09-08,Fuel card (fictional),Diesel (AGO),207.1,litres,241912,Delivery vans,207.1,2025-09,1168.092708836311
+R5162,2025-09-08,Fuel card (fictional),Petrol (PMS),80.1,litres,76739,Tricycles,80.1,2025-09,958.039950062422
+R5153,2025-09-11,Ikeja Energy Depot (fictional),Diesel (AGO),1367.0,litres,1626365,Generator and ovens,1367.0,2025-09,1189.7329919531821
+R5154,2025-09-15,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1644873,Generator and ovens,1400.0,2025-09,1174.9092857142857
+R5163,2025-09-15,Fuel card (fictional),Diesel (AGO),207.1,litres,241912,Delivery vans,207.1,2025-09,1168.092708836311
+R5164,2025-09-15,Fuel card (fictional),Petrol (PMS),80.1,litres,76739,Tricycles,80.1,2025-09,958.039950062422
+R5155,2025-09-18,Ikeja Energy Depot (fictional),Diesel (AGO),1367.0,litres,1603445,Generator and ovens,1367.0,2025-09,1172.966349670812
+R5156,2025-09-22,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1609944,Generator and ovens,1400.0,2025-09,1149.96
+R5165,2025-09-22,Fuel card (fictional),Diesel (AGO),207.1,litres,241912,Delivery vans,207.1,2025-09,1168.092708836311
+R5166,2025-09-22,Fuel card (fictional),Petrol (PMS),80.1,litres,76739,Tricycles,80.1,2025-09,958.039950062422
+R5157,2025-09-25,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1657896,Generator and ovens,1400.0,2025-09,1184.2114285714285
+R5158,2025-09-29,Ikeja Energy Depot (fictional),Diesel (AGO),55.0,jerrycans (25 L),1621365,Generator and ovens,1375.0,2025-09,1179.1745454545455
+R5167,2025-09-29,Fuel card (fictional),Diesel (AGO),69.0,litres,80637,Delivery vans,69.0,2025-09,1168.6521739130435
+R5168,2025-09-29,Fuel card (fictional),Petrol (PMS),26.7,litres,25580,Tricycles,26.7,2025-09,958.0524344569288
+R5169,2025-10-01,Ikeja Energy Depot (fictional),Diesel (AGO),1335.0,litres,1884258,Generator and ovens,1335.0,2025-10,1411.429213483146
+R5178,2025-10-01,Fuel card (fictional),Diesel (AGO),199.5,litres,286294,Delivery vans,199.5,2025-10,1435.0576441102758
+R5179,2025-10-01,Fuel card (fictional),Petrol (PMS),80.7,litres,81852,Tricycles,80.7,2025-10,1014.2750929368029
+R5170,2025-10-04,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2002386,Generator and ovens,1400.0,2025-10,1430.2757142857142
+R5171,2025-10-08,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2016745,Generator and ovens,1400.0,2025-10,1440.5321428571428
+R5180,2025-10-08,Fuel card (fictional),Diesel (AGO),199.5,litres,286294,Delivery vans,199.5,2025-10,1435.0576441102758
+R5181,2025-10-08,Fuel card (fictional),Petrol (PMS),80.7,litres,81852,Tricycles,80.7,2025-10,1014.2750929368029
+R5172,2025-10-11,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2061787,Generator and ovens,1400.0,2025-10,1472.705
+R5173,2025-10-15,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2041325,Generator and ovens,1400.0,2025-10,1458.0892857142858
+R5182,2025-10-15,Fuel card (fictional),Diesel (AGO),199.5,litres,286294,Delivery vans,199.5,2025-10,1435.0576441102758
+R5183,2025-10-15,Fuel card (fictional),Petrol (PMS),80.7,litres,81852,Tricycles,80.7,2025-10,1014.2750929368029
+R5174,2025-10-18,Ikeja Energy Depot (fictional),Diesel (AGO),1335.0,litres,1916320,Generator and ovens,1335.0,2025-10,1435.4456928838952
+R5175,2025-10-22,Ikeja Energy Depot (fictional),Diesel (AGO),1335.0,litres,1916258,Generator and ovens,1335.0,2025-10,1435.3992509363295
+R5184,2025-10-22,Fuel card (fictional),Diesel (AGO),199.5,litres,286294,Delivery vans,199.5,2025-10,1435.0576441102758
+R5185,2025-10-22,Fuel card (fictional),Petrol (PMS),80.7,litres,81852,Tricycles,80.7,2025-10,1014.2750929368029
+R5176,2025-10-25,Ikeja Energy Depot (fictional),Diesel (AGO),1335.0,litres,1917107,Generator and ovens,1335.0,2025-10,1436.0352059925094
+R5177,2025-10-29,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1906795,Generator and ovens,1325.0,2025-10,1439.090566037736
+R5186,2025-10-29,Fuel card (fictional),Diesel (AGO),99.7,litres,143147,Delivery vans,99.7,2025-10,1435.7773319959879
+R5187,2025-10-29,Fuel card (fictional),Petrol (PMS),40.4,litres,40926,Tricycles,40.4,2025-10,1013.019801980198
+R5188,2025-11-01,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1747754,Generator and ovens,1200.0,2025-11,1456.4616666666666
+R5197,2025-11-01,Fuel card (fictional),Diesel (AGO),189.0,litres,271289,Delivery vans,189.0,2025-11,1435.3915343915344
+R5198,2025-11-01,Fuel card (fictional),Petrol (PMS),87.4,litres,89283,Tricycles,87.4,2025-11,1021.5446224256292
+R5189,2025-11-05,Ikeja Energy Depot (fictional),Diesel (AGO),1225.0,litres,1770258,Generator and ovens,1225.0,2025-11,1445.1085714285714
+R5190,2025-11-08,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1728373,Generator and ovens,1200.0,2025-11,1440.3108333333332
+R5199,2025-11-08,Fuel card (fictional),Diesel (AGO),189.0,litres,271289,Delivery vans,189.0,2025-11,1435.3915343915344
+R5200,2025-11-08,Fuel card (fictional),Petrol (PMS),87.4,litres,89283,Tricycles,87.4,2025-11,1021.5446224256292
+R5191,2025-11-12,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1739499,Generator and ovens,1200.0,2025-11,1449.5825
+R5192,2025-11-15,Ikeja Energy Depot (fictional),Diesel (AGO),49.0,jerrycans (25 L),1808619,Generator and ovens,1225.0,2025-11,1476.4236734693877
+R5201,2025-11-15,Fuel card (fictional),Diesel (AGO),189.0,litres,271289,Delivery vans,189.0,2025-11,1435.3915343915344
+R5202,2025-11-15,Fuel card (fictional),Petrol (PMS),87.4,litres,89283,Tricycles,87.4,2025-11,1021.5446224256292
+R5193,2025-11-19,Ikeja Energy Depot (fictional),Diesel (AGO),1225.0,litres,1772295,Generator and ovens,1225.0,2025-11,1446.7714285714285
+R5194,2025-11-22,Ikeja Energy Depot (fictional),Diesel (AGO),6.0,drums (200 L),1740064,Generator and ovens,1200.0,2025-11,1450.0533333333333
+R5203,2025-11-22,Fuel card (fictional),Diesel (AGO),189.0,litres,271289,Delivery vans,189.0,2025-11,1435.3915343915344
+R5204,2025-11-22,Fuel card (fictional),Petrol (PMS),87.4,litres,89283,Tricycles,87.4,2025-11,1021.5446224256292
+R5195,2025-11-26,Ikeja Energy Depot (fictional),Diesel (AGO),49.0,jerrycans (25 L),1808047,Generator and ovens,1225.0,2025-11,1475.9567346938775
+R5196,2025-11-29,Ikeja Energy Depot (fictional),Diesel (AGO),49.0,jerrycans (25 L),1749334,Generator and ovens,1225.0,2025-11,1428.0277551020408
+R5205,2025-11-29,Fuel card (fictional),Diesel (AGO),31.5,litres,45215,Delivery vans,31.5,2025-11,1435.3968253968253
+R5206,2025-11-29,Fuel card (fictional),Petrol (PMS),14.6,litres,14881,Tricycles,14.6,2025-11,1019.2465753424658
+R5207,2025-12-01,Ikeja Energy Depot (fictional),Diesel (AGO),1321.0,litres,1890424,Generator and ovens,1321.0,2025-12,1431.0552611657836
+R5216,2025-12-01,Fuel card (fictional),Diesel (AGO),191.7,litres,273217,Delivery vans,191.7,2025-12,1425.2321335419929
+R5217,2025-12-01,Fuel card (fictional),Petrol (PMS),83.4,litres,85995,Tricycles,83.4,2025-12,1031.115107913669
+R5208,2025-12-04,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1896637,Generator and ovens,1325.0,2025-12,1431.4241509433962
+R5209,2025-12-08,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1989120,Generator and ovens,1400.0,2025-12,1420.8
+R5218,2025-12-08,Fuel card (fictional),Diesel (AGO),191.7,litres,273217,Delivery vans,191.7,2025-12,1425.2321335419929
+R5219,2025-12-08,Fuel card (fictional),Petrol (PMS),83.4,litres,85995,Tricycles,83.4,2025-12,1031.115107913669
+R5210,2025-12-11,Ikeja Energy Depot (fictional),Diesel (AGO),1321.0,litres,1879050,Generator and ovens,1321.0,2025-12,1422.445117335352
+R5211,2025-12-15,Ikeja Energy Depot (fictional),Diesel (AGO),1321.0,litres,1865249,Generator and ovens,1321.0,2025-12,1411.997728993187
+R5220,2025-12-15,Fuel card (fictional),Diesel (AGO),191.7,litres,273217,Delivery vans,191.7,2025-12,1425.2321335419929
+R5221,2025-12-15,Fuel card (fictional),Petrol (PMS),83.4,litres,85995,Tricycles,83.4,2025-12,1031.115107913669
+R5212,2025-12-18,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2019873,Generator and ovens,1400.0,2025-12,1442.7664285714286
+R5213,2025-12-22,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),1968285,Generator and ovens,1400.0,2025-12,1405.9178571428572
+R5222,2025-12-22,Fuel card (fictional),Diesel (AGO),191.7,litres,273217,Delivery vans,191.7,2025-12,1425.2321335419929
+R5223,2025-12-22,Fuel card (fictional),Petrol (PMS),83.4,litres,85995,Tricycles,83.4,2025-12,1031.115107913669
+R5214,2025-12-25,Ikeja Energy Depot (fictional),Diesel (AGO),53.0,jerrycans (25 L),1920188,Generator and ovens,1325.0,2025-12,1449.1984905660377
+R5215,2025-12-29,Ikeja Energy Depot (fictional),Diesel (AGO),7.0,drums (200 L),2010020,Generator and ovens,1400.0,2025-12,1435.7285714285715
+R5224,2025-12-29,Fuel card (fictional),Diesel (AGO),95.9,litres,136609,Delivery vans,95.9,2025-12,1424.4942648592282
+R5225,2025-12-29,Fuel card (fictional),Petrol (PMS),41.7,litres,42997,Tricycles,41.7,2025-12,1031.1031175059952
+R5226,2025-12-29,Ikeja Energy Depot (fictional),Diesel (AGO),300.0,litres,427560,Generator and ovens,300.0,2025-12,1425.2
