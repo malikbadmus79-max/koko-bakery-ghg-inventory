@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "heroLeg4",
   "position": {
-    "x": 403.0,
+    "x": 403,
     "y": 170.3,
-    "z": 550,
-    "height": 31.0,
-    "width": 37.0,
-    "tabOrder": 550
+    "z": 530,
+    "height": 31,
+    "width": 37,
+    "tabOrder": 530
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

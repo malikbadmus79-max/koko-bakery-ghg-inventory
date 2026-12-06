@@ -3,11 +3,11 @@
   "name": "rangeText2",
   "position": {
     "x": 1013.9,
-    "y": 386.0,
-    "z": 720,
-    "height": 29.0,
-    "width": 237.0,
-    "tabOrder": 720
+    "y": 386,
+    "z": 730,
+    "height": 29,
+    "width": 237,
+    "tabOrder": 730
   },
   "visual": {
     "visualType": "textbox",

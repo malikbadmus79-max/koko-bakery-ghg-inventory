@@ -4,10 +4,10 @@
   "position": {
     "x": 502.7,
     "y": 604.3,
-    "z": 710,
-    "height": 26.0,
+    "z": 670,
+    "height": 26,
     "width": 266.6,
-    "tabOrder": 710
+    "tabOrder": 670
   },
   "visual": {
     "visualType": "textbox",

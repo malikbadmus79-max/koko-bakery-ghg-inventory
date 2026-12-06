@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "rangeText3",
   "position": {
-    "x": 813.0,
+    "x": 813,
     "y": 404.6,
-    "z": 730,
-    "height": 29.0,
+    "z": 740,
+    "height": 29,
     "width": 417.5,
-    "tabOrder": 730
+    "tabOrder": 740
   },
   "visual": {
     "visualType": "textbox",

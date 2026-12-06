@@ -4,10 +4,10 @@
   "position": {
     "x": 237,
     "y": 249.9,
-    "z": 960,
+    "z": 910,
     "height": 412.2,
     "width": 156,
-    "tabOrder": 960
+    "tabOrder": 910
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "dim_line.source_group",
-              "nativeQueryRef": "source_group"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Row Label"
-                }
-              },
-              "queryRef": "_Measures.Row Label",
-              "nativeQueryRef": "Row Label"
+              "nativeQueryRef": "source_group",
+              "active": true
             }
           ]
         },
@@ -66,6 +49,24 @@
               "nativeQueryRef": "Total tCO2e"
             }
           ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Row Label"
+                }
+              },
+              "queryRef": "_Measures.Row Label",
+              "nativeQueryRef": "Row Label"
+            }
+          ]
         }
       },
       "sortDefinition": {
@@ -83,8 +84,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "eyebrow",
   "position": {
-    "x": 218.0,
-    "y": 7.0,
+    "x": 218,
+    "y": 7,
     "z": 280,
-    "height": 26.0,
+    "height": 26,
     "width": 64.8,
     "tabOrder": 280
   },

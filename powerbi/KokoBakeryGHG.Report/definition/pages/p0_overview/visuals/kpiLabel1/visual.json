@@ -3,11 +3,11 @@
   "name": "kpiLabel1",
   "position": {
     "x": 890.6,
-    "y": 89.0,
-    "z": 780,
-    "height": 28.0,
+    "y": 89,
+    "z": 720,
+    "height": 28,
     "width": 55.4,
-    "tabOrder": 780
+    "tabOrder": 720
   },
   "visual": {
     "visualType": "textbox",

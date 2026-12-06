@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "monthLabel",
   "position": {
-    "x": 847.0,
+    "x": 847,
     "y": 656.3,
-    "z": 870,
-    "height": 26.0,
+    "z": 830,
+    "height": 26,
     "width": 30.4,
-    "tabOrder": 870
+    "tabOrder": 830
   },
   "visual": {
     "visualType": "textbox",

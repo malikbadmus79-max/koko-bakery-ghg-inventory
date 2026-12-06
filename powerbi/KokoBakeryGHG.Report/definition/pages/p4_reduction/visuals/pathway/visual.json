@@ -4,10 +4,10 @@
   "position": {
     "x": 899.6,
     "y": 256.3,
-    "z": 900,
+    "z": 860,
     "height": 170,
     "width": 252,
-    "tabOrder": 900
+    "tabOrder": 860
   },
   "visual": {
     "visualType": "lineChart",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "fact_target_path.year",
-              "nativeQueryRef": "year"
+              "nativeQueryRef": "year",
+              "active": true
             }
           ]
         },
@@ -121,8 +122,7 @@
             },
             "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {
@@ -140,6 +140,13 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }

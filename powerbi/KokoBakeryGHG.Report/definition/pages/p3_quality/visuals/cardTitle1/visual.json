@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "cardTitle1",
   "position": {
-    "x": 813.0,
-    "y": 84.0,
-    "z": 410,
-    "height": 30.0,
+    "x": 813,
+    "y": 84,
+    "z": 420,
+    "height": 30,
     "width": 291.9,
-    "tabOrder": 410
+    "tabOrder": 420
   },
   "visual": {
     "visualType": "textbox",

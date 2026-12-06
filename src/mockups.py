@@ -4,6 +4,8 @@ Every number is read from data/powerbi and outputs/. Each visual maps to a stand
 visual named in docs/dashboard_spec.md.
 
 Run:  python src/mockups.py   (needs Playwright with Chromium; also writes figures/icons/)
+The font is Inter, which must be installed: without it the pages render in Segoe UI and differ from the
+approved PNGs throughout.
 """
 import asyncio
 from pathlib import Path
@@ -339,7 +341,7 @@ p4 = f"""<div class="row" style="grid-template-columns:repeat(4,1fr)">
 <div class="row" style="grid-template-columns:1.55fr 1fr;flex:1">
 {card('Reduction options ranked by cost <em>· ₦ thousand per tCO2e · right column: tCO2e avoided a year</em>', ''.join(cs))}
 <div class="row" style="grid-template-rows:auto 1fr">{card('Scope 1+2 pathway to 2030 <em>· tCO2e</em>', ''.join(ps) + legend([('Target, −4.2% a year', AMBER), ('With all costed options', TEAL), (f'Headroom {fmt(target-ach)} t', '#CDEDEA')]))}
-{card('Biggest lever', f'<div style="font-size:12px;line-height:1.55"><b>The ovens.</b> Efficiency then a switch to LPG avoid <b>129 t</b> a year and save money. Solar helps, but covers only the generator\'s 12% of diesel. Flour (34%) needs supplier data.</div>' + '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px">' + ''.join(f'<div style="background:{bg};border-radius:9px;padding:9px 10px"><div style="font-size:19px;font-weight:750;color:{c};letter-spacing:-.02em">{v}</div><div style="font-size:10px;color:{MUTED};margin-top:1px">{t}</div></div>' for v, t, c, bg in [('129 t', 'ovens: efficiency + LPG', TEAL, '#E6F6F4'), ('58 t', 'solar for the generator', TEAL, '#E6F6F4'), ('625 t', 'flour: needs supplier data', '#B45309', '#FEF3E2')]) + '</div>')}</div>
+{card('Biggest lever', f'<div style="font-size:12px;line-height:1.55"><b>The ovens.</b> Efficiency then a switch to LPG avoid <b>129 t</b> a year and save money. Solar helps, but covers only the generator\'s 12% of diesel. Flour (34%) needs supplier data.</div>' + '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px">' + ''.join(f'<div style="background:{bg};border-radius:9px;padding:9px 10px"><div style="font-size:19px;font-weight:750;color:{c};letter-spacing:-.02em">{v}</div><div style="font-size:10px;color:{MUTED};margin-top:1px">{t}</div></div>' for v, t, c, bg in [('129 t', 'ovens: efficiency + LPG', TEAL, '#E6F6F4'), ('57 t', 'solar for the generator', TEAL, '#E6F6F4'), ('625 t', 'flour: needs supplier data', '#B45309', '#FEF3E2')]) + '</div>')}</div>
 </div><div class="foot">Costs annualised at a 15% real rate; indicative 2025 prices, not quotes. Target 1.5°C-aligned in rate, not SBTi-validated.</div>"""
 
 PAGES_HTML = [

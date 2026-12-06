@@ -3,11 +3,11 @@
   "name": "gridLabel1",
   "position": {
     "x": 924.6,
-    "y": 284.0,
-    "z": 470,
-    "height": 28.0,
+    "y": 284,
+    "z": 480,
+    "height": 28,
     "width": 38.4,
-    "tabOrder": 470
+    "tabOrder": 480
   },
   "visual": {
     "visualType": "textbox",

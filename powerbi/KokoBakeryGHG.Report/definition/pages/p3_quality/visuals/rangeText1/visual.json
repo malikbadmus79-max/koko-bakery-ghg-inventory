@@ -3,11 +3,11 @@
   "name": "rangeText1",
   "position": {
     "x": 977.9,
-    "y": 386.0,
-    "z": 710,
-    "height": 33.0,
-    "width": 54.0,
-    "tabOrder": 710
+    "y": 386,
+    "z": 720,
+    "height": 33,
+    "width": 54,
+    "tabOrder": 720
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

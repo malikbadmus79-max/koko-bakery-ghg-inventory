@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "gridLabel1",
   "position": {
-    "x": 462.0,
+    "x": 462,
     "y": 637.3,
-    "z": 740,
-    "height": 26.0,
+    "z": 700,
+    "height": 26,
     "width": 21.4,
-    "tabOrder": 740
+    "tabOrder": 700
   },
   "visual": {
     "visualType": "textbox",

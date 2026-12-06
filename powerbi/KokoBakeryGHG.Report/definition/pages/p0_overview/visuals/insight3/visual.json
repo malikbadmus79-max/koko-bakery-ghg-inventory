@@ -3,11 +3,11 @@
   "name": "insight3",
   "position": {
     "x": 865.6,
-    "y": 257.0,
-    "z": 1050,
-    "height": 35.0,
+    "y": 257,
+    "z": 1000,
+    "height": 35,
     "width": 298.6,
-    "tabOrder": 1050
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

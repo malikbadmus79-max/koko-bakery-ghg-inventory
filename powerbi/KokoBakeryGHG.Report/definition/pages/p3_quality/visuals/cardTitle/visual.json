@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "cardTitle",
   "position": {
-    "x": 233.0,
-    "y": 84.0,
+    "x": 233,
+    "y": 84,
     "z": 360,
-    "height": 30.0,
+    "height": 30,
     "width": 376.1,
     "tabOrder": 360
   },

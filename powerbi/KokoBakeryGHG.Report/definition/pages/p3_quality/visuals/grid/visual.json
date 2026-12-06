@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "grid",
   "position": {
-    "x": 881.0,
+    "x": 881,
     "y": 123,
-    "z": 440,
+    "z": 450,
     "height": 160,
     "width": 1,
-    "tabOrder": 440
+    "tabOrder": 450
   },
   "visual": {
     "visualType": "textbox",

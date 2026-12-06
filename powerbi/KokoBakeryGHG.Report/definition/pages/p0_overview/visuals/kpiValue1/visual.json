@@ -3,11 +3,11 @@
   "name": "kpiValue1",
   "position": {
     "x": 856.6,
-    "y": 115.0,
-    "z": 810,
-    "height": 54.0,
-    "width": 67.0,
-    "tabOrder": 810
+    "y": 115,
+    "z": 760,
+    "height": 54,
+    "width": 67,
+    "tabOrder": 760
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

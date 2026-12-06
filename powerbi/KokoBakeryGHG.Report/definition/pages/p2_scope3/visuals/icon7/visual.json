@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "icon7",
   "position": {
-    "x": 242.0,
+    "x": 242,
     "y": 94,
-    "z": 400,
+    "z": 370,
     "height": 16,
     "width": 16,
-    "tabOrder": 400
+    "tabOrder": 370
   },
   "visual": {
     "visualType": "image",

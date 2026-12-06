@@ -10,6 +10,7 @@ Run with Power BI Desktop closed:  python powerbi/build_pages.py
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import shutil
@@ -27,6 +28,8 @@ RES = REPORT / "StaticResources" / "RegisteredResources"
 STAGING = HERE / "pbir_staging" / "definition"
 PAGES_DIR = STAGING / "pages"
 DATA = ROOT / "data" / "powerbi"
+# values of the measures behind the thin bars, from the open model (powerbi/bar_values.py)
+BAR = json.loads((HERE / "layout" / "bar_values.json").read_text(encoding="utf-8"))
 
 SCHEMA = "https://developer.microsoft.com/json-schemas/fabric/item/report/definition"
 PAGE_SCHEMA = f"{SCHEMA}/page/2.1.0/schema.json"
@@ -438,34 +441,53 @@ def bar_chart(pg, x, y, w, h, cat, series, end, start=0.0, vtype="clusteredBarCh
         p, pi = h / rows, padding / 100
         y = y + p / 2 - OUTER_PAD * p - (1 - pi) * p / 2
         h = p * (rows - pi + 2 * OUTER_PAD)
-    assert h >= MIN_SIDE or low, (base, "plot too short for Power BI; use thin_bar", h)
+    assert h >= MIN_SIDE or low, (base, "plot too short for Power BI; draw it with svg_bar", h)
     visual = {"visualType": vtype, "query": qs, "objects": objects, "visualContainerObjects": chrome()}
     return pg.add(base, x, y, w, h, visual, filters, low=low)
 
 
-def thin_bar(pg, x, y, w, h, cat, series, fills, under=CARD, filters=None, base="thin", start=0.0, end=1.0,
-             vtype="hundredPercentStackedBarChart", mask=True, floor=None, ceil=None, pad=0.0):
-    """A bar thinner than Power BI will draw: the chart is MIN_SIDE tall, centred on the bar, with no padding
-    between bars, and two masks (the colour underneath, or slices of the background image) leave only the bar's
-    own strip visible. Stacked just above the card so the card's text stays on top.
-    under: colour, or (image item, image x, image y) for a generated background image.
-    mask=False: no masks; the bar's inner padding makes it h thick (for neighbouring rows, whose masks would overlap)."""
-    ch = MIN_SIDE
-    cy = y + h / 2 - ch / 2
-    if not mask:     # one row: bar = (1 - p) x plot height (measured: no outer padding with a single row)
-        p = 1 - h / ch
-        return bar_chart(pg, x, cy, w, ch, cat, series, end=end, start=start, vtype=vtype, padding=round(p * 100, 1),
-                         fills=fills, filters=filters, base=base)
-    bar_chart(pg, x, cy, w, ch, cat, series, end=end, start=start, vtype=vtype, padding=pad, fills=fills,
-              filters=filters, base=base, low=True)
-    bottom = min(cy + ch + 1, floor) if floor else cy + ch + 1     # floor: keep the mask inside the card
-    top = max(cy - 1, ceil) if ceil else cy - 1
-    for my, mh in ((top, y - top), (y + h, bottom - (y + h))):
-        if isinstance(under, tuple):
-            image(pg, x - 1, my, w + 2, mh, bg_slice(*under, x - 1, my, w + 2, mh), base="mask", scaling="Fill",
-                  low=True)
-        else:
-            box(pg, x - 1, my, w + 2, mh, under, base="mask", low=True)
+
+
+def _digest(*parts):
+    return hashlib.md5(repr(parts).encode()).hexdigest()[:10]
+
+
+def svg_bar(pg, x, y, w, h, segs, track=None, gap=0.0, r=None, base="bar"):
+    """A bar thinner than Power BI will draw as a chart, as an svg image with rounded ends (as in the mockups).
+    segs: [(fraction of w, colour)] laid left to right, gap px apart; track: colour of the full-width track.
+    Lengths come from the model's measures (BAR, written by powerbi/bar_values.py)."""
+    r = h / 2 if r is None else r
+    parts = [f'<rect width="{w:.2f}" height="{h:g}" rx="{r:g}" fill="{track}"/>'] if track else []
+    cx = 0.0
+    for k, (f, col) in enumerate(segs):
+        sw = max(0.0, f * w - (gap if k < len(segs) - 1 else 0.0))
+        if sw > 0:
+            parts.append(f'<rect x="{cx:.2f}" width="{max(sw, min(2 * r, 2.0)):.2f}" height="{h:g}" '
+                         f'rx="{min(r, sw / 2):.2f}" fill="{col}"/>')
+        cx += f * w
+    body = "".join(parts)
+    item = f"bar_{_digest(w, h, body)}.svg"
+    if item not in _resources:
+        (RES / item).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * 4:.0f}" height="{h * 4:g}" '
+                                f'viewBox="0 0 {w:.2f} {h:g}" preserveAspectRatio="none">{body}</svg>',
+                                encoding="utf-8")
+        _resources.add(item)
+    return image(pg, x, y, w, h, item, base=base, scaling="Fill")
+
+
+def pill_frame(pg, x, y, w, h, r, hx, hy, hw, hh, col=CARD):
+    """Card-coloured frame over (x, y, w, h) with a rounded hole (hx, hy, hw, hh, radius r): hides the square text
+    band of a measure card outside the pill drawn under it."""
+    hole = (f"M{hx - x:.2f},{hy - y + r:.2f} a{r},{r} 0 0 1 {r},{-r} h{hw - 2 * r:.2f} a{r},{r} 0 0 1 {r},{r} "
+            f"v{hh - 2 * r:.2f} a{r},{r} 0 0 1 {-r},{r} h{-(hw - 2 * r):.2f} a{r},{r} 0 0 1 {-r},{-r} z")
+    body = f'<path fill-rule="evenodd" fill="{col}" d="M0,0 H{w:.2f} V{h:.2f} H0 z {hole}"/>'
+    item = f"frame_{_digest(w, h, body)}.svg"
+    if item not in _resources:
+        (RES / item).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * 4:.0f}" height="{h * 4:.0f}" '
+                                f'viewBox="0 0 {w:.2f} {h:.2f}" preserveAspectRatio="none">{body}</svg>',
+                                encoding="utf-8")
+        _resources.add(item)
+    return image(pg, x, y, w, h, item, base="pillFrame", scaling="Fill")
 
 
 def label_props(px, wt="r", col=INK, pos="OutsideEnd", series=None, **kw):
@@ -491,24 +513,21 @@ def row_labels(pg, x, y, w, h, cat, px=11.5, wt="r", col=INK, sort=None, tooltip
                      labels=[label_props(px, wt, col, "InsideBase")], base="rowLabels")
 
 
-def share_bar(pg, x, y, w, share, rest, col, floor=None):
-    """4 px share bar under a KPI value: 100% stacked bar, track #EEF1F5."""
-    return thin_bar(pg, x, y, w, 4, ("kpi_reference", "item"), [share, rest],
-                    fills=[{"properties": {"fill": color(col)}, "selector": meta(share)},
-                           {"properties": {"fill": color("#EEF1F5")}, "selector": meta(rest)}],
-                    filters=[in_filter("fOne", "kpi_reference", "item", ["Total"])], base="shareBar", floor=floor, pad=50.0)   # thinner bar: stays inside the card
+def share_bar(pg, x, y, w, share, col):
+    """4 px share bar under a KPI value: fill = the share measure's value, track #EEF1F5."""
+    return svg_bar(pg, x, y, w, 4, [(BAR[share], col)], track="#EEF1F5", base="shareBar")
 
 
 def line_chart(pg, x, y, w, h, cat, series, start, end, styles, labels=None, error=None, sort=None, base="line",
-               filters=None):
+               filters=None, categorical=False):
     """series: [(measure, colour)]; styles: [lineStyles entries]."""
     qs = {"queryState": {"Category": {"projections": [c_proj(*cat)]},
                          "Y": {"projections": [m_proj(s) for s, _ in series]}}}
     if sort:
         qs["sortDefinition"] = {"sort": [{"field": sort, "direction": "Ascending"}], "isDefaultSort": False}
-    objects = axis_off()
-    objects["valueAxis"] = [{"properties": props(show=False, showAxisTitle=False, gridlineShow=False,
-                                                 start=float(start), end=float(end))}]
+    objects = axis_off(**({"axisType": "Categorical"} if categorical else {}))   # a numeric category (year) is
+    objects["valueAxis"] = [{"properties": props(show=False, showAxisTitle=False, gridlineShow=False,  # continuous
+                                                 start=float(start), end=float(end))}]       # by default, with padding
     objects["dataPoint"] = [{"properties": {"fill": color(c)}, "selector": meta(s)} for s, c in series]
     objects["lineStyles"] = styles
     objects["labels"] = labels or [{"properties": props(show=False)}]
@@ -659,14 +678,6 @@ def write_png_backgrounds():
     _resources.update({"hero_bg.png", "insight_bg.png"})
 
 
-def bg_slice(item, ox, oy, x, y, w, h):
-    """Crop of a generated background image (placed at ox, oy; 2x pixels) for a mask at page box (x, y, w, h)."""
-    img = Image.open(RES / item).convert("RGB")
-    box_ = [round((x - ox) * 2), round((y - oy) * 2), round((x - ox + w) * 2), round((y - oy + h) * 2)]
-    name = f"{Path(item).stem}_m{box_[0]}_{box_[1]}_{box_[2]}_{box_[3]}.png"
-    img.crop(box_).save(RES / name)
-    _resources.add(name)
-    return name
 
 
 def bg_at(item, ox, oy):
@@ -756,14 +767,19 @@ def kpi(pg, x, y, w, h, label, ic, col, value_m, value_s, sub, sub_sample=None, 
         pw = tw(pill[1], 10.5, "b") + 16
         px_ = x + w - 15 - pw
         box(pg, px_, y + 16.5, pw, 17, TINT[col], 8.5, base="kpiPill")
-        mtext(pg, px_ + 8, y + 18.5, pill[0], 10.5, "b", col, pill[1], on=TINT[col], base="kpiPillT")
+        mt = mtext(pg, px_ + 8, y + 23, pill[0], 10.5, "b", col, pill[1], on=TINT[col], base="kpiPillT",
+                   w=pw - 15)   # the band ends 3 px inside the pill: no seam at the frame edge
+        p_ = mt["position"]       # the card's square text band: covered outside the pill
+        fx0, fy0 = min(p_["x"], px_) - 1, min(p_["y"], y + 16.5) - 1
+        fx1, fy1 = max(p_["x"] + p_["width"], px_ + pw) + 1, max(p_["y"] + p_["height"], y + 33.5) + 1
+        pill_frame(pg, fx0, fy0, fx1 - fx0, fy1 - fy0, 8.5, px_, y + 16.5, pw, 17)
     mtext(pg, x + 15, y + 44, value_m, 27, "b", col, value_s, base="kpiValue")
     if sub_sample is not None:
         mtext(pg, x + 15, y + 75.3, sub, 10.5, "r", MUTED, sub_sample, base="kpiSub")
     else:
         text(pg, x + 15, y + 75.3, [(sub, 10.5, "r", MUTED)], base="kpiSub")
     if share:
-        share_bar(pg, x + 15, y + 96.3, w - 30, share[0], share[1], NAVY if col == INK else col, floor=y + h - 1)
+        share_bar(pg, x + 15, y + 96.3, w - 30, share[0], NAVY if col == INK else col)
 
 
 def month_axis(pg, xs, y, idx=(0, 3, 6, 9, 11)):
@@ -826,13 +842,9 @@ def page0(pg):
         ("t", "·", 11, "r", LIGHT, None, sp * 2),
         ("m", "P0 Hero Per Kg", 11, "b", "#FFFFFF", "1.62 kg", sp),
         ("t", "per kg of bread", 11, "r", LIGHT, None, 0)], base="heroSub", on=on)
-    thin_bar(pg, 240, 161.3, 366.4, 8, ("kpi_reference", "item"),
-             ["Scope 1 tCO2e", "Split Gap", "Scope 2 tCO2e", "Split Gap 2", "Scope 3 tCO2e"],
-             fills=[{"properties": {"fill": color(c)}, "selector": meta(s)} for s, c in
-                    (("Scope 1 tCO2e", "#8394AD"), ("Split Gap", on(423, 165)), ("Scope 2 tCO2e", "#2DD4BF"),
-                     ("Split Gap 2", on(423, 165)), ("Scope 3 tCO2e", AMBER))],
-             under=("hero_bg.png", 222, 77),
-             filters=[in_filter("fOne", "kpi_reference", "item", ["Total"])], base="heroSplit")
+    svg_bar(pg, 240, 161.3, 366.4, 8, [(BAR[f"Scope {k} Share"], c) for k, c in
+                                       ((1, "#8394AD"), (2, "#2DD4BF"), (3, AMBER))], gap=3.0, r=3.0,
+            base="heroSplit")
     sp = tw(" ", 10.5)
     items = []
     for k, (c, n_, v, s_) in enumerate((("#8394AD", "Scope 1", "432 t", "24%"), ("#2DD4BF", "Scope 2", "71 t", "4%"),
@@ -881,27 +893,24 @@ def page0(pg):
     x2 = 870.6 + max(tw("−21%", 22, "b"), tw("503 t → 397 t", 10.5)) + 22
     mtext(pg, x2, 339.6, "P0 Options Cut", 22, "b", TEAL, "−29%")
     text(pg, x2, 365.6, [("possible with costed options", 10.5, "r", MUTED)])
-    segs = ["Bar Needed", "Bar Marker", "Bar Rest"]
-    thin_bar(pg, 870.6, 387.6, 372.3, 6, ("kpi_reference", "item"), segs,
-             fills=[{"properties": {"fill": color(c)}, "selector": meta(s)} for s, c in zip(segs, (TEAL, AMBER, TEAL))],
-             filters=[in_filter("fOne", "kpi_reference", "item", ["Total"])], base="targetBar")
-    mx = 870.6 + 372.3 * 106 / 145          # marker position (layout of the current data; the bar is data-driven)
-    box(pg, mx - 1, 383.6, 2, 14, AMBER, base="targetMarker")   # the taller tick over the bar's amber segment
+    svg_bar(pg, 870.6, 387.6, 372.3, 6, [(1.0, TEAL)], base="targetBar")   # bar = all costed options (Scope 1+2)
+    mx = 870.6 + 372.3 * BAR["Target Needed t"] / BAR["Options Scope 1+2 t"]   # marker at needed / options
+    box(pg, mx - 1, 383.6, 2, 14, AMBER, base="targetMarker")
     mtext(pg, mx + 6, 400.6, "P0 Needed Label", 10, "s", DAMBER, "needed 106 t ▲", align="right")
     mtext(pg, 1242.9, 400.6, "P0 Options Label", 10, "r", MUTED, "options 145 t", align="right")
     # benchmark
     card(pg, 855.6, 432.6, 402.3, 113)
     card_title(pg, 870.6, 445.6, "Benchmark", "· kg CO2e per kg of bread (Agribalyse 3.2, France)")
-    # one thin bar per row (a 2-row chart 50 px tall is too small for Power BI); value labels as measure cards
-    end = 1.62 * 220 / 130
-    for k, (lab, v, sample) in enumerate((("Kòkò Bakery (Nigeria)", 1.62, "1.62"), ("French sliced bread", 1.55, "1.55"))):
+    # one bar per row (a 2-row chart 50 px tall is too small for Power BI); value labels as measure cards
+    vmax = max(BAR[f"bench {lab}"] for lab in ("Kòkò Bakery (Nigeria)", "French sliced bread"))
+    for k, (lab, sample, col) in enumerate((("Kòkò Bakery (Nigeria)", "1.62", AMBER),
+                                            ("French sliced bread", "1.55", "#CBD5E1"))):
         yc = 485.4 + k * 25                        # row centres (mockup 970.8 and 1020.8 at 2x)
         f = [in_filter("fB", "benchmark", "label", [lab])]
+        bw = 130 * BAR[f"bench {lab}"] / vmax      # the larger value is 130 px long, as in the mockup
         text(pg, 870.6, yc - 8.5, [(lab, 11.5, "r", INK)], base="benchLabel")
-        thin_bar(pg, 1030.6, yc - 8, 220, 16, ("benchmark", "label"), ["Benchmark kg per kg"], end=end,
-                 vtype="clusteredBarChart", fills=[fill_rule("Benchmark Colour")], filters=f, base="benchBar",
-                 ceil=None if k == 0 else yc - 12.5, floor=yc + 12.5 if k == 0 else None)
-        mtext(pg, 1030.6 + 220 * v / end + 8, yc - 8.5, "Benchmark kg per kg", 11.5, "s", INK, sample, filters=f,
+        svg_bar(pg, 1030.6, yc - 8, bw, 16, [(1.0, col)], r=4.0, base="benchBar")
+        mtext(pg, 1030.6 + bw + 8, yc - 8.5, "Benchmark kg per kg", 11.5, "s", INK, sample, filters=f,
               base="benchValue")
     # monthly total
     card(pg, 855.6, 555.6, 402.3, 133.4)
@@ -957,10 +966,9 @@ def page1(pg):
     # where the diesel goes
     card(pg, 839.2, 200.3, 418.8, 127)
     card_title(pg, 854.2, 213.3, "Where the diesel goes")
-    thin_bar(pg, 854.2, 244.3, 390, 26, ("kpi_reference", "item"), ["Diesel Ovens t", "Diesel Generator t"],
-             fills=[{"properties": {"fill": color(SLATE)}, "selector": meta("Diesel Ovens t")},
-                    {"properties": {"fill": color(GREY4)}, "selector": meta("Diesel Generator t")}],
-             filters=[in_filter("fOne", "kpi_reference", "item", ["Total"])], base="dieselSplit")
+    dv = BAR["Diesel Ovens t"] + BAR["Diesel Generator t"]
+    svg_bar(pg, 854.2, 244.3, 390, 26, [(BAR["Diesel Ovens t"] / dv, SLATE), (BAR["Diesel Generator t"] / dv, GREY4)],
+            gap=3.0, r=5.0, base="dieselSplit")
     mtext(pg, 854.2, 277.3, "P1 Ovens Label", 11, "s", INK, "Ovens 340 t (88%)")
     mtext(pg, 1244.2, 277.3, "P1 Generator Label", 11, "s", INK, "Generator 47 t (12%)", align="right")
     text(pg, 854.2, 294.3, [("Load-model estimate: receipts record both together", 10, "r", MUTED)])
@@ -1078,6 +1086,7 @@ def page3(pg):
                                    ("m", "DQ Mean", "Mean", 39.1, "Center", INK, None)],
           filters=flt, sort=srt, pad=6.0, grid_col=CARD, grid_w=2.0, values_wt="s", base="dqMean")
     table(pg, 237, 112, 500.5, 500, cols, filters=flt, sort=srt, pad=6.0, grid_col=CARD, grid_w=2.0, base="dqTable")
+    box(pg, 241.5, 132, 13, 7.5, CARD, base="sortArrowMask")   # the table's sort arrow under "Line" (no setting hides it)
     text(pg, 237, 593, [("Geography is weakest for ingredients (French or global factors); transport and commuting rest "
                          "on assumed distances.", 10.5, "r", MUTED)], w=540, lines=2, lh=1.25)
     # 95% uncertainty range (0% at x 943.75; 20 points = 62.75 px)
@@ -1103,7 +1112,7 @@ def page3(pg):
     for k, col in enumerate((SLATE, TEAL, AMBER, INK)):     # whisker caps at both ends of each range
         lo, hi = UNC[k]
         for v in (lo, hi):
-            box(pg, ux(v) - 1, 143 + 38 * k - 6, 2, 12, col, base="cap")
+            box(pg, ux(v) - 1.25, 143 + 38 * k - 6, 2.5, 12, col, base="cap")
     for k, col in enumerate((SLATE, TEAL, AMBER, NAVY)):   # centre (0%) of each row: ring in the row's colour
         ring(pg, ux(0) + 0.5, 143 + 38 * k, col)
     # range labels: measure cards (dynamic format strings) right of each range (Power BI hides inside labels
@@ -1178,7 +1187,7 @@ def page4(pg):
                       [{"properties": props(strokeWidth=0.0, showMarker=True, markerShape="circle", markerSize=5.0),
                         "selector": meta(s)} for s in ("Path Start Marker", "Path Target Marker", "Path Options Marker")],
                error=error_band("Path Options", "Path Target", "Path Options", TEAL, 88.0),
-               sort=column("fact_target_path", "year"), base="pathway")
+               sort=column("fact_target_path", "year"), base="pathway", categorical=True)
     for m, col, x, y, sample, yr in (("Path Start", INK, 928.6, 275.8, "2025: 503 t", 2025),
                                      ("Path Target End", DAMBER, 1140.6, 356.8, "Target 397 t", 2030),
                                      ("Path Options End", TEAL, 1139.6, 382.5, "With options 358 t", 2030)):

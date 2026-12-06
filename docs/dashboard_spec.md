@@ -79,7 +79,7 @@ share measures; uncertainty and abatement values read directly from their tables
 | 4 KPI cards | Card | Avoided t (teal); net saving ₦m (teal); upfront ≈ ₦95m; "7 of 9" |
 | Options ranked by cost | Clustered bar | Value = ₦ thousand per tCO2e, sorted ascending; conditional colour: negative #0D9488, positive #DC2626 at 70%; data labels; a second narrow table or label for tonnes avoided on the right |
 | Pathway to 2030 | Line and area chart | 2025–2030; Target (amber, dashed) and With options (teal); headroom between them shaded teal at 12%; end labels; markers |
-| Biggest lever | Text box + 3 small cards | Text as mockup; tiles 129 t (ovens), 58 t (solar) on #E6F6F4 teal, 625 t (flour) on #FEF3E2 dark amber |
+| Biggest lever | Text box + 3 small cards | Text as mockup; tiles 129 t (ovens), 57 t (solar) on #E6F6F4 teal, 625 t (flour) on #FEF3E2 dark amber |
 
 ## 4. Acceptance checks (all must pass before done)
 1. A check table of every KPI against `kpi_reference.csv`, `target.csv` and `uncertainty.csv`: all OK.

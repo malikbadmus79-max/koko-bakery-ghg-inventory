@@ -3,11 +3,11 @@
   "name": "uncLabel",
   "position": {
     "x": 956.5,
-    "y": 129.0,
-    "z": 640,
-    "height": 30.0,
+    "y": 129,
+    "z": 650,
+    "height": 30,
     "width": 61.4,
-    "tabOrder": 640
+    "tabOrder": 650
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

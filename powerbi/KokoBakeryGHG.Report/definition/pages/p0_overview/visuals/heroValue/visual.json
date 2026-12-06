@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "heroValue",
   "position": {
-    "x": 236.0,
-    "y": 96.0,
-    "z": 400,
-    "height": 63.0,
-    "width": 103.0,
-    "tabOrder": 400
+    "x": 236,
+    "y": 96,
+    "z": 370,
+    "height": 63,
+    "width": 103,
+    "tabOrder": 370
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

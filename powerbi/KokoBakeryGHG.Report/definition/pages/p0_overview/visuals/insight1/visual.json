@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "insight1",
   "position": {
-    "x": 959.0,
+    "x": 959,
     "y": 237.8,
-    "z": 1030,
-    "height": 35.0,
+    "z": 980,
+    "height": 35,
     "width": 45.2,
-    "tabOrder": 1030
+    "tabOrder": 980
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

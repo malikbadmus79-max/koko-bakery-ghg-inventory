@@ -4,10 +4,10 @@
   "position": {
     "x": 876.6,
     "y": 602.1,
-    "z": 1120,
-    "height": 43.0,
+    "z": 1080,
+    "height": 43,
     "width": 63.2,
-    "tabOrder": 1120
+    "tabOrder": 1080
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

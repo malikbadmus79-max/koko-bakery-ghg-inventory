@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "heroLeg",
   "position": {
-    "x": 249.0,
+    "x": 249,
     "y": 170.3,
-    "z": 500,
-    "height": 27.0,
+    "z": 480,
+    "height": 27,
     "width": 52.8,
-    "tabOrder": 500
+    "tabOrder": 480
   },
   "visual": {
     "visualType": "textbox",

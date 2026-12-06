@@ -4,10 +4,10 @@
   "position": {
     "x": 237,
     "y": 236.3,
-    "z": 640,
+    "z": 620,
     "height": 378,
     "width": 572,
-    "tabOrder": 640
+    "tabOrder": 620
   },
   "visual": {
     "visualType": "columnChart",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim_month.month_name",
-              "nativeQueryRef": "month_name"
+              "nativeQueryRef": "month_name",
+              "active": true
             }
           ]
         },
@@ -107,8 +108,7 @@
             },
             "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

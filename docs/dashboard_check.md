@@ -61,7 +61,7 @@ Each number shown on the five pages is evaluated as a DAX measure in the model a
 | 4 | Pathway with options | With options 358 t | With options 358 t | With options 358 t | target.csv | OK |
 | 4 | Headroom | Headroom 39 t | Headroom 39 t | Headroom 39 t | target.csv | OK |
 | 4 | Lever: ovens | 129 t | 129 t | 129 t | fact_abatement.csv | OK |
-| 4 | Lever: solar | 57 t | 57 t | 58 t | fact_abatement.csv | OK vs data; mockup differs (note 1) |
+| 4 | Lever: solar | 57 t | 57 t | 57 t | fact_abatement.csv | OK |
 | 4 | Lever: flour | 625 t | 625 t | 625 t | fact_emissions_monthly + dim_line | OK |
 | 4 | Generator share of diesel | 12% | 12% | 12% | phase3_results.md | OK |
 | 4 | Flour share | 34% | 34% | 34% | fact_emissions_monthly + dim_line | OK |
@@ -102,8 +102,7 @@ Each number shown on the five pages is evaluated as a DAX measure in the model a
 | 4 | Bar: Refrigerant leak checks | +86k | 3 | +86k | 3 | +86k | 3 | fact_abatement.csv | OK |
 | 4 | Bar: Electric tricycles | +395k | 10 | +395k | 10 | +395k | 10 | fact_abatement.csv | OK |
 
-**94 of 95 checks OK; 1 agree with the data but not with a mockup literal (note 1); 0 mismatches.**
+**95 of 95 checks OK; 0 mismatches.**
 
-Note 1 (Lever: solar): the mockup tile shows "58 t", a literal typed into `src/mockups.py` (Biggest lever card) and `docs/phase4_reduction.md` (finding 2). The data (`fact_abatement.csv`, solar option) is 57.47 t, which rounds to 57 t; the same mockup's own bar label for this option says 57. The dashboard shows the data value, 57 t.
 
 Chart labels: Page 4 bar labels show ₦ thousand per tCO2e (rounded) and the tCO2e avoided in the right-hand column. Page 2 bar labels use one decimal below 10 t. Shares below 0.5% show as <1%.

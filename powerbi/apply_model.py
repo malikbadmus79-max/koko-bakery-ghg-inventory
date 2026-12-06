@@ -194,7 +194,7 @@ def expected() -> list[tuple]:
         ("4", "Lever: ovens", "P4 Ovens Tile",
          f"{f0(ab[ab.option.str.startswith('Oven')].tCO2e_avoided.sum())} t", "129 t", A),
         ("4", "Lever: solar", "P4 Solar Tile",
-         f"{f0(ab[ab.option.str.startswith('Solar')].tCO2e_avoided.sum())} t", "58 t", A),
+         f"{f0(ab[ab.option.str.startswith('Solar')].tCO2e_avoided.sum())} t", "57 t", A),
         ("4", "Lever: flour", "P4 Flour Tile", f"{f0(grp['Wheat flour'])} t", "625 t", D),
         ("4", "Generator share of diesel", "P4 Generator Share", f"{gen_share:.0%}", "12%", "phase3_results.md"),
         ("4", "Flour share", "P4 Flour Share", f"{grp['Wheat flour'] / tot:.0%}", "34%", D),
@@ -237,12 +237,7 @@ def expected() -> list[tuple]:
     return rows
 
 
-MOCKUP_ERRATA = {
-    "Lever: solar": "the mockup tile shows \"58 t\", a literal typed into `src/mockups.py` (Biggest lever card) and "
-                    "`docs/phase4_reduction.md` (finding 2). The data (`fact_abatement.csv`, solar option) is "
-                    "57.47 t, which rounds to 57 t; the same mockup's own bar label for this option says 57. The "
-                    "dashboard shows the data value, 57 t.",
-}
+MOCKUP_ERRATA: dict[str, str] = {}   # item -> note, for a mockup literal that disagrees with the data (none now)
 
 
 def check(p: PBI) -> bool:
@@ -281,8 +276,9 @@ def check(p: PBI) -> bool:
     ] + [f"| {a} | {b} | {c} | {d_} | {e} | {f_} | {g} |" for a, b, c, d_, e, f_, g in table] + [
         "",
         f"**{sum(t[-1] == 'OK' for t in table)} of {len(table)} checks OK; "
-        f"{sum(t[-1].startswith('OK vs data') for t in table)} agree with the data but not with a mockup literal "
-        f"(note 1); {sum(t[-1] == 'MISMATCH' for t in table)} mismatches.**",
+        + (f"{sum(t[-1].startswith('OK vs data') for t in table)} agree with the data but not with a mockup "
+           "literal (note 1); " if MOCKUP_ERRATA else "")
+        + f"{sum(t[-1] == 'MISMATCH' for t in table)} mismatches.**",
         "",
         *[f"Note 1 ({k}): {v}" for k, v in MOCKUP_ERRATA.items()],
         "",

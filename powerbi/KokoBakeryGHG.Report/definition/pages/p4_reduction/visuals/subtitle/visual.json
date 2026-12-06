@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "subtitle",
   "position": {
-    "x": 218.0,
-    "y": 46.0,
+    "x": 218,
+    "y": 46,
     "z": 300,
-    "height": 29.0,
+    "height": 29,
     "width": 196.2,
     "tabOrder": 300
   },

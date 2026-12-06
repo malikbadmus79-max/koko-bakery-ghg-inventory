@@ -49,8 +49,7 @@ python src/export_powerbi.py     # tables for the Power BI dashboard -> data/pow
 
 A five-page Power BI report built to the approved design (`figures/mockups/`, spec in
 `docs/dashboard_spec.md`). Every number on it is a DAX measure; `docs/dashboard_check.md`
-compares each one with an independent recomputation and with the mockup (94 of 95 OK, 1 note,
-0 mismatches).
+compares each one with an independent recomputation and with the mockup (95 of 95 OK).
 
 | | |
 |---|---|
@@ -67,29 +66,32 @@ compares each one with an independent recomputation and with the mockup (94 of 9
 
 **Rebuild it.** The project is generated: `powerbi/build_pbip.py` (model and theme),
 `powerbi/model_spec.py` + `powerbi/apply_model.py` (measures and the KPI check, through the
-Power BI Modeling MCP with the file open) and `powerbi/build_pages.py` (the five pages, with
-Power BI Desktop closed).
+Power BI Modeling MCP with the file open), `powerbi/bar_values.py` (the values behind the thin
+bars, from the open model, into `powerbi/layout/bar_values.json`) and `powerbi/build_pages.py`
+(the five pages, with Power BI Desktop closed).
 
 **Known differences from the mockups** (Power BI cannot draw these exactly; the closest option
 was used):
 
 - Segoe UI instead of Inter, and text a pixel or two off in places.
-- Square bar ends instead of rounded ones.
+- Square bar ends on the charts (ranked bars, uncertainty ranges) instead of rounded ones.
 - Letter-spaced eyebrow titles made with thin spaces.
 - A flat shaded area under the sparklines instead of a fading one.
 - The glow in the total-emissions card is a background image.
 - Mixed bold and regular text in one line is several text visuals side by side.
 - The scope chips (S1, S2, S3) are square-cornered.
-- Power BI will not draw a chart whose plot is under about 66 px, so the thin bars (share bars,
-  hero split, 2030 target bar, benchmark, diesel split) are taller charts trimmed by masks in
-  the card colour.
+- Power BI will not draw a chart whose plot is under about 66 px, so the thin bars (KPI share
+  bars, hero split, 2030 target bar, benchmark, diesel split) are images with rounded ends,
+  sized from the model's measures by `powerbi/bar_values.py` when the pages are built. Their
+  labels are live measures; after a data change, rerun `bar_values.py` and `build_pages.py`.
 - The uncertainty ring markers are images; the whisker caps, the 2030 target tick and the
-  range labels on pages 2 and 3 are placed from the current data, so they need moving if the
-  data change.
+  range labels on pages 2 and 3 are placed from the current data in the same way.
 - The data-quality heatmap is a table with conditional formatting; its score-5 cell is pink as
-  in the mockup (red is otherwise used only for the costly options on page 4).
-- The solar lever tile shows 57 t, the data value (57.47 t); the mockup tile says 58 t, a typo
-  in the mockup (its own bar label says 57).
+  in the mockup (red is otherwise used only for the costly options on page 4). Power BI shows a
+  sort arrow on a sorted table's header and has no setting to hide it, so a small card-coloured
+  shape covers it.
+- The scope share pills on page 0 are a rounded shape with a measure card on top; a
+  card-coloured frame hides the card's square edges outside the pill.
 
 ## Licence
 

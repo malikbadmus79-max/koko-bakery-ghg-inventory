@@ -4,10 +4,10 @@
   "position": {
     "x": 765,
     "y": 234.3,
-    "z": 700,
-    "height": 364.0,
-    "width": 66.0,
-    "tabOrder": 700
+    "z": 660,
+    "height": 364,
+    "width": 66,
+    "tabOrder": 660
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -27,25 +27,8 @@
                 }
               },
               "queryRef": "fact_abatement.option_short",
-              "nativeQueryRef": "option_short"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Avoided Label Bar"
-                }
-              },
-              "queryRef": "_Measures.Avoided Label Bar",
-              "nativeQueryRef": "Avoided Label Bar"
+              "nativeQueryRef": "option_short",
+              "active": true
             }
           ]
         },
@@ -66,6 +49,24 @@
               "nativeQueryRef": "Cost per t"
             }
           ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avoided Label Bar"
+                }
+              },
+              "queryRef": "_Measures.Avoided Label Bar",
+              "nativeQueryRef": "Avoided Label Bar"
+            }
+          ]
         }
       },
       "sortDefinition": {
@@ -83,8 +84,7 @@
             },
             "direction": "Ascending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

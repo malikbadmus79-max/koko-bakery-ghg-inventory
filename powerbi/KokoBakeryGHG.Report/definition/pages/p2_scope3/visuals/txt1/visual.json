@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "txt1",
   "position": {
-    "x": 756.0,
+    "x": 756,
     "y": 550.3,
-    "z": 910,
-    "height": 60.0,
-    "width": 491.0,
-    "tabOrder": 910
+    "z": 870,
+    "height": 60,
+    "width": 491,
+    "tabOrder": 870
   },
   "visual": {
     "visualType": "textbox",

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "factorDots",
   "position": {
-    "x": 387.0,
+    "x": 387,
     "y": 512.3,
-    "z": 850,
+    "z": 810,
     "height": 120,
     "width": 334.3,
-    "tabOrder": 850
+    "tabOrder": 810
   },
   "visual": {
     "visualType": "scatterChart",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "factor_ranges.ingredient",
-              "nativeQueryRef": "ingredient"
+              "nativeQueryRef": "ingredient",
+              "active": true
             }
           ]
         },
@@ -45,7 +46,8 @@
                 }
               },
               "queryRef": "_Measures.Factor Used",
-              "nativeQueryRef": "Factor Used"
+              "nativeQueryRef": "Factor Used",
+              "active": true
             }
           ]
         },

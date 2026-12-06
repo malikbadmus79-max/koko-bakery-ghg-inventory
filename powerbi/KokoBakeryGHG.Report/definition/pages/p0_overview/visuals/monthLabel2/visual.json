@@ -4,10 +4,10 @@
   "position": {
     "x": 1063.3,
     "y": 630.6,
-    "z": 1350,
-    "height": 26.0,
+    "z": 1240,
+    "height": 26,
     "width": 27.6,
-    "tabOrder": 1350
+    "tabOrder": 1240
   },
   "visual": {
     "visualType": "textbox",

@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "sbSub",
   "position": {
-    "x": 54.0,
+    "x": 54,
     "y": 34.4,
     "z": 50,
-    "height": 27.0,
+    "height": 27,
     "width": 89.6,
     "tabOrder": 50
   },

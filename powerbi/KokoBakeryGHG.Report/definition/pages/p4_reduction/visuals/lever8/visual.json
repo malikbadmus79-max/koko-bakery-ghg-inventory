@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "lever8",
   "position": {
-    "x": 923.0,
+    "x": 923,
     "y": 563.5,
-    "z": 1100,
-    "height": 29.0,
-    "width": 129.0,
-    "tabOrder": 1100
+    "z": 1060,
+    "height": 29,
+    "width": 129,
+    "tabOrder": 1060
   },
   "visual": {
     "visualType": "textbox",

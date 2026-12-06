@@ -237,31 +237,6 @@
           "type": "Image"
         },
         {
-          "name": "hero_bg_m34_109_771_169.png",
-          "path": "hero_bg_m34_109_771_169.png",
-          "type": "Image"
-        },
-        {
-          "name": "hero_bg_m34_185_771_245.png",
-          "path": "hero_bg_m34_185_771_245.png",
-          "type": "Image"
-        },
-        {
-          "name": "rect_0d9488_2x12_r0.svg",
-          "path": "rect_0d9488_2x12_r0.svg",
-          "type": "Image"
-        },
-        {
-          "name": "rect_0f172a_2x12_r0.svg",
-          "path": "rect_0f172a_2x12_r0.svg",
-          "type": "Image"
-        },
-        {
-          "name": "rect_475569_2x12_r0.svg",
-          "path": "rect_475569_2x12_r0.svg",
-          "type": "Image"
-        },
-        {
           "name": "rect_e2e8f0_210x1_r0.svg",
           "path": "rect_e2e8f0_210x1_r0.svg",
           "type": "Image"
@@ -277,11 +252,6 @@
           "type": "Image"
         },
         {
-          "name": "rect_f59e0b_2x12_r0.svg",
-          "path": "rect_f59e0b_2x12_r0.svg",
-          "type": "Image"
-        },
-        {
           "name": "rect_f59e0b_2x14_r0.svg",
           "path": "rect_f59e0b_2x14_r0.svg",
           "type": "Image"
@@ -292,23 +262,103 @@
           "type": "Image"
         },
         {
-          "name": "rect_ffffff_173.2x22_r0.svg",
-          "path": "rect_ffffff_173.2x22_r0.svg",
+          "name": "bar_09968b49a9.svg",
+          "path": "bar_09968b49a9.svg",
           "type": "Image"
         },
         {
-          "name": "rect_ffffff_222x4.5_r0.svg",
-          "path": "rect_ffffff_222x4.5_r0.svg",
+          "name": "bar_2c54c020e3.svg",
+          "path": "bar_2c54c020e3.svg",
           "type": "Image"
         },
         {
-          "name": "rect_ffffff_223.5x12_r0.svg",
-          "path": "rect_ffffff_223.5x12_r0.svg",
+          "name": "bar_2d38284936.svg",
+          "path": "bar_2d38284936.svg",
           "type": "Image"
         },
         {
-          "name": "rect_ffffff_392x21_r0.svg",
-          "path": "rect_ffffff_392x21_r0.svg",
+          "name": "bar_303adbfbbf.svg",
+          "path": "bar_303adbfbbf.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_3617f47c7e.svg",
+          "path": "bar_3617f47c7e.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_38a7bd8c20.svg",
+          "path": "bar_38a7bd8c20.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_3b504924d2.svg",
+          "path": "bar_3b504924d2.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_43e0ede00b.svg",
+          "path": "bar_43e0ede00b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_6aa7c3bc67.svg",
+          "path": "bar_6aa7c3bc67.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_6f40cbd053.svg",
+          "path": "bar_6f40cbd053.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_77c2c42f38.svg",
+          "path": "bar_77c2c42f38.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_e556450ab2.svg",
+          "path": "bar_e556450ab2.svg",
+          "type": "Image"
+        },
+        {
+          "name": "bar_e8859d0a45.svg",
+          "path": "bar_e8859d0a45.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_0d9488_2.5x12_r0.svg",
+          "path": "rect_0d9488_2.5x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_0f172a_2.5x12_r0.svg",
+          "path": "rect_0f172a_2.5x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_475569_2.5x12_r0.svg",
+          "path": "rect_475569_2.5x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_f59e0b_2.5x12_r0.svg",
+          "path": "rect_f59e0b_2.5x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_ffffff_13x7.5_r0.svg",
+          "path": "rect_ffffff_13x7.5_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "frame_2882b4ecb1.svg",
+          "path": "frame_2882b4ecb1.svg",
+          "type": "Image"
+        },
+        {
+          "name": "frame_71f07a762a.svg",
+          "path": "frame_71f07a762a.svg",
           "type": "Image"
         }
       ]

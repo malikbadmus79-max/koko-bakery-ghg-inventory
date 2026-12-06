@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "factorRange",
   "position": {
-    "x": 387.0,
+    "x": 387,
     "y": 520.8,
-    "z": 800,
-    "height": 103.0,
+    "z": 760,
+    "height": 103,
     "width": 334.3,
-    "tabOrder": 800
+    "tabOrder": 760
   },
   "visual": {
     "visualType": "barChart",
@@ -27,7 +27,26 @@
                 }
               },
               "queryRef": "factor_ranges.ingredient",
-              "nativeQueryRef": "ingredient"
+              "nativeQueryRef": "ingredient",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Factor Row"
+                }
+              },
+              "queryRef": "_Measures.Factor Row",
+              "nativeQueryRef": "Factor Row"
             }
           ]
         },
@@ -76,24 +95,6 @@
               "nativeQueryRef": "Factor Label Pad"
             }
           ]
-        },
-        "Tooltips": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Factor Row"
-                }
-              },
-              "queryRef": "_Measures.Factor Row",
-              "nativeQueryRef": "Factor Row"
-            }
-          ]
         }
       },
       "sortDefinition": {
@@ -111,8 +112,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

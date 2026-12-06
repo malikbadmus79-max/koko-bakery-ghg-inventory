@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "legend",
   "position": {
-    "x": 247.0,
+    "x": 247,
     "y": 616.3,
-    "z": 660,
-    "height": 27.0,
+    "z": 640,
+    "height": 27,
     "width": 144.7,
-    "tabOrder": 660
+    "tabOrder": 640
   },
   "visual": {
     "visualType": "textbox",

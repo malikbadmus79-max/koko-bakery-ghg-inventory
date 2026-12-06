@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "factorLabel2",
   "position": {
-    "x": 675.0,
+    "x": 675,
     "y": 573.8,
-    "z": 830,
-    "height": 30.0,
+    "z": 790,
+    "height": 30,
     "width": 46.6,
-    "tabOrder": 830
+    "tabOrder": 790
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

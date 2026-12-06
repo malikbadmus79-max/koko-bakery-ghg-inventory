@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "heroSub",
   "position": {
-    "x": 236.0,
+    "x": 236,
     "y": 133.3,
-    "z": 420,
-    "height": 32.0,
+    "z": 390,
+    "height": 32,
     "width": 136.8,
-    "tabOrder": 420
+    "tabOrder": 390
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

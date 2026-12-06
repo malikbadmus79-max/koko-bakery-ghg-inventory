@@ -23,3 +23,5 @@ powerbi/schemas/
 powerbi/pbir_staging/
 powerbi/.applied_measures.json
 powerbi/layout/*_check.png
+# Mockup renderer: intermediate HTML (src/mockups.py writes it next to the PNGs)
+figures/mockups/*.html

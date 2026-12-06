@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "targetMarker",
   "position": {
-    "x": 1141.8,
+    "x": 1140.8,
     "y": 383.6,
-    "z": 1150,
+    "z": 1080,
     "height": 14,
     "width": 2,
-    "tabOrder": 1150
+    "tabOrder": 1080
   },
   "visual": {
     "visualType": "image",

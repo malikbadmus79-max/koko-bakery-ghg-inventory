@@ -3,11 +3,11 @@
   "name": "kpiPillT",
   "position": {
     "x": 787.5,
-    "y": 89.5,
-    "z": 690,
-    "height": 31.0,
-    "width": 39.1,
-    "tabOrder": 690
+    "y": 94,
+    "z": 640,
+    "height": 31,
+    "width": 30.1,
+    "tabOrder": 640
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

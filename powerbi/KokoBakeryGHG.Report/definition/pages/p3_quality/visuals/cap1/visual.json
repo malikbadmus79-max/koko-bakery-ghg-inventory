@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "cap1",
   "position": {
-    "x": 951.5,
+    "x": 951.2,
     "y": 137,
-    "z": 530,
+    "z": 540,
     "height": 12,
-    "width": 2,
-    "tabOrder": 530
+    "width": 2.5,
+    "tabOrder": 540
   },
   "visual": {
     "visualType": "image",
@@ -20,7 +20,7 @@
                 "ResourcePackageItem": {
                   "PackageName": "RegisteredResources",
                   "PackageType": 1,
-                  "ItemName": "rect_475569_2x12_r0.svg"
+                  "ItemName": "rect_475569_2.5x12_r0.svg"
                 }
               }
             }

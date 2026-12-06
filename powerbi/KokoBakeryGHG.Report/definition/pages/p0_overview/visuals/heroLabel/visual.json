@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "heroLabel",
   "position": {
-    "x": 236.0,
-    "y": 82.0,
-    "z": 390,
-    "height": 26.0,
+    "x": 236,
+    "y": 82,
+    "z": 360,
+    "height": 26,
     "width": 177.1,
-    "tabOrder": 390
+    "tabOrder": 360
   },
   "visual": {
     "visualType": "textbox",

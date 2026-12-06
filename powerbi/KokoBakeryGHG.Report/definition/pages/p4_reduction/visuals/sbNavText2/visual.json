@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "sbNavText2",
   "position": {
-    "x": 45.0,
-    "y": 157.0,
+    "x": 45,
+    "y": 157,
     "z": 130,
-    "height": 30.0,
+    "height": 30,
     "width": 59.8,
     "tabOrder": 130
   },

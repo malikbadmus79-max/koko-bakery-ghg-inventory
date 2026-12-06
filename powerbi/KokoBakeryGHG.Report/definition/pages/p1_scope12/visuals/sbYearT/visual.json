@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "sbYearT",
   "position": {
-    "x": 23.0,
+    "x": 23,
     "y": 595.5,
     "z": 230,
-    "height": 29.0,
+    "height": 29,
     "width": 128.8,
     "tabOrder": 230
   },

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "kpiSub2",
   "position": {
-    "x": 756.0,
+    "x": 756,
     "y": 146.3,
-    "z": 550,
-    "height": 31.0,
+    "z": 530,
+    "height": 31,
     "width": 145.7,
-    "tabOrder": 550
+    "tabOrder": 530
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

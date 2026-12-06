@@ -4,10 +4,10 @@
   "position": {
     "x": 849.6,
     "y": 137.7,
-    "z": 420,
+    "z": 430,
     "height": 124.6,
     "width": 376.5,
-    "tabOrder": 420
+    "tabOrder": 430
   },
   "visual": {
     "visualType": "barChart",
@@ -27,7 +27,26 @@
                 }
               },
               "queryRef": "fact_uncertainty.item",
-              "nativeQueryRef": "item"
+              "nativeQueryRef": "item",
+              "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Unc Row"
+                }
+              },
+              "queryRef": "_Measures.Unc Row",
+              "nativeQueryRef": "Unc Row"
             }
           ]
         },
@@ -118,24 +137,6 @@
               "nativeQueryRef": "Unc Label Pad"
             }
           ]
-        },
-        "Tooltips": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Unc Row"
-                }
-              },
-              "queryRef": "_Measures.Unc Row",
-              "nativeQueryRef": "Unc Row"
-            }
-          ]
         }
       },
       "sortDefinition": {
@@ -153,8 +154,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

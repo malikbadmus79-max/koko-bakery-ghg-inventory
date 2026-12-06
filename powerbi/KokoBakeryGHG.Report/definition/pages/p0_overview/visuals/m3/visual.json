@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "m3",
   "position": {
-    "x": 1075.1,
+    "x": 1074.2,
     "y": 394.6,
-    "z": 1160,
-    "height": 30.0,
+    "z": 1090,
+    "height": 30,
     "width": 87.6,
-    "tabOrder": 1160
+    "tabOrder": 1090
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

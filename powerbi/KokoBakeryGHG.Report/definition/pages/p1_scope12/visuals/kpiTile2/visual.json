@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "kpiTile2",
   "position": {
-    "x": 760.0,
+    "x": 760,
     "y": 89,
-    "z": 510,
+    "z": 490,
     "height": 26,
     "width": 26,
-    "tabOrder": 510
+    "tabOrder": 490
   },
   "visual": {
     "visualType": "textbox",

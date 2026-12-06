@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
   "name": "benchValue1",
   "position": {
-    "x": 1159.0,
+    "x": 1159,
     "y": 495.9,
-    "z": 1290,
-    "height": 33.0,
+    "z": 1180,
+    "height": 33,
     "width": 38.1,
-    "tabOrder": 1290
+    "tabOrder": 1180
   },
   "visual": {
     "visualType": "multiRowCard",
@@ -112,13 +112,6 @@
       "card": [
         {
           "properties": {
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
-            },
             "barShow": {
               "expr": {
                 "Literal": {

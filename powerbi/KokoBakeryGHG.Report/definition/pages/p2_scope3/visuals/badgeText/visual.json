@@ -3,9 +3,9 @@
   "name": "badgeText",
   "position": {
     "x": 839.3,
-    "y": 43.0,
+    "y": 43,
     "z": 330,
-    "height": 27.0,
+    "height": 27,
     "width": 420.7,
     "tabOrder": 330
   },

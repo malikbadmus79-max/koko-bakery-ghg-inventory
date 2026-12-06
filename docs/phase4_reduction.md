@@ -44,7 +44,7 @@ year, against 2025 revenue of about ₦1.79 billion.
 1. **The ovens are the biggest single lever.** Efficiency and then a switch to LPG together
    avoid 129 t a year. LPG burns cleaner than diesel (63.3 vs 74.5 g CO2e/MJ), its
    well-to-tank emissions are lower, and at 2025 prices it is cheaper per unit of heat.
-2. **Solar for the generator still pays.** It avoids 58 t a year and saves money, but it covers
+2. **Solar for the generator still pays.** It avoids 57 t a year and saves money, but it covers
    only the generator's 12% of the diesel. That is why it ranks below the oven options.
 3. **The cheapest tonnes are not about energy.** Thinner bags, less unsold bread and a lower-sugar
    recipe save money and cut Scope 3. The recipe change carries a customer-acceptance risk and

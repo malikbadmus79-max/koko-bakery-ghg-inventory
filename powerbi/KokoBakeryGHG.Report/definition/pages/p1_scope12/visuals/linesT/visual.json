@@ -4,10 +4,10 @@
   "position": {
     "x": 854.2,
     "y": 372.3,
-    "z": 830,
+    "z": 790,
     "height": 172,
     "width": 392,
-    "tabOrder": 830
+    "tabOrder": 790
   },
   "visual": {
     "visualType": "tableEx",
@@ -95,13 +95,6 @@
                   "Value": "false"
                 }
               }
-            },
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
-                }
-              }
             }
           }
         }
@@ -171,13 +164,6 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
-                }
-              }
-            },
-            "outline": {
-              "expr": {
-                "Literal": {
-                  "Value": "'None'"
                 }
               }
             }
