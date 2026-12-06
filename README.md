@@ -68,7 +68,7 @@ compares each one with an independent recomputation and with the mockup (95 of 9
 | ![Reduction and target](figures/powerbi/page4.png) | |
 
 **Open it.** Run the six scripts above (they write `data/powerbi/`), then open
-`powerbi/KokoBakeryGHG.pbip` in Power BI Desktop (December 2025 or later). The tables read
+`powerbi/KokoBakeryGHG.pbip` in Power BI Desktop (version 2.153, April 2026, or newer). The tables read
 `ProjectFolder & "data\powerbi\<table>.csv"`: if the repository is not at
 `C:\Users\badmu\Downloads\koko-bakery-ghg-inventory\`, change the `ProjectFolder` parameter
 (Transform data > Manage parameters, with a trailing backslash) and refresh.
