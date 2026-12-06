@@ -47,6 +47,16 @@ python src/export_powerbi.py     # tables for the Power BI dashboard -> data/pow
 
 ## Dashboard
 
+### Open the dashboard
+
+- **Direct download:**
+  [KokoBakeryGHG.pbix](https://github.com/malikbadmus79-max/koko-bakery-ghg-inventory/raw/main/powerbi/KokoBakeryGHG.pbix)
+- Needs Power BI Desktop (free, Windows), version 2.153 (April 2026) or newer. The data is included in the file, so
+  no refresh is needed.
+- On Mac or mobile: see the screenshots below.
+- To refresh from the CSVs: clone the repository and set the `ProjectFolder` parameter to your
+  local path (see "Open it" below).
+
 A five-page Power BI report built to the approved design (`figures/mockups/`, spec in
 `docs/dashboard_spec.md`). Every number on it is a DAX measure; `docs/dashboard_check.md`
 compares each one with an independent recomputation and with the mockup (95 of 95 OK).
