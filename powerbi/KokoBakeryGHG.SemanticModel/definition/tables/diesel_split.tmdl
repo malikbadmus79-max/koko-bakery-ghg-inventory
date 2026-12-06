@@ -1,0 +1,39 @@
+/// Load-model split of stationary diesel (docs/phase3_results.md, section 2; src/reduction.py): the generator used 17,287.5 L; the ovens used the rest of line 1.1.
+table diesel_split
+	lineageTag: 8884c54a-c396-429d-87bc-78f9f0239c47
+
+	column part
+		dataType: string
+		lineageTag: 3e150b6f-89b1-48cb-a5c8-c32f55db2507
+		summarizeBy: none
+		sourceColumn: part
+
+		annotation SummarizationSetBy = User
+
+	column load_model_litres
+		dataType: double
+		lineageTag: 1dc1c0d8-adf3-42d9-97ff-11ef7e2e03c4
+		summarizeBy: none
+		sourceColumn: load_model_litres
+
+		annotation SummarizationSetBy = User
+
+	column sort
+		dataType: int64
+		lineageTag: 6e022ed5-ca1d-49f0-ae4c-c93288125bc1
+		summarizeBy: none
+		sourceColumn: sort
+
+		annotation SummarizationSetBy = User
+
+	partition diesel_split = m
+		mode: import
+		source =
+				let
+				    Source = #table({"part", "load_model_litres", "sort"}, {{"Ovens", null, 1}, {"Generator", 17287.5, 2}}),
+				    Typed = Table.TransformColumnTypes(Source, {{"part", type text}, {"load_model_litres", type number}, {"sort", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

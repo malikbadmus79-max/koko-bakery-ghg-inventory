@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p0_overview",
+    "p1_scope12",
+    "p2_scope3",
+    "p3_quality",
+    "p4_reduction"
+  ],
+  "activePageName": "p0_overview"
+}

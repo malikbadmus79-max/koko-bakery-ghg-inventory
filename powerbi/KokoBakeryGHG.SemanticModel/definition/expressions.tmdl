@@ -1,0 +1,6 @@
+/// Absolute path of the koko-bakery-ghg-inventory folder, with a trailing backslash. Every table reads ProjectFolder & "data\powerbi\<table>.csv". The only value to change on another machine.
+expression ProjectFolder = "C:\Users\badmu\Downloads\koko-bakery-ghg-inventory\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 46cf8a05-7f6c-4e9b-afa9-88e6159e3c2a
+
+	annotation PBI_ResultType = Text
+

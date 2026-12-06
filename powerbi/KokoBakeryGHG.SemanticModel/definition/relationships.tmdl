@@ -1,0 +1,8 @@
+relationship 89efdebe-6ebd-4df1-9a16-83df8f209aa1
+	fromColumn: fact_emissions_monthly.line
+	toColumn: dim_line.line
+
+relationship 2b2ece58-2881-4545-950f-9b5d27adc840
+	fromColumn: fact_emissions_monthly.month
+	toColumn: dim_month.month
+

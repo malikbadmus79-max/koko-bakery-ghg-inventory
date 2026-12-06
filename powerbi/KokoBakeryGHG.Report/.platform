@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "KokoBakeryGHG"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e6d16d88-fb16-4770-aa26-f8b3239fcdf4"
+  }
+}

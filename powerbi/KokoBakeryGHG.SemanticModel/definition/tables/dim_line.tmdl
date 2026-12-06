@@ -1,0 +1,181 @@
+table dim_line
+	lineageTag: fb300cf4-0797-4673-8e93-ed104f98d858
+
+	column line
+		dataType: string
+		lineageTag: b0466035-1852-4bd0-a3c6-6ad15a23ffad
+		summarizeBy: none
+		sourceColumn: line
+
+		annotation SummarizationSetBy = User
+
+	column scope
+		dataType: string
+		lineageTag: 2cb47361-f699-4742-b309-cf19c2b6a220
+		summarizeBy: none
+		sourceColumn: scope
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 9bdfa7d6-4fc8-402c-b047-878f246d4b5f
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	column source
+		dataType: string
+		lineageTag: a590df81-8905-4b03-9df3-182ba2c91d51
+		summarizeBy: none
+		sourceColumn: source
+		sortByColumn: line
+
+		annotation SummarizationSetBy = User
+
+	column activity
+		dataType: double
+		lineageTag: 5b4ea744-8b97-4c3b-9533-18ffb5f8820b
+		summarizeBy: none
+		sourceColumn: activity
+
+		annotation SummarizationSetBy = User
+
+	column unit
+		dataType: string
+		lineageTag: 7089bebd-2cb1-49df-a474-4fdc4f6ebeac
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = User
+
+	column factor
+		dataType: double
+		lineageTag: a300254b-313b-4706-a320-4a1f7a4e5191
+		summarizeBy: none
+		sourceColumn: factor
+
+		annotation SummarizationSetBy = User
+
+	column factor_unit
+		dataType: string
+		lineageTag: 4ddb72de-c5fc-4035-970c-9ae354f4e1d8
+		summarizeBy: none
+		sourceColumn: factor_unit
+
+		annotation SummarizationSetBy = User
+
+	column factor_ids
+		dataType: string
+		lineageTag: 2c5f23f8-5270-49ea-af5e-a5235cfac6b9
+		summarizeBy: none
+		sourceColumn: factor_ids
+
+		annotation SummarizationSetBy = User
+
+	column dq_reliability
+		dataType: int64
+		formatString: 0
+		lineageTag: 6e7cf1fa-48af-4d28-bd28-5a110d9df7ed
+		summarizeBy: none
+		sourceColumn: dq_reliability
+
+		annotation SummarizationSetBy = User
+
+	column dq_completeness
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f4e7d8b-8d02-4f60-9fc6-a4f2a53b7d73
+		summarizeBy: none
+		sourceColumn: dq_completeness
+
+		annotation SummarizationSetBy = User
+
+	column dq_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 979c6a73-5491-4122-9e69-559f341dbf0d
+		summarizeBy: none
+		sourceColumn: dq_time
+
+		annotation SummarizationSetBy = User
+
+	column dq_geography
+		dataType: int64
+		formatString: 0
+		lineageTag: d69ed489-65d7-46f4-bd79-748762862c74
+		summarizeBy: none
+		sourceColumn: dq_geography
+
+		annotation SummarizationSetBy = User
+
+	column dq_technology
+		dataType: int64
+		formatString: 0
+		lineageTag: bf968edd-894c-49c9-a4c6-d8af15561f78
+		summarizeBy: none
+		sourceColumn: dq_technology
+
+		annotation SummarizationSetBy = User
+
+	column dq_mean
+		dataType: double
+		lineageTag: 3881507d-dda7-42de-9322-9e8206935a54
+		summarizeBy: none
+		sourceColumn: dq_mean
+
+		annotation SummarizationSetBy = User
+
+	column source_group
+		dataType: string
+		lineageTag: 12232ec8-dbf4-4504-9b67-57fd0b5f12a1
+		summarizeBy: none
+		sourceColumn: source_group
+
+		annotation SummarizationSetBy = User
+
+	column chip
+		dataType: string
+		lineageTag: 09f633a9-d0fc-4c5c-a499-2f79589b04b1
+		summarizeBy: none
+		sourceColumn: chip
+
+		annotation SummarizationSetBy = User
+
+	column source_dq
+		dataType: string
+		lineageTag: 0e23f61a-5b09-49d1-aaef-da560459d532
+		summarizeBy: none
+		sourceColumn: source_dq
+		sortByColumn: emissions_rank
+
+		annotation SummarizationSetBy = User
+
+	column source_pg
+		dataType: string
+		lineageTag: bb8ba607-1694-454e-b388-3fdcde905adc
+		summarizeBy: none
+		sourceColumn: source_pg
+
+		annotation SummarizationSetBy = User
+
+	column emissions_rank = RANKX ( ALL ( dim_line ), CALCULATE ( SUM ( fact_emissions_monthly[tCO2e] ) ), , DESC, DENSE )
+		dataType: int64
+		lineageTag: 124f3987-fcd2-4290-9bb2-ab907d05d863
+
+	partition dim_line = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\dim_line.csv"), [Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"line", type text}, {"scope", type text}, {"category", type text}, {"source", type text}, {"activity", type number}, {"unit", type text}, {"factor", type number}, {"factor_unit", type text}, {"factor_ids", type text}, {"dq_reliability", Int64.Type}, {"dq_completeness", Int64.Type}, {"dq_time", Int64.Type}, {"dq_geography", Int64.Type}, {"dq_technology", Int64.Type}, {"dq_mean", type number}, {"source_group", type text}}, "en-US"),
+				    Added0 = Table.AddColumn(Typed, "chip", each "S" & Text.End([scope], 1), type text),
+				    Added1 = Table.AddColumn(Added0, "source_dq", each Text.Start(Text.Replace(Text.Replace([source], " (lifecycle minus direct)", ""), " (provisional)", " (prov.)"), 38), type text),
+				    Added2 = Table.AddColumn(Added1, "source_pg", each Text.Replace([source], " (proxy factor)", " (proxy)"), type text)
+				in
+				    Added2
+
+	annotation PBI_ResultType = Table
+

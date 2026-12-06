@@ -8,7 +8,7 @@ reduction plan.
 > documented real Nigerian assumptions. The methods, emission factors and checks are real.
 > No verification or assurance is claimed.
 
-**Status:** inventory, reduction plan and report complete; Power BI dashboard in progress.
+**Status:** inventory, reduction plan, report and Power BI dashboard complete.
 
 - `docs/firm_profile.md`: the fictional company
 - `docs/inventory_plan.md`: boundaries, sources, methods, checks (frozen)
@@ -44,6 +44,52 @@ python src/export_powerbi.py     # tables for the Power BI dashboard -> data/pow
 
 `outputs/summary.csv` should show a total of 1,828.1 tCO2e, and the SHA-256 hashes in
 `docs/data_freeze.md` should still match.
+
+## Dashboard
+
+A five-page Power BI report built to the approved design (`figures/mockups/`, spec in
+`docs/dashboard_spec.md`). Every number on it is a DAX measure; `docs/dashboard_check.md`
+compares each one with an independent recomputation and with the mockup (94 of 95 OK, 1 note,
+0 mismatches).
+
+| | |
+|---|---|
+| ![Overview](figures/powerbi/page0.png) | ![Scopes 1 and 2](figures/powerbi/page1.png) |
+| ![Scope 3](figures/powerbi/page2.png) | ![Data quality](figures/powerbi/page3.png) |
+| ![Reduction and target](figures/powerbi/page4.png) | |
+
+**Open it.** Run the six scripts above (they write `data/powerbi/`), then open
+`powerbi/KokoBakeryGHG.pbip` in Power BI Desktop (December 2025 or later). The tables read
+`ProjectFolder & "data\powerbi\<table>.csv"`: if the repository is not at
+`C:\Users\badmu\Downloads\koko-bakery-ghg-inventory\`, change the `ProjectFolder` parameter
+(Transform data > Manage parameters, with a trailing backslash) and refresh.
+`powerbi/KokoBakeryGHG.pbix` is the same report as a single file.
+
+**Rebuild it.** The project is generated: `powerbi/build_pbip.py` (model and theme),
+`powerbi/model_spec.py` + `powerbi/apply_model.py` (measures and the KPI check, through the
+Power BI Modeling MCP with the file open) and `powerbi/build_pages.py` (the five pages, with
+Power BI Desktop closed).
+
+**Known differences from the mockups** (Power BI cannot draw these exactly; the closest option
+was used):
+
+- Segoe UI instead of Inter, and text a pixel or two off in places.
+- Square bar ends instead of rounded ones.
+- Letter-spaced eyebrow titles made with thin spaces.
+- A flat shaded area under the sparklines instead of a fading one.
+- The glow in the total-emissions card is a background image.
+- Mixed bold and regular text in one line is several text visuals side by side.
+- The scope chips (S1, S2, S3) are square-cornered.
+- Power BI will not draw a chart whose plot is under about 66 px, so the thin bars (share bars,
+  hero split, 2030 target bar, benchmark, diesel split) are taller charts trimmed by masks in
+  the card colour.
+- The uncertainty ring markers are images; the whisker caps, the 2030 target tick and the
+  range labels on pages 2 and 3 are placed from the current data, so they need moving if the
+  data change.
+- The data-quality heatmap is a table with conditional formatting; its score-5 cell is pink as
+  in the mockup (red is otherwise used only for the costly options on page 4).
+- The solar lever tile shows 57 t, the data value (57.47 t); the mockup tile says 58 t, a typo
+  in the mockup (its own bar label says 57).
 
 ## Licence
 

@@ -1,0 +1,49 @@
+{
+  "name": "Koko Bakery",
+  "dataColors": ["#F59E0B", "#475569", "#0D9488", "#B45309", "#0F1B2D", "#94A3B8", "#CBD5E1", "#DC2626"],
+  "foreground": "#0F172A",
+  "foregroundNeutralSecondary": "#64748B",
+  "foregroundNeutralTertiary": "#94A3B8",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F2F4F7",
+  "backgroundNeutral": "#E2E8F0",
+  "tableAccent": "#F59E0B",
+  "good": "#0D9488",
+  "neutral": "#475569",
+  "bad": "#DC2626",
+  "maximum": "#B45309",
+  "center": "#F59E0B",
+  "minimum": "#FEF3C7",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Bold", "fontSize": 20, "color": "#0F172A"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 9.5, "color": "#0F172A"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 9, "color": "#0F172A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 8.5, "color": "#64748B"},
+    "largeTitle": {"fontFace": "Segoe UI Bold", "fontSize": 16, "color": "#0F172A"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E8ECF1"}}, "radius": 12, "width": 1}],
+        "dropShadow": [{"show": true, "color": {"solid": {"color": "#0F172A"}}, "transparency": 92,
+                        "position": "Outer", "preset": "Custom", "shadowSpread": 0, "shadowBlur": 18,
+                        "angle": 90, "shadowDistance": 6}],
+        "padding": [{"top": 12, "bottom": 12, "left": 14, "right": 14}],
+        "title": [{"fontFamily": "Segoe UI Semibold", "fontSize": 9.5, "fontColor": {"solid": {"color": "#0F172A"}}}],
+        "categoryAxis": [{"fontFamily": "Segoe UI", "fontSize": 8, "labelColor": {"solid": {"color": "#64748B"}},
+                          "gridlineColor": {"solid": {"color": "#E2E8F0"}}}],
+        "valueAxis": [{"fontFamily": "Segoe UI", "fontSize": 8, "labelColor": {"solid": {"color": "#64748B"}},
+                       "gridlineColor": {"solid": {"color": "#E2E8F0"}}}],
+        "labels": [{"fontFamily": "Segoe UI Semibold", "fontSize": 8.5, "color": {"solid": {"color": "#0F172A"}}}],
+        "legend": [{"fontFamily": "Segoe UI", "fontSize": 8, "labelColor": {"solid": {"color": "#64748B"}}}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F2F4F7"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#F2F4F7"}}, "transparency": 0}]
+      }
+    }
+  }
+}

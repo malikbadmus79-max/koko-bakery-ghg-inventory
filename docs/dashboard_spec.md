@@ -1,4 +1,4 @@
-# Dashboard build spec (approved design)
+# Dashboard build spec (approved design, v3)
 
 Build the Power BI report to match `figures/mockups/page0–4.png` exactly. The mockups are the
 design; this file says how each part maps to Power BI. Data: `data/powerbi/` (from
@@ -10,17 +10,20 @@ design; this file says how each part maps to Power BI. Data: `data/powerbi/` (fr
 | Item | Value |
 |---|---|
 | Page size | 1280 × 720 (16:9) |
-| Page background | #F6F7F9 |
-| Left sidebar | Rectangle 200 px wide, #0F1B2D; title "Kòkò Bakery Ltd" (white, Segoe UI Semibold 15); subtitle "GHG inventory 2025 · fictional" (#94A3B8, 11); five page-navigator buttons (12.5); active button fill #F59E0B at 14% opacity, white bold text, amber dot; inactive text #CBD5E1; footer "GHG Protocol · ISO 14064-1 consistent · AR6 GWP / Built by Malik Badmus" (#94A3B8, 10) |
-| Cards | White, corner radius 10, soft shadow (offset 0/4, blur 14, #0F172A at 6%), padding 12–14 |
-| Fonts | Segoe UI (body), Segoe UI Semibold (titles, values) |
-| Page title | Segoe UI Bold 20, #0F172A; subtitle 12, #64748B |
-| Fictional badge (every page, top right) | "Fictional company · synthetic data · methods and factors are real · no assurance claimed", text #92400E 10.5 on #FEF3C7 pill |
+| Page background | #F2F4F7 |
+| Left sidebar | Rectangle 200 px wide, #0F1B2D. Logo mark: 34 px amber (#F59E0B) rounded square (radius 9) with the wheat icon in navy; "Kòkò Bakery Ltd" (white, Segoe UI Bold 14.5) and "Fictional · Lagos" (#94A3B8, 10.5). Five page-navigator buttons with icons (home, flame, link, shield, trend from `figures/icons/`), text 12.5 #CBD5E1; active button: fill #F59E0B at 13%, 3 px amber left bar, white semibold text, amber icon. Bottom box (white at 5%, 1 px border white at 8%, radius 10): "Inventory year 2025" bold white, "Base year 2025 / AR6 GWP-100 · op. control" #94A3B8 10. Footer "GHG Protocol · ISO 14064-1 / Built by Malik Badmus" #64748B 9.5 |
+| Cards | White, corner radius 12, 1 px border #E8ECF1, soft shadow (0/6, blur 18, #0F172A at 8%), padding 12–14 |
+| Fonts | Segoe UI (body), Segoe UI Semibold/Bold (titles, values) |
+| Page header | Eyebrow (page name in capitals, Bold 9.5, letter-spaced, #B45309); title Segoe UI Bold 21 #0F172A; subtitle 12 #64748B |
+| Fictional badge (every page, top right) | Shield icon + "Fictional company · synthetic data · methods and factors are real · no assurance claimed", text #92400E 10.5 on #FEF3C7 pill with 1 px #FDE68A border |
 | Footer note (every page, bottom left) | 9.5, #64748B (text in each mockup) |
 | Colours | Navy #0F1B2D · Amber #F59E0B (accent, Scope 3) · dark amber #B45309 (Scope 3 values, refrigerants) · Slate #475569 (Scope 1, diesel) · Teal #0D9488 (Scope 2, savings) · Red #DC2626 (costs only) · light bar grey #CBD5E1 · grid #E2E8F0 · muted text #64748B |
-| KPI cards | Label 11 #64748B; value Semibold 26; sub-line 10.5 #64748B; share pill #F1F5F9; 3 px top border in the value's colour (navy when the value is black) |
+| KPI cards | Header row: 26 px icon tile (radius 7, tint of the value colour: slate/navy #EEF1F5, teal #E6F6F4, amber #FEF3E2) with the icon in the value colour, label 11 #64748B, optional share pill on the right (same tint, value colour, bold). Value Bold 27; sub-line 10.5 #64748B; optional 4 px share bar (track #EEF1F5, fill value colour) |
+| Hero card (page 0) | Navy card, label "TOTAL EMISSIONS · 2025" amber letter-spaced; value Bold 33 white + "tCO2e" #94A3B8; sub-line range, per loaf, per kg; 100% scope split bar (S1 #8394AD, S2 #2DD4BF, S3 #F59E0B, 3 px gaps); legend below. Optional soft amber glow top right (image) |
+| Scope chips (bar labels) | Rounded pill: S1 #EEF1F5 / #475569, S2 #DDF4F1 / #0F766E, S3 #FEF3E2 / #B45309 |
+| Icons | `figures/icons/<name>_<colour>.svg` (written by `src/mockups.py`; colours slate, teal, amber, white, navy) for Image visuals or button icons |
 
-Rule: grey bars by default, amber only on the item the visual is about (as in the mockups).
+Rule: grey bars by default, amber only on the item the visual is about (as in the mockups). Bars have rounded ends (radius 4).
 
 ## 2. Model
 
@@ -38,10 +41,10 @@ share measures; uncertainty and abatement values read directly from their tables
 ### Page 0 – Overview
 | Visual | Power BI visual | Settings |
 |---|---|---|
-| 5 KPI cards | Card (new) or Card | Total + 95% range; per loaf + per kg; Scope 1/2/3 with share pill, value colours slate/teal/dark amber |
+| Hero + 3 KPI cards | Card (new) with shape background; 100% stacked bar for the split | Hero: total, 95% range, per loaf, per kg, scope split bar. Scope 1/2/3 cards with icon, share pill and share bar (slate/teal/dark amber) |
 | Emissions by source | Clustered bar (horizontal) | Axis = source_group, sorted by value desc; data labels "value (share)"; bar colour #CBD5E1, Wheat flour #F59E0B; scope tag column as a narrow table to the left or in the category label ("S3") |
 | Key insight | Card/text box on navy | Label "KEY INSIGHT" amber 10 letter-spaced; text 14 white with dynamic % from measures |
-| 2030 target | Two cards | −21% and −29% (teal) with sub-lines |
+| 2030 target | Two cards + progress bar | −21% and −29% (teal); teal bar = options 145 t with an amber marker at 'needed 106 t' (bullet chart or shapes) |
 | Benchmark | Clustered bar | Kòkò 1.62 (amber) vs French sliced bread 1.55 (grey); note below |
 | Monthly total | Line chart (area) | 12 months, navy line, light area fill, label only the highest and lowest month, no gridlines |
 
@@ -75,8 +78,8 @@ share measures; uncertainty and abatement values read directly from their tables
 |---|---|---|
 | 4 KPI cards | Card | Avoided t (teal); net saving ₦m (teal); upfront ≈ ₦95m; "7 of 9" |
 | Options ranked by cost | Clustered bar | Value = ₦ thousand per tCO2e, sorted ascending; conditional colour: negative #0D9488, positive #DC2626 at 70%; data labels; a second narrow table or label for tonnes avoided on the right |
-| Pathway to 2030 | Line chart | 2025–2030; Target (amber, dashed) and With options (teal); end labels; markers |
-| Biggest lever | Text box | As mockup |
+| Pathway to 2030 | Line and area chart | 2025–2030; Target (amber, dashed) and With options (teal); headroom between them shaded teal at 12%; end labels; markers |
+| Biggest lever | Text box + 3 small cards | Text as mockup; tiles 129 t (ovens), 58 t (solar) on #E6F6F4 teal, 625 t (flour) on #FEF3E2 dark amber |
 
 ## 4. Acceptance checks (all must pass before done)
 1. A check table of every KPI against `kpi_reference.csv`, `target.csv` and `uncertainty.csv`: all OK.

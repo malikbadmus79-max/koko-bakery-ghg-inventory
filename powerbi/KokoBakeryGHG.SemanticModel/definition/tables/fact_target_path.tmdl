@@ -1,0 +1,32 @@
+table fact_target_path
+	lineageTag: dd63e693-1005-4e80-995f-f4051ac02522
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: c55bd40d-e0dd-4056-8475-bce645916ddd
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = User
+
+	column target_path_t
+		dataType: double
+		lineageTag: 2863abd5-cfd1-4f06-b1b5-93745486fc49
+		summarizeBy: none
+		sourceColumn: target_path_t
+
+		annotation SummarizationSetBy = User
+
+	partition fact_target_path = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\fact_target_path.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"year", Int64.Type}, {"target_path_t", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

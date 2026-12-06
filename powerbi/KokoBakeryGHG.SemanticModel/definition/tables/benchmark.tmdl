@@ -1,0 +1,39 @@
+/// Page 0 benchmark: Agribalyse 3.2 sliced white bread, France, 1.55 kg CO2e/kg (docs/factor_register.md, docs/phase3_results.md). Kòkò's value is a measure (all scopes per kg of bread).
+table benchmark
+	lineageTag: cd211436-9fd8-4398-a0ac-2115487db711
+
+	column label
+		dataType: string
+		lineageTag: 3772addb-1b6d-4306-b7bc-276449b9375c
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = User
+
+	column kg_co2e_per_kg
+		dataType: double
+		lineageTag: 8c69d166-feab-4783-91af-aa4e75ee52d6
+		summarizeBy: none
+		sourceColumn: kg_co2e_per_kg
+
+		annotation SummarizationSetBy = User
+
+	column sort
+		dataType: int64
+		lineageTag: d2bf0d96-46f8-471f-bf62-6c25cafd109a
+		summarizeBy: none
+		sourceColumn: sort
+
+		annotation SummarizationSetBy = User
+
+	partition benchmark = m
+		mode: import
+		source =
+				let
+				    Source = #table({"label", "kg_co2e_per_kg", "sort"}, {{"Kòkò Bakery (Nigeria)", null, 1}, {"French sliced bread", 1.55, 2}}),
+				    Typed = Table.TransformColumnTypes(Source, {{"label", type text}, {"kg_co2e_per_kg", type number}, {"sort", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

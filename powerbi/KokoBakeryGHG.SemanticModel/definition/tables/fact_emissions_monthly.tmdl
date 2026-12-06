@@ -1,0 +1,47 @@
+table fact_emissions_monthly
+	lineageTag: 7785cbfb-a088-4732-96ec-439511063f14
+
+	column month
+		dataType: string
+		lineageTag: fde774fc-dbe3-4143-8a73-1f40de141d93
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column line
+		dataType: string
+		lineageTag: ec8a5733-0101-44fa-b7b3-af7a7441865d
+		summarizeBy: none
+		sourceColumn: line
+
+		annotation SummarizationSetBy = User
+
+	column tCO2e
+		dataType: double
+		lineageTag: af0d8da3-aad5-4d85-ace7-e4f4a3e64332
+		summarizeBy: none
+		sourceColumn: tCO2e
+
+		annotation SummarizationSetBy = User
+
+	column monthly_method
+		dataType: string
+		lineageTag: ac0be7e1-4cfa-483e-be81-e73ca7f89903
+		summarizeBy: none
+		sourceColumn: monthly_method
+
+		annotation SummarizationSetBy = User
+
+	partition fact_emissions_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\fact_emissions_monthly.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"month", type text}, {"line", type text}, {"tCO2e", type number}, {"monthly_method", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

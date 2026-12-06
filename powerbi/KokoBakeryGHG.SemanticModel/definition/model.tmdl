@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["ProjectFolder", "fact_emissions_monthly", "dim_line", "dim_month", "fact_uncertainty", "fact_abatement", "fact_target_path", "kpi_reference", "kpi_target", "diesel_split", "factor_ranges", "benchmark"]
+
+annotation PBI_ProTooling = ["MCP-PBIModeling","DevMode"]
+
+ref table fact_emissions_monthly
+ref table dim_line
+ref table dim_month
+ref table fact_uncertainty
+ref table fact_abatement
+ref table fact_target_path
+ref table kpi_reference
+ref table kpi_target
+ref table diesel_split
+ref table factor_ranges
+ref table benchmark
+ref table _Measures
+
+ref cultureInfo en-US
+

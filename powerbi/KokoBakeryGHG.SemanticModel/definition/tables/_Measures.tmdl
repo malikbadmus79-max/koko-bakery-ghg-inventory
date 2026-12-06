@@ -1,0 +1,887 @@
+/// Holds the model's measures. No data.
+table _Measures
+	lineageTag: 50aafaef-f7c8-4bf5-bbdc-171c69b8ed89
+
+	/// All emissions in the current filter, tCO2e.
+	measure 'Total tCO2e' = SUM ( fact_emissions_monthly[tCO2e] )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: dd57e738-31ac-47c8-8566-541b9e01016d
+
+	/// Scope 1 emissions, tCO2e.
+	measure 'Scope 1 tCO2e' = CALCULATE ( [Total tCO2e], dim_line[scope] = "Scope 1" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 75fa1ddc-e290-4973-98f3-ed9ebc269f04
+
+	/// Scope 2 emissions, tCO2e.
+	measure 'Scope 2 tCO2e' = CALCULATE ( [Total tCO2e], dim_line[scope] = "Scope 2" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: db359b64-96d7-44a0-8aad-9a049df39f18
+
+	/// Scope 3 emissions, tCO2e.
+	measure 'Scope 3 tCO2e' = CALCULATE ( [Total tCO2e], dim_line[scope] = "Scope 3" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: c8c23bdd-f015-4f9e-ad36-09aabf70b9d4
+
+	/// Scope 1 and 2 emissions, tCO2e.
+	measure 'Scope 1+2 tCO2e' = CALCULATE ( [Total tCO2e], dim_line[scope] IN { "Scope 1", "Scope 2" } )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 048d1409-6231-4430-88c5-07c57345a6ce
+
+	/// Inventory total, ignoring line and month filters.
+	measure 'All tCO2e' = CALCULATE ( [Total tCO2e], REMOVEFILTERS ( dim_line ), REMOVEFILTERS ( dim_month ) )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 38325d2c-2c8d-49f9-9459-346b77fcf6a7
+
+	/// Current filter as a share of the inventory total.
+	measure 'Share of Total' = DIVIDE ( [Total tCO2e], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: 962aab95-1ca6-43b6-bbb4-c7cb45f6c9ba
+
+	/// Loaves produced.
+	measure Loaves = SUM ( dim_month[loaves] )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 78c3a463-2a5d-4be2-ad12-7ea2267bc42b
+
+	/// All scopes, kg CO2e per loaf.
+	measure 'kg per loaf' = DIVIDE ( [Total tCO2e] * 1000, [Loaves] )
+		formatString: 0.00
+		displayFolder: 0 Common
+		lineageTag: f210ef5b-3c41-4715-83c6-4f1b2a93b777
+
+	/// All scopes, kg CO2e per kg of bread (600 g loaf, docs/assumptions.md).
+	measure 'kg per kg bread' = DIVIDE ( [Total tCO2e] * 1000, [Loaves] * 0.6 )
+		formatString: 0.00
+		displayFolder: 0 Common
+		lineageTag: cd331903-33f1-4255-ac13-e935b43df958
+
+	/// Scopes 1 and 2, kg CO2e per loaf.
+	measure 'Scope 1+2 kg per loaf' = DIVIDE ( [Scope 1+2 tCO2e] * 1000, [Loaves] )
+		formatString: 0.000
+		displayFolder: 0 Common
+		lineageTag: 50bae0c5-18f8-4a21-90ab-03737d0f0d7f
+
+	/// Scope 1 share of the total.
+	measure 'Scope 1 Share' = DIVIDE ( [Scope 1 tCO2e], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: caaee4a3-7a7c-48e1-8bf1-592669c0bf30
+
+	/// 1 minus the share (track of the share bar).
+	measure 'Scope 1 Share Rest' = 1 - [Scope 1 Share]
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: 29dd4d46-8ebb-428e-9e72-842c1e979927
+
+	/// Scope 2 share of the total.
+	measure 'Scope 2 Share' = DIVIDE ( [Scope 2 tCO2e], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: aa478036-a478-421b-b30b-bde7cff28a2e
+
+	/// 1 minus the share (track of the share bar).
+	measure 'Scope 2 Share Rest' = 1 - [Scope 2 Share]
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: 1ec00ec7-a4cf-4f8b-8831-66f9a4c399d7
+
+	/// Scope 3 share of the total.
+	measure 'Scope 3 Share' = DIVIDE ( [Scope 3 tCO2e], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: dc73bb08-a499-4a16-8f60-43cb41b37c81
+
+	/// 1 minus the share (track of the share bar).
+	measure 'Scope 3 Share Rest' = 1 - [Scope 3 Share]
+		formatString: 0%
+		displayFolder: 0 Common
+		lineageTag: 705532cd-eefe-4898-8a12-7edd7bbe83dc
+
+	/// 2.5th percentile of the total, Monte Carlo.
+	measure 'Uncertainty Low Total' = CALCULATE ( MAX ( fact_uncertainty[p2.5] ), fact_uncertainty[item] = "Total" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 5e44c8f5-0ddc-4cb7-974b-ed7aa06f4001
+
+	/// 97.5th percentile of the total, Monte Carlo.
+	measure 'Uncertainty High Total' = CALCULATE ( MAX ( fact_uncertainty[p97.5] ), fact_uncertainty[item] = "Total" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 0714d60d-98e9-4d85-bc76-e357098fd6be
+
+	/// Scope 1+2 base year 2025 (fact_target_path).
+	measure 'Target Base t' = CALCULATE ( SUM ( fact_target_path[target_path_t] ), REMOVEFILTERS ( fact_target_path ), fact_target_path[year] = 2025 )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 73f0f22b-c961-4278-9513-34688e803674
+
+	/// Scope 1+2 target for 2030 (fact_target_path).
+	measure 'Target 2030 t' = CALCULATE ( SUM ( fact_target_path[target_path_t] ), REMOVEFILTERS ( fact_target_path ), fact_target_path[year] = 2030 )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 48f30aff-4506-49de-8988-dd1c3c69a13f
+
+	/// Cut needed by 2030, tCO2e.
+	measure 'Target Needed t' = [Target Base t] - [Target 2030 t]
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: bb1ee230-4f5d-489a-9b7d-b9f892250c28
+
+	/// Scope 1+2 cut of all costed options (outputs/target.csv).
+	measure 'Options Scope 1+2 t' = CALCULATE ( MAX ( kpi_target[value] ), kpi_target[item] = "options_scope12_cut_t" )
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 7ebe5e56-7414-492d-950f-ad2ae88998c7
+
+	/// Scope 1+2 cut of all costed options, % of 2025 (outputs/target.csv).
+	measure 'Options Scope 1+2 %' = CALCULATE ( MAX ( kpi_target[value] ), kpi_target[item] = "options_scope12_cut_%" )
+		formatString: 0
+		displayFolder: 0 Common
+		lineageTag: 5181dd60-8ddb-4609-9184-a56dcb56d33e
+
+	/// Scope 1+2 in 2030 with all costed options.
+	measure 'With Options 2030 t' = [Target Base t] - [Options Scope 1+2 t]
+		formatString: #,0
+		displayFolder: 0 Common
+		lineageTag: 5f259dbc-3cf9-4f89-ad29-5f86650b4452
+
+	measure 'P0 Hero Value' = FORMAT ( [All tCO2e], "#,0" )
+		displayFolder: 1 Overview
+		lineageTag: 88fbc22e-6a87-46da-a218-c6bc17499ffd
+
+	measure 'P0 Hero Range' = "95% range " & FORMAT ( [Uncertainty Low Total], "#,0" ) & "–" & FORMAT ( [Uncertainty High Total], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: e3e552de-7153-4e3d-931d-0e64127e9f26
+
+	measure 'P0 Hero Per Loaf' = FORMAT ( CALCULATE ( [kg per loaf], REMOVEFILTERS () ), "0.00" ) & " kg"
+		displayFolder: 1 Overview
+		lineageTag: f6bc417a-7aac-4792-ad20-6ced0f242989
+
+	measure 'P0 Hero Per Kg' = FORMAT ( CALCULATE ( [kg per kg bread], REMOVEFILTERS () ), "0.00" ) & " kg"
+		displayFolder: 1 Overview
+		lineageTag: 5456d723-652a-48f9-8f03-4b15702d6d4d
+
+	measure 'P0 S1 Value' = FORMAT ( [Scope 1 tCO2e], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: 4c96e11f-daeb-45c7-859e-5bd5e6e96924
+
+	measure 'P0 S1 Share' = FORMAT ( [Scope 1 Share], "0%" )
+		displayFolder: 1 Overview
+		lineageTag: 37738cc1-e25e-4024-8268-6fbed89595dc
+
+	measure 'P0 S2 Value' = FORMAT ( [Scope 2 tCO2e], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: 7de055cb-525b-4ae4-aa88-824995f793d9
+
+	measure 'P0 S2 Share' = FORMAT ( [Scope 2 Share], "0%" )
+		displayFolder: 1 Overview
+		lineageTag: 415aa3a6-b114-4d2f-96e5-2a242ab279ac
+
+	measure 'P0 S3 Value' = FORMAT ( [Scope 3 tCO2e], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: 9cb2d89c-5578-4273-a58e-8948764eef3c
+
+	measure 'P0 S3 Share' = FORMAT ( [Scope 3 Share], "0%" )
+		displayFolder: 1 Overview
+		lineageTag: c9fede67-d98d-430d-b31f-6d93b0e8fd96
+
+	/// 3 px gap between the segments of the hero split bar (366.4 px bar, 2 gaps).
+	measure 'Split Gap' = [All tCO2e] * 3 / 360.4
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: 097d1d9a-8830-4b2d-8e8f-2d5fa7300822
+
+	/// Amber for the largest source, grey for the rest.
+	measure 'Source Bar Colour' =
+			VAR _v = [Total tCO2e]
+			VAR _mx = MAXX ( ALLSELECTED ( dim_line[source_group] ), [Total tCO2e] )
+			RETURN IF ( _v = _mx, "#F59E0B", "#CBD5E1" )
+		displayFolder: 1 Overview
+		lineageTag: 53840fda-653b-4bdc-aa2c-7f4667053f11
+
+	measure 'P0 Insight Ingredients' = FORMAT ( CALCULATE ( [Share of Total], dim_line[category] = "Cat. 1 Purchased goods" ), "0%" )
+		displayFolder: 1 Overview
+		lineageTag: e1a44490-294f-43c0-96fe-f89ba334c205
+
+	measure 'P0 Insight L2' = FORMAT ( CALCULATE ( [Share of Total], dim_line[source_group] = "Wheat flour" ), "0%" ) & "; the bakery's own fuel and power are " & FORMAT ( DIVIDE ( [Scope 1+2 tCO2e], [All tCO2e] ), "0%" ) & "."
+		displayFolder: 1 Overview
+		lineageTag: bfd2a544-eefa-4cff-b223-38e643c2e659
+
+	measure 'P0 Target Cut' = "−" & FORMAT ( 1 - DIVIDE ( [Target 2030 t], [Target Base t] ), "0%" )
+		displayFolder: 1 Overview
+		lineageTag: 07602f32-46fc-45fa-ad4d-075b212c1533
+
+	measure 'P0 Target Path' = FORMAT ( [Target Base t], "#,0" ) & " t → " & FORMAT ( [Target 2030 t], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: 8a8271f6-34a5-48a1-af8d-ab1fd213e0d5
+
+	measure 'P0 Options Cut' = "−" & FORMAT ( [Options Scope 1+2 %], "0" ) & "%"
+		displayFolder: 1 Overview
+		lineageTag: 99f1ceaf-60a2-4e8a-ab9c-2bf683fcb834
+
+	measure 'P0 Needed Label' = "needed " & FORMAT ( [Target Needed t], "#,0" ) & " t ▲"
+		displayFolder: 1 Overview
+		lineageTag: e79214c6-a41b-4c5c-8833-2c1a16bd09a1
+
+	measure 'P0 Options Label' = "options " & FORMAT ( [Options Scope 1+2 t], "#,0" ) & " t"
+		displayFolder: 1 Overview
+		lineageTag: 5904e292-577a-4ee6-8eeb-e5d70b369526
+
+	/// Progress bar, teal up to the needed cut (less half the marker).
+	measure 'Bar Needed' = [Target Needed t] - [Bar Marker] / 2
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: fdbaffdb-bbdb-4928-a5b0-2a08d1e79705
+
+	/// Progress bar, 2 px amber marker at the needed cut (372 px bar).
+	measure 'Bar Marker' = [Options Scope 1+2 t] * 2 / 372.3
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: 74df979c-5f48-47d0-a593-1f390ac21dd1
+
+	/// Progress bar, teal from the marker to the options total.
+	measure 'Bar Rest' = [Options Scope 1+2 t] - [Target Needed t] - [Bar Marker] / 2
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: d28e19b6-617b-4b70-a4b6-9e4f66ec7a4c
+
+	/// Kòkò (all scopes per kg of bread) vs Agribalyse 3.2 French sliced bread (benchmark table).
+	measure 'Benchmark kg per kg' =
+			VAR _k = SELECTEDVALUE ( benchmark[label] )
+			RETURN IF ( _k = "Kòkò Bakery (Nigeria)", CALCULATE ( [kg per kg bread], REMOVEFILTERS () ), MAX ( benchmark[kg_co2e_per_kg] ) )
+		formatString: 0.00
+		displayFolder: 1 Overview
+		lineageTag: fff078d8-ab8d-4182-ac25-e533b49f4ed9
+
+	/// Amber for Kòkò, grey for the reference.
+	measure 'Benchmark Colour' = IF ( SELECTEDVALUE ( benchmark[label] ) = "Kòkò Bakery (Nigeria)", "#F59E0B", "#CBD5E1" )
+		displayFolder: 1 Overview
+		lineageTag: 57c7b518-28ae-4a55-9444-d149606be03b
+
+	/// Monthly total only in the highest and lowest month.
+	measure 'Monthly Label Points' =
+			VAR _v = [Total tCO2e]
+			VAR _mx = MAXX ( ALL ( dim_month[month] ), VAR _m = dim_month[month] RETURN CALCULATE ( [Total tCO2e], REMOVEFILTERS ( dim_month ), dim_month[month] = _m ) )
+			VAR _mn = MINX ( ALL ( dim_month[month] ), VAR _m = dim_month[month] RETURN CALCULATE ( [Total tCO2e], REMOVEFILTERS ( dim_month ), dim_month[month] = _m ) )
+			RETURN IF ( HASONEVALUE ( dim_month[month] ) && ( _v = _mx || _v = _mn ), _v )
+		formatString: #,0
+		displayFolder: 1 Overview
+		lineageTag: 061ce685-8a03-4875-862f-39631abc069e
+
+	measure 'P1 S12 Value' = FORMAT ( [Scope 1+2 tCO2e], "#,0" ) & " t"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 022b8aab-550c-447f-adf1-8caac4375bc3
+
+	measure 'P1 S12 Sub' = "tCO2e · " & FORMAT ( DIVIDE ( [Scope 1+2 tCO2e], [All tCO2e] ), "0%" ) & " of the total"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: a70e6db9-70bd-4a0a-882b-f58fdc570233
+
+	measure 'Scope 1+2 Share' = DIVIDE ( [Scope 1+2 tCO2e], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 61e51168-e87a-4636-81a9-1bf7e10cfb1e
+
+	measure 'Scope 1+2 Share Rest' = 1 - [Scope 1+2 Share]
+		formatString: 0%
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 480f7adc-4bee-4771-b27a-4c23d8cf5eca
+
+	measure 'P1 Diesel Value' = FORMAT ( CALCULATE ( MAX ( dim_line[activity] ), REMOVEFILTERS ( dim_line ), dim_line[line] = "1.1" ) / 1000, "#,0.0" ) & "k L"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: bd1fdf2b-7e53-4823-9d11-e253d14b9d93
+
+	measure 'P1 Grid Value' = FORMAT ( CALCULATE ( MAX ( dim_line[activity] ), REMOVEFILTERS ( dim_line ), dim_line[line] = "2.1" ) / 1000, "#,0" ) & " MWh"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 1b94be34-1aaf-4f2a-8a4c-8b525cd901b8
+
+	measure 'P1 Grid Sub' = FORMAT ( CALCULATE ( MAX ( dim_line[factor] ), REMOVEFILTERS ( dim_line ), dim_line[line] = "2.1" ), "0.000" ) & " kg CO2e/kWh (direct)"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: b4e1d89f-7cce-4144-9d46-9a4b33c9cbdb
+
+	measure 'P1 Per Loaf Value' = FORMAT ( CALCULATE ( [Scope 1+2 kg per loaf], REMOVEFILTERS () ), "0.00" ) & " kg"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 3e2e462e-50ea-459e-a9ca-a8b45cfd3ec6
+
+	/// Diesel, ovens and generator, tCO2e (stacked column series).
+	measure 'S12 Diesel' = CALCULATE ( [Total tCO2e], dim_line[source_group] = "Diesel, ovens and generator" )
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 7bd6c0ff-f298-42b3-bf54-4cf0bd70546b
+
+	/// Grid electricity, tCO2e (stacked column series).
+	measure 'S12 Grid' = CALCULATE ( [Total tCO2e], dim_line[source_group] = "Grid electricity" )
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 664f7e5a-8cd6-4e23-9293-412d68ebf6fa
+
+	/// Vehicle fuel, tCO2e (stacked column series).
+	measure 'S12 Vehicle' = CALCULATE ( [Total tCO2e], dim_line[source_group] = "Vehicle fuel" )
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 5f6f0109-733b-4123-8904-fd599a5cc870
+
+	/// Refrigerant leaks, tCO2e (stacked column series).
+	measure 'S12 Refrigerants' = CALCULATE ( [Total tCO2e], dim_line[source_group] = "Refrigerant leaks" )
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 3409948e-3ae9-4b56-a709-ec23a83cb2ec
+
+	/// Generator share of stationary diesel (load model, diesel_split).
+	measure 'Generator Diesel Share' = DIVIDE ( CALCULATE ( SUM ( diesel_split[load_model_litres] ), diesel_split[part] = "Generator" ), CALCULATE ( MAX ( dim_line[activity] ), REMOVEFILTERS ( dim_line ), dim_line[line] = "1.1" ) )
+		formatString: 0%
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 89d07c6e-de14-4157-99d2-e870b487a679
+
+	measure 'Diesel Generator t' = CALCULATE ( [Total tCO2e], REMOVEFILTERS ( dim_line ), dim_line[line] = "1.1" ) * [Generator Diesel Share]
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 983834c5-bf24-45c9-9db9-0b72f561f93d
+
+	measure 'Diesel Ovens t' = CALCULATE ( [Total tCO2e], REMOVEFILTERS ( dim_line ), dim_line[line] = "1.1" ) * ( 1 - [Generator Diesel Share] )
+		formatString: #,0
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 9e12a30e-61f4-4d3b-a440-26742f0ae040
+
+	measure 'P1 Ovens Label' = "Ovens " & FORMAT ( [Diesel Ovens t], "#,0" ) & " t (" & FORMAT ( 1 - [Generator Diesel Share], "0%" ) & ")"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 5e527e90-469e-496e-88af-2d4907ebdbe7
+
+	measure 'P1 Generator Label' = "Generator " & FORMAT ( [Diesel Generator t], "#,0" ) & " t (" & FORMAT ( [Generator Diesel Share], "0%" ) & ")"
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 5f675fd0-b61d-4d7f-a465-4146ed715818
+
+	/// Activity and unit of one inventory line.
+	measure 'Line Activity' = IF ( HASONEVALUE ( dim_line[line] ), FORMAT ( MAX ( dim_line[activity] ), "#,0" ) & " " & MAX ( dim_line[unit] ) )
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 84b4ecf0-f8d5-4dea-9922-859565d19a2f
+
+	/// Emission factor of one line (no decimals from 100).
+	measure 'Line Factor' =
+			VAR _f = MAX ( dim_line[factor] )
+			RETURN IF ( HASONEVALUE ( dim_line[line] ), IF ( _f >= 100, FORMAT ( _f, "#,0" ), FORMAT ( _f, "0.000" ) ) )
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: b7c37a13-e526-4db6-b160-c0a96ea9addb
+
+	/// Emissions of one line, one decimal.
+	measure 'Line t' = FORMAT ( [Total tCO2e], "#,0.0" )
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: 41fed4b8-f33c-4230-9e48-30b6235b070a
+
+	/// Scope 1+2 per loaf only in the highest and lowest month.
+	measure 'S12 Per Loaf Label Points' =
+			VAR _v = [Scope 1+2 kg per loaf]
+			VAR _mx = MAXX ( ALL ( dim_month[month] ), VAR _m = dim_month[month] RETURN CALCULATE ( [Scope 1+2 kg per loaf], REMOVEFILTERS ( dim_month ), dim_month[month] = _m ) )
+			VAR _mn = MINX ( ALL ( dim_month[month] ), VAR _m = dim_month[month] RETURN CALCULATE ( [Scope 1+2 kg per loaf], REMOVEFILTERS ( dim_month ), dim_month[month] = _m ) )
+			RETURN IF ( HASONEVALUE ( dim_month[month] ) && ( _v = _mx || _v = _mn ), _v )
+		formatString: 0.000
+		displayFolder: 2 Scopes 1 and 2
+		lineageTag: cd33dc8f-6063-4cdb-b4de-2bf397afda18
+
+	measure 'P2 S3 Value' = FORMAT ( [Scope 3 tCO2e], "#,0" ) & " t"
+		displayFolder: 3 Scope 3
+		lineageTag: b8f47df8-4444-4527-b78a-44182a9e5700
+
+	measure 'P2 S3 Sub' = FORMAT ( [Scope 3 Share], "0%" ) & " of the total"
+		displayFolder: 3 Scope 3
+		lineageTag: c5f63184-1202-4535-9c1d-a64b1f045076
+
+	/// Cat. 1 Purchased goods, tCO2e.
+	measure 'Cat1 tCO2e' = CALCULATE ( [Total tCO2e], dim_line[category] = "Cat. 1 Purchased goods" )
+		formatString: #,0
+		displayFolder: 3 Scope 3
+		lineageTag: 4dce6972-beda-472c-96e7-5db8180aabaf
+
+	measure 'Cat1 Share of S3' = DIVIDE ( [Cat1 tCO2e], [Scope 3 tCO2e] )
+		formatString: 0%
+		displayFolder: 3 Scope 3
+		lineageTag: 90e06f51-40c4-4fe0-a259-94c782170f08
+
+	measure 'Cat1 Share of S3 Rest' = 1 - [Cat1 Share of S3]
+		formatString: 0%
+		displayFolder: 3 Scope 3
+		lineageTag: f55c6049-59cd-44d2-971d-ddc1da7b9b78
+
+	measure 'P2 PG Value' = FORMAT ( [Cat1 tCO2e], "#,0" ) & " t"
+		displayFolder: 3 Scope 3
+		lineageTag: dfc63a81-8a61-448f-bc3e-ace51a9b254d
+
+	measure 'P2 PG Sub' = FORMAT ( [Cat1 Share of S3], "0%" ) & " of Scope 3"
+		displayFolder: 3 Scope 3
+		lineageTag: c1e33b2e-cfbb-40cf-8d3c-166d825c481b
+
+	measure 'P2 Flour Value' = FORMAT ( DIVIDE ( CALCULATE ( [Total tCO2e], dim_line[source] = "Wheat flour" ) * 1000, [Loaves] ), "0.00" ) & " kg"
+		displayFolder: 3 Scope 3
+		lineageTag: 19d40e2b-54b8-43c7-8e5c-8c7891b8798b
+
+	/// Scope 3 categories screened (all 15, plan section 3).
+	measure 'P2 Cats Value' = "15 of 15"
+		displayFolder: 3 Scope 3
+		lineageTag: daca2a86-972e-4d7a-ab5d-68c594f51ad8
+
+	measure 'P2 Cats Sub' = FORMAT ( CALCULATE ( DISTINCTCOUNT ( dim_line[category] ), dim_line[scope] = "Scope 3" ), "0" ) & " included · 2 excluded below 1% or zero"
+		displayFolder: 3 Scope 3
+		lineageTag: e82c3577-0753-4133-8623-d2a3bb45b3c9
+
+	measure 'Category Bar Colour' =
+			VAR _v = [Total tCO2e]
+			VAR _mx = MAXX ( ALLSELECTED ( dim_line[category] ), [Total tCO2e] )
+			RETURN IF ( _v = _mx, "#F59E0B", "#CBD5E1" )
+		displayFolder: 3 Scope 3
+		lineageTag: aacf14ea-45b7-4542-ac24-bda5e794c2db
+
+	measure 'Ingredient Bar Colour' =
+			VAR _v = [Total tCO2e]
+			VAR _mx = MAXX ( ALLSELECTED ( dim_line[source_pg] ), [Total tCO2e] )
+			RETURN IF ( _v = _mx, "#F59E0B", "#CBD5E1" )
+		displayFolder: 3 Scope 3
+		lineageTag: c56012cb-ef32-4dec-b207-5b5cb49aae46
+
+	/// Factor used for the ingredient (dim_line[factor]).
+	measure 'Factor Used' =
+			VAR _l = SELECTEDVALUE ( factor_ranges[line] )
+			RETURN CALCULATE ( MAX ( dim_line[factor] ), REMOVEFILTERS ( dim_line ), dim_line[line] = _l )
+		formatString: 0.00
+		displayFolder: 3 Scope 3
+		lineageTag: 38e14aea-37a7-4773-81e2-1d0be5caecd2
+
+	measure 'Factor Low' = MAX ( factor_ranges[low] )
+		formatString: 0.00
+		displayFolder: 3 Scope 3
+		lineageTag: 7c1f8c81-7ead-4395-a8d5-dbd9cca12446
+
+	/// Row position of the ingredient for the dot overlay (4 = top).
+	measure 'Factor Row' = 5 - MAX ( factor_ranges[sort] )
+		formatString: 0
+		displayFolder: 3 Scope 3
+		lineageTag: 30864dac-8e74-4dc8-97c5-7986e95577ab
+
+	/// Data-quality score, reliability (1 best to 5 worst).
+	measure 'DQ Reliability' = MAX ( dim_line[dq_reliability] )
+		formatString: 0
+		displayFolder: 4 Data quality
+		lineageTag: bfc48396-e5bb-4dd1-9fc6-64ac02ec7b68
+
+	measure 'DQ Reliability Colour' = SWITCH ( [DQ Reliability], 1, "#CCFBF1", 2, "#E0F2F1", 3, "#FEF3C7", 4, "#FDE68A", 5, "#FCA5A5" )
+		displayFolder: 4 Data quality
+		lineageTag: 19b9a860-7eb8-42b6-a0b4-b9683298b76b
+
+	/// Data-quality score, completeness (1 best to 5 worst).
+	measure 'DQ Completeness' = MAX ( dim_line[dq_completeness] )
+		formatString: 0
+		displayFolder: 4 Data quality
+		lineageTag: fa8f6e38-2d0c-4c16-84bf-8362994fd570
+
+	measure 'DQ Completeness Colour' = SWITCH ( [DQ Completeness], 1, "#CCFBF1", 2, "#E0F2F1", 3, "#FEF3C7", 4, "#FDE68A", 5, "#FCA5A5" )
+		displayFolder: 4 Data quality
+		lineageTag: 474e9dc1-a33c-4e12-acc9-d0203251df7f
+
+	/// Data-quality score, time (1 best to 5 worst).
+	measure 'DQ Time' = MAX ( dim_line[dq_time] )
+		formatString: 0
+		displayFolder: 4 Data quality
+		lineageTag: 65b9552b-65a1-4528-8d10-a3f3f96ab7f2
+
+	measure 'DQ Time Colour' = SWITCH ( [DQ Time], 1, "#CCFBF1", 2, "#E0F2F1", 3, "#FEF3C7", 4, "#FDE68A", 5, "#FCA5A5" )
+		displayFolder: 4 Data quality
+		lineageTag: 63850d4c-09c5-4b88-86ac-8e3ee3b2d44f
+
+	/// Data-quality score, geography (1 best to 5 worst).
+	measure 'DQ Geography' = MAX ( dim_line[dq_geography] )
+		formatString: 0
+		displayFolder: 4 Data quality
+		lineageTag: 8a5a104e-77af-43aa-945f-85416d833977
+
+	measure 'DQ Geography Colour' = SWITCH ( [DQ Geography], 1, "#CCFBF1", 2, "#E0F2F1", 3, "#FEF3C7", 4, "#FDE68A", 5, "#FCA5A5" )
+		displayFolder: 4 Data quality
+		lineageTag: 5c108a1d-28db-49d5-8db9-f51394e67acd
+
+	/// Data-quality score, technology (1 best to 5 worst).
+	measure 'DQ Technology' = MAX ( dim_line[dq_technology] )
+		formatString: 0
+		displayFolder: 4 Data quality
+		lineageTag: 89b4a617-42bb-4af9-b4bf-768842c16ee6
+
+	measure 'DQ Technology Colour' = SWITCH ( [DQ Technology], 1, "#CCFBF1", 2, "#E0F2F1", 3, "#FEF3C7", 4, "#FDE68A", 5, "#FCA5A5" )
+		displayFolder: 4 Data quality
+		lineageTag: ba49eaf1-90fb-4a65-87ca-3e8b6912886c
+
+	/// Mean data-quality score of one line.
+	measure 'DQ Mean' = MAX ( dim_line[dq_mean] )
+		formatString: 0.0
+		displayFolder: 4 Data quality
+		lineageTag: d6173ab0-c6cb-433c-89fc-95911c044b0d
+
+	/// Unweighted mean of dq_mean over the lines of a scope.
+	measure 'DQ Mean by Scope' = AVERAGE ( dim_line[dq_mean] )
+		formatString: 0.0
+		displayFolder: 4 Data quality
+		lineageTag: 61e01222-140f-4996-9596-ad6d5dce9520
+
+	measure 'Scope Colour' = SWITCH ( SELECTEDVALUE ( dim_line[scope] ), "Scope 1", "#475569", "Scope 2", "#0D9488", "#F59E0B" )
+		displayFolder: 4 Data quality
+		lineageTag: 76ef8ad0-6c7f-4503-99be-fa409f1874f5
+
+	/// 2.5th percentile vs central.
+	measure 'Unc Low %' = DIVIDE ( MAX ( fact_uncertainty[p2.5] ), MAX ( fact_uncertainty[central] ) ) - 1
+		formatString: 0%
+		displayFolder: 4 Data quality
+		lineageTag: aadd0f1f-0604-4553-97d1-7540df28a79e
+
+	/// 97.5th percentile vs central.
+	measure 'Unc High %' = DIVIDE ( MAX ( fact_uncertainty[p97.5] ), MAX ( fact_uncertainty[central] ) ) - 1
+		formatString: 0%
+		displayFolder: 4 Data quality
+		lineageTag: 4fea0606-f5ee-4633-b9cd-9c4bfff1e779
+
+	measure 'Unc Colour' = SWITCH ( SELECTEDVALUE ( fact_uncertainty[item] ), "Scope 1", "#475569", "Scope 2", "#0D9488", "Scope 3", "#F59E0B", "#0F172A" )
+		displayFolder: 4 Data quality
+		lineageTag: d5fc2e93-e546-4fb9-bf57-08db51e5e3e0
+
+	measure 'P3 Total Text' = FORMAT ( [All tCO2e], "#,0" ) & " t"
+		displayFolder: 4 Data quality
+		lineageTag: 564f6a55-3c8c-407e-92cc-29d943d452e2
+
+	/// All costed options, tCO2e avoided a year.
+	measure 'Avoided t' = SUM ( fact_abatement[tCO2e_avoided] )
+		formatString: #,0
+		displayFolder: 5 Reduction and target
+		lineageTag: 25d22ad9-71d1-45ab-9e11-7242d6f0960d
+
+	measure 'Avoided Share' = DIVIDE ( [Avoided t], [All tCO2e] )
+		formatString: 0%
+		displayFolder: 5 Reduction and target
+		lineageTag: acb7727e-09f1-4100-9661-986d95db85f5
+
+	measure 'Avoided Share Rest' = 1 - [Avoided Share]
+		formatString: 0%
+		displayFolder: 5 Reduction and target
+		lineageTag: 9a32268c-b3ce-440d-94fa-707ffd6c72d7
+
+	measure 'P4 Avoided Value' = FORMAT ( [Avoided t], "#,0" ) & " t"
+		displayFolder: 5 Reduction and target
+		lineageTag: 7fb2325a-c434-44ba-8415-7e8308c8536a
+
+	measure 'P4 Avoided Sub' = "a year · " & FORMAT ( [Avoided Share], "0%" ) & " of the total"
+		displayFolder: 5 Reduction and target
+		lineageTag: 62da3c06-0ab8-46b4-9c0c-0b7e412ec832
+
+	measure 'P4 Saving Value' = "₦" & FORMAT ( - SUM ( fact_abatement[annual_cost_ngn_m] ), "#,0" ) & "m"
+		displayFolder: 5 Reduction and target
+		lineageTag: 11c29d42-4160-41c9-9645-c7b9e18691b1
+
+	/// Implied solar capex, ₦m: ₦10.5m a year of equipment cost in the Hidden Power Plant LCOE ÷ the capital recovery factor at 15% over the solar life in fact_abatement (10 years) (docs/phase4_reduction.md, section 2).
+	measure 'Solar Implied Capex m' =
+			VAR _r = 0.15
+			VAR _n = CALCULATE ( MAX ( fact_abatement[life_years] ), fact_abatement[option] = "Solar + battery to replace the generator" )
+			VAR _crf = _r / ( 1 - ( 1 + _r ) ^ ( - _n ) )
+			RETURN 10.5 / _crf
+		formatString: 0.0
+		displayFolder: 5 Reduction and target
+		lineageTag: c8ad174d-e20c-45ce-b05c-b9a9e9e691fa
+
+	/// Capex of all options, ₦m: capex column of fact_abatement plus the implied solar capex.
+	measure 'Upfront Capex m' = SUM ( fact_abatement[capex_ngn_m] ) + [Solar Implied Capex m]
+		formatString: 0.0
+		displayFolder: 5 Reduction and target
+		lineageTag: bd9b24d7-67a2-46a9-8abd-a50bfd95f30e
+
+	measure 'P4 Upfront Value' = "≈ ₦" & FORMAT ( [Upfront Capex m], "#,0" ) & "m"
+		displayFolder: 5 Reduction and target
+		lineageTag: c98e24f5-bee6-486b-9c5d-354678a6fec6
+
+	measure 'Options Saving Count' = COUNTROWS ( FILTER ( fact_abatement, fact_abatement[ngn_per_tCO2e] < 0 ) )
+		formatString: 0
+		displayFolder: 5 Reduction and target
+		lineageTag: f5da6c12-8dbc-4923-998c-db6f1d3f093d
+
+	measure 'P4 Count Value' = FORMAT ( [Options Saving Count], "0" ) & " of " & FORMAT ( COUNTROWS ( fact_abatement ), "0" )
+		displayFolder: 5 Reduction and target
+		lineageTag: 50e98736-3cf2-46f1-8720-7efcd0415244
+
+	measure 'Count Share' = DIVIDE ( [Options Saving Count], COUNTROWS ( fact_abatement ) )
+		formatString: 0%
+		displayFolder: 5 Reduction and target
+		lineageTag: 9c767179-4d31-403f-998f-d633bf448576
+
+	measure 'Count Share Rest' = 1 - [Count Share]
+		formatString: 0%
+		displayFolder: 5 Reduction and target
+		lineageTag: b9911d16-c79f-43ba-b61b-cb7ea09d9c1f
+
+	/// ₦ per tCO2e avoided (label in ₦ thousand).
+	measure 'Cost per t' = SUM ( fact_abatement[ngn_per_tCO2e] )
+		formatString: +#,0,"k";-#,0,"k"
+		displayFolder: 5 Reduction and target
+		lineageTag: 0a85ed58-1980-4644-9e33-d09616c43065
+
+	/// Teal (85%) saves money, red (70%) costs money, blended on white.
+	measure 'Cost Colour' = IF ( [Cost per t] < 0, "#31A49A", "#E76767" )
+		displayFolder: 5 Reduction and target
+		lineageTag: 62c3684e-afd0-4e10-bd46-78469f467013
+
+	/// Target path, −4.2% a year.
+	measure 'Path Target' = SUM ( fact_target_path[target_path_t] )
+		formatString: #,0
+		displayFolder: 5 Reduction and target
+		lineageTag: 22581392-0676-4b61-ab58-7a6870435dbc
+
+	/// Linear path to 2030 with all costed options.
+	measure 'Path Options' =
+			VAR _y = SELECTEDVALUE ( fact_target_path[year] )
+			RETURN IF ( NOT ISBLANK ( _y ), [Target Base t] - [Options Scope 1+2 t] * ( _y - 2025 ) / 5 )
+		formatString: #,0
+		displayFolder: 5 Reduction and target
+		lineageTag: 36b0e4b8-6017-4681-9988-c8b51517935c
+
+	measure 'P4 Headroom' = "Headroom " & FORMAT ( [Target 2030 t] - [With Options 2030 t], "#,0" ) & " t"
+		displayFolder: 5 Reduction and target
+		lineageTag: ae64ad0b-0f72-4e01-86a4-8739b8c52827
+
+	/// Oven efficiency plus the switch to LPG.
+	measure 'Ovens Avoided t' = CALCULATE ( [Avoided t], fact_abatement[option] IN { "Oven efficiency (scheduling, burner tuning)", "Oven fuel switch: diesel to LPG" } )
+		formatString: #,0
+		displayFolder: 5 Reduction and target
+		lineageTag: 7b161842-5d43-4e2f-b2b0-369b3df2e0de
+
+	measure 'P4 Ovens Tile' = FORMAT ( [Ovens Avoided t], "#,0" ) & " t"
+		displayFolder: 5 Reduction and target
+		lineageTag: b9ac44a4-304c-47e7-8ca8-a7a6575fdc68
+
+	measure 'P4 Solar Tile' = FORMAT ( CALCULATE ( [Avoided t], fact_abatement[option] = "Solar + battery to replace the generator" ), "#,0" ) & " t"
+		displayFolder: 5 Reduction and target
+		lineageTag: a590c514-31c3-457e-821b-afc08a751a21
+
+	measure 'P4 Flour Tile' = FORMAT ( CALCULATE ( [Total tCO2e], dim_line[source_group] = "Wheat flour" ), "#,0" ) & " t"
+		displayFolder: 5 Reduction and target
+		lineageTag: 7948571c-ebdd-4a27-bef0-39976f770967
+
+	measure 'P4 Lever L1' = " Efficiency then a switch to LPG avoid "
+		displayFolder: 5 Reduction and target
+		lineageTag: d6051d03-481e-4d8b-85cb-6b666dbb587d
+
+	measure 'P4 Generator Share' = FORMAT ( [Generator Diesel Share], "0%" )
+		displayFolder: 5 Reduction and target
+		lineageTag: d8fdd189-c7dd-4f25-93b5-dbcd2eadea96
+
+	measure 'P4 Flour Share' = FORMAT ( CALCULATE ( [Share of Total], dim_line[source_group] = "Wheat flour" ), "0%" )
+		displayFolder: 5 Reduction and target
+		lineageTag: 78ba680d-48eb-4889-9142-117ca5c8f821
+
+	/// Emissions by source; label 'value (share)'.
+	measure 'Source tCO2e' = [Total tCO2e]
+		displayFolder: 1 Overview
+		lineageTag: d63676ed-6c05-4238-959a-eb4cc1383eca
+
+		formatStringDefinition =
+				VAR _s = [Share of Total]
+				RETURN "#,0"" (" & IF ( _s < 0.005, "<1%", FORMAT ( _s, "0%" ) ) & ")"""
+
+	/// Emissions; label without decimals from 10 t, one decimal below.
+	measure 'Value t' = [Total tCO2e]
+		displayFolder: 3 Scope 3
+		lineageTag: 9c5704a9-72a5-43b5-9ee4-308d52057731
+
+		formatStringDefinition = IF ( ABS ( [Total tCO2e] ) < 10, "#,0.0", "#,0" )
+
+	/// Published range top; label 'low–high'.
+	measure 'Factor High' = MAX ( factor_ranges[high] )
+		displayFolder: 3 Scope 3
+		lineageTag: fbfc0bc5-fdae-49ad-bcce-6984a66c201e
+
+		formatStringDefinition =
+				VAR _lo = MAX ( factor_ranges[low] )
+				VAR _hi = MAX ( factor_ranges[high] )
+				RETURN """" & FORMAT ( _lo, "General Number" ) & "–" & FORMAT ( _hi, "General Number" ) & """"
+
+	/// Central estimate on the % axis (0); label 'low–high t'.
+	measure 'Unc Centre' = 0
+		displayFolder: 4 Data quality
+		lineageTag: 96ed8823-427b-4961-b43d-9c3c2c3c2dcc
+
+		formatStringDefinition = """" & FORMAT ( MAX ( fact_uncertainty[p2.5] ), "#,0" ) & "–" & FORMAT ( MAX ( fact_uncertainty[p97.5] ), "#,0" ) & " t"""
+
+	/// Constant bar for the right-hand column; label = tCO2e avoided.
+	measure 'Avoided Label Bar' = 1
+		displayFolder: 5 Reduction and target
+		lineageTag: c19a99c1-df17-4233-bb35-c5aabc778b6f
+
+		formatStringDefinition = """" & FORMAT ( SUM ( fact_abatement[tCO2e_avoided] ), "0" ) & """"
+
+	/// 2025 point; label '2025: 503 t'.
+	measure 'Path Start' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2025, [Target Base t] )
+		displayFolder: 5 Reduction and target
+		lineageTag: fbfbf8b8-d319-475b-9f54-04ac69cc6238
+
+		formatStringDefinition = """2025: " & FORMAT ( [Target Base t], "#,0" ) & " t"""
+
+	/// 2030 target point; label 'Target 397 t'.
+	measure 'Path Target End' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2030, [Target 2030 t] )
+		displayFolder: 5 Reduction and target
+		lineageTag: c332c7be-6ce8-44bb-b8e6-8aa442f45f81
+
+		formatStringDefinition = """Target " & FORMAT ( [Target 2030 t], "#,0" ) & " t"""
+
+	/// 2030 point with options; label 'With options 358 t'.
+	measure 'Path Options End' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2030, [With Options 2030 t] )
+		displayFolder: 5 Reduction and target
+		lineageTag: d8987971-711c-42b7-bca9-f1adf0ff84b3
+
+		formatStringDefinition = """With options " & FORMAT ( [With Options 2030 t], "#,0" ) & " t"""
+
+	/// Floor of the shaded area under the monthly lines.
+	measure Zero = 0
+		formatString: 0
+		displayFolder: 9 Layout helpers
+		lineageTag: 3876c542-2ef4-4de0-936f-1a009bb00e4d
+
+	/// 1 per row; the format string shows the row's name.
+	measure 'Row Label' = 1
+		displayFolder: 9 Layout helpers
+		lineageTag: 5ff8dc51-61ae-4434-9fc3-c3e54a640adf
+
+		formatStringDefinition =
+				VAR _t = SWITCH ( TRUE (), ISINSCOPE ( dim_line[source_group] ), SELECTEDVALUE ( dim_line[source_group] ), ISINSCOPE ( dim_line[category] ), SELECTEDVALUE ( dim_line[category] ), ISINSCOPE ( dim_line[source_pg] ), SELECTEDVALUE ( dim_line[source_pg] ), ISINSCOPE ( dim_line[scope] ), SELECTEDVALUE ( dim_line[scope] ), ISINSCOPE ( benchmark[label] ), SELECTEDVALUE ( benchmark[label] ), ISINSCOPE ( factor_ranges[ingredient] ), SELECTEDVALUE ( factor_ranges[ingredient] ), ISINSCOPE ( fact_uncertainty[item] ), SELECTEDVALUE ( fact_uncertainty[item] ), ISINSCOPE ( fact_abatement[option_short] ), SELECTEDVALUE ( fact_abatement[option_short] ) )
+				RETURN """" & SUBSTITUTE ( _t, """", """""" ) & """"
+
+	/// 1 when the row is S1; shown as the chip text.
+	measure 'Chip S1' = IF ( SELECTEDVALUE ( dim_line[chip] ) = "S1", 1 )
+		formatString: """S1"""
+		displayFolder: 9 Layout helpers
+		lineageTag: 753dbb20-6119-4da7-a80d-e85d0d7402b8
+
+	/// 1 when the row is S2; shown as the chip text.
+	measure 'Chip S2' = IF ( SELECTEDVALUE ( dim_line[chip] ) = "S2", 1 )
+		formatString: """S2"""
+		displayFolder: 9 Layout helpers
+		lineageTag: e35d5079-186d-4778-a44e-498f35c25e58
+
+	/// 1 when the row is S3; shown as the chip text.
+	measure 'Chip S3' = IF ( SELECTEDVALUE ( dim_line[chip] ) = "S3", 1 )
+		formatString: """S3"""
+		displayFolder: 9 Layout helpers
+		lineageTag: 1834dd80-4f3f-4015-b845-feff2fa42f05
+
+	/// High minus low of the published factor range (the grey bar after an invisible low).
+	measure 'Factor Span' = [Factor High] - [Factor Low]
+		displayFolder: 9 Layout helpers
+		lineageTag: 9c6d8c38-bace-4e16-b002-117062eb076c
+
+		formatStringDefinition =
+				VAR _lo = MAX ( factor_ranges[low] )
+				VAR _hi = MAX ( factor_ranges[high] )
+				RETURN """" & FORMAT ( _lo, "General Number" ) & "–" & FORMAT ( _hi, "General Number" ) & """"
+
+	/// Invisible bar from the upper end of the range to the axis end (+90%); carries the 'low–high t' label.
+	measure 'Unc Label Pad' = 0.9 - [Unc High %]
+		displayFolder: 9 Layout helpers
+		lineageTag: 8f19073e-5251-4195-9328-dc2e4c47d660
+
+		formatStringDefinition = """" & FORMAT ( MAX ( fact_uncertainty[p2.5] ), "#,0" ) & "–" & FORMAT ( MAX ( fact_uncertainty[p97.5] ), "#,0" ) & " t"""
+
+	/// Row order of the uncertainty chart (Scope 1 at the top).
+	measure 'Unc Row' = SWITCH ( SELECTEDVALUE ( fact_uncertainty[item] ), "Scope 1", 4, "Scope 2", 3, "Scope 3", 2, "Total", 1 )
+		formatString: 0
+		displayFolder: 9 Layout helpers
+		lineageTag: 5fa025fc-211c-4ee1-a8a0-59419ccd6a6f
+
+	/// White centre of the ring markers (highest and lowest month).
+	measure 'Monthly Label Inner' = [Monthly Label Points]
+		formatString: #,0
+		displayFolder: 9 Layout helpers
+		lineageTag: c389a6f5-d8cd-421f-b77a-770c0200c717
+
+	/// White centre of the ring markers (highest and lowest month).
+	measure 'S12 Per Loaf Label Inner' = [S12 Per Loaf Label Points]
+		formatString: 0.000
+		displayFolder: 9 Layout helpers
+		lineageTag: 097fd2c7-142b-4d53-a002-07ea30a57dd0
+
+	/// Marker at 2030 on the target line.
+	measure 'Path Target Marker' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2030, [Target 2030 t] )
+		formatString: #,0
+		displayFolder: 9 Layout helpers
+		lineageTag: 86e0a91e-5576-420e-a128-3c3a51fa4815
+
+	/// Marker at 2030 on the with-options line.
+	measure 'Path Options Marker' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2030, [With Options 2030 t] )
+		formatString: #,0
+		displayFolder: 9 Layout helpers
+		lineageTag: d4e51596-c260-4ec1-9572-52bdda661b70
+
+	/// Marker at 2025.
+	measure 'Path Start Marker' = IF ( SELECTEDVALUE ( fact_target_path[year] ) = 2025, [Target Base t] )
+		formatString: #,0
+		displayFolder: 9 Layout helpers
+		lineageTag: e61152b6-dbc7-407d-8102-32937b883753
+
+	/// Invisible bar from the top of the range to the axis end (7.8); carries the 'low–high' label.
+	measure 'Factor Label Pad' = 7.8 - [Factor High]
+		displayFolder: 9 Layout helpers
+		lineageTag: 51f9f095-c35e-40c3-acd5-77007ce08bfa
+
+		formatStringDefinition =
+				VAR _lo = MAX ( factor_ranges[low] )
+				VAR _hi = MAX ( factor_ranges[high] )
+				RETURN """" & FORMAT ( _lo, "General Number" ) & "–" & FORMAT ( _hi, "General Number" ) & """"
+
+	/// Second 3 px gap in the hero scope bar.
+	measure 'Split Gap 2' = [Split Gap]
+		formatString: #,0
+		displayFolder: 9 Layout helpers
+		lineageTag: 0033ecf1-6049-424d-b121-ea3131121903
+
+	/// Invisible bar from the axis start (−30%) to the lower end of the range.
+	measure 'Unc Offset' = [Unc Low %] + 0.3
+		formatString: 0%
+		displayFolder: 9 Layout helpers
+		lineageTag: 5b370a58-d6d0-4ca7-b8ab-680a40738b5a
+
+	/// The 95% range of Scope 1 (high minus low), only on its own row.
+	measure 'Unc Span Scope 1' = IF ( SELECTEDVALUE ( fact_uncertainty[item] ) = "Scope 1", [Unc High %] - [Unc Low %] )
+		formatString: 0%
+		displayFolder: 9 Layout helpers
+		lineageTag: e90d92a1-fda3-4ef3-b180-eda541085ad5
+
+	/// The 95% range of Scope 2 (high minus low), only on its own row.
+	measure 'Unc Span Scope 2' = IF ( SELECTEDVALUE ( fact_uncertainty[item] ) = "Scope 2", [Unc High %] - [Unc Low %] )
+		formatString: 0%
+		displayFolder: 9 Layout helpers
+		lineageTag: 8a49bfca-ed2e-4696-8003-3a179a84a5ae
+
+	/// The 95% range of Scope 3 (high minus low), only on its own row.
+	measure 'Unc Span Scope 3' = IF ( SELECTEDVALUE ( fact_uncertainty[item] ) = "Scope 3", [Unc High %] - [Unc Low %] )
+		formatString: 0%
+		displayFolder: 9 Layout helpers
+		lineageTag: 4c663c4a-60c7-4866-affb-99a9bdd25ef4
+
+	/// The 95% range of Total (high minus low), only on its own row.
+	measure 'Unc Span Total' = IF ( SELECTEDVALUE ( fact_uncertainty[item] ) = "Total", [Unc High %] - [Unc Low %] )
+		formatString: 0%
+		displayFolder: 9 Layout helpers
+		lineageTag: 0c5e2c04-1171-465b-b99e-acfd1120b511
+
+	/// Cost per t in ₦ thousand, for the bar labels.
+	measure 'Cost per t k' = DIVIDE ( [Cost per t], 1000 )
+		formatString: +#,0"k";-#,0"k";0"k"
+		displayFolder: 9 Layout helpers
+		lineageTag: 027037ec-ae36-4a6b-a786-2df374b1cafe
+
+	column _
+		isHidden
+		lineageTag: 46cad8e1-65f0-4262-a002-f7e8167fbdaf
+		isNameInferred
+		sourceColumn: [_]
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW("_", BLANK())
+
+	annotation PBI_Id = ccd683b7-f24c-46c5-819e-ae61cec255bc
+

@@ -1,0 +1,325 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.2.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY26SU04",
+      "reportVersionAtImport": {
+        "visual": "2.8.0",
+        "report": "3.2.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "koko.json",
+      "reportVersionAtImport": {
+        "visual": "2.8.0",
+        "report": "3.2.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY26SU04",
+          "path": "BaseThemes/CY26SU04.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "koko.json",
+          "path": "koko.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "hero_bg.png",
+          "path": "hero_bg.png",
+          "type": "Image"
+        },
+        {
+          "name": "ic_bolt_0d9488.svg",
+          "path": "ic_bolt_0d9488.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_bolt_f59e0b_22.svg",
+          "path": "ic_bolt_f59e0b_22.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_box_0f1b2d.svg",
+          "path": "ic_box_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_check_0f1b2d.svg",
+          "path": "ic_check_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_coin_0d9488.svg",
+          "path": "ic_coin_0d9488.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_drop_475569.svg",
+          "path": "ic_drop_475569.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_flame_0f1b2d.svg",
+          "path": "ic_flame_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_flame_475569.svg",
+          "path": "ic_flame_475569.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_flame_94a3b8.svg",
+          "path": "ic_flame_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_flame_f59e0b.svg",
+          "path": "ic_flame_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_home_94a3b8.svg",
+          "path": "ic_home_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_home_f59e0b.svg",
+          "path": "ic_home_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_leaf_0d9488.svg",
+          "path": "ic_leaf_0d9488.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_link_94a3b8.svg",
+          "path": "ic_link_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_link_b45309.svg",
+          "path": "ic_link_b45309.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_link_f59e0b.svg",
+          "path": "ic_link_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_list_0f1b2d.svg",
+          "path": "ic_list_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_loaf_0f1b2d.svg",
+          "path": "ic_loaf_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_shield_94a3b8.svg",
+          "path": "ic_shield_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_shield_b45309.svg",
+          "path": "ic_shield_b45309.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_shield_f59e0b.svg",
+          "path": "ic_shield_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_trend_94a3b8.svg",
+          "path": "ic_trend_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_trend_f59e0b.svg",
+          "path": "ic_trend_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_wheat_0f1b2d_2.svg",
+          "path": "ic_wheat_0f1b2d_2.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ic_wheat_f59e0b.svg",
+          "path": "ic_wheat_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "insight_bg.png",
+          "path": "insight_bg.png",
+          "type": "Image"
+        },
+        {
+          "name": "ring_0d9488.svg",
+          "path": "ring_0d9488.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ring_0f1b2d.svg",
+          "path": "ring_0f1b2d.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ring_475569.svg",
+          "path": "ring_475569.svg",
+          "type": "Image"
+        },
+        {
+          "name": "ring_f59e0b.svg",
+          "path": "ring_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_0d9488.svg",
+          "path": "sw_0d9488.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_2dd4bf.svg",
+          "path": "sw_2dd4bf.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_475569.svg",
+          "path": "sw_475569.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_8394ad.svg",
+          "path": "sw_8394ad.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_94a3b8.svg",
+          "path": "sw_94a3b8.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_b45309.svg",
+          "path": "sw_b45309.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_cdedea.svg",
+          "path": "sw_cdedea.svg",
+          "type": "Image"
+        },
+        {
+          "name": "sw_f59e0b.svg",
+          "path": "sw_f59e0b.svg",
+          "type": "Image"
+        },
+        {
+          "name": "hero_bg_m34_109_771_169.png",
+          "path": "hero_bg_m34_109_771_169.png",
+          "type": "Image"
+        },
+        {
+          "name": "hero_bg_m34_185_771_245.png",
+          "path": "hero_bg_m34_185_771_245.png",
+          "type": "Image"
+        },
+        {
+          "name": "rect_0d9488_2x12_r0.svg",
+          "path": "rect_0d9488_2x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_0f172a_2x12_r0.svg",
+          "path": "rect_0f172a_2x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_475569_2x12_r0.svg",
+          "path": "rect_475569_2x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_e2e8f0_210x1_r0.svg",
+          "path": "rect_e2e8f0_210x1_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_e6f6f4_31.125x17_r8.5.svg",
+          "path": "rect_e6f6f4_31.125x17_r8.5.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_eef1f5_37.125x17_r8.5.svg",
+          "path": "rect_eef1f5_37.125x17_r8.5.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_f59e0b_2x12_r0.svg",
+          "path": "rect_f59e0b_2x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_f59e0b_2x14_r0.svg",
+          "path": "rect_f59e0b_2x14_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_fef3e2_37.125x17_r8.5.svg",
+          "path": "rect_fef3e2_37.125x17_r8.5.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_ffffff_173.2x22_r0.svg",
+          "path": "rect_ffffff_173.2x22_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_ffffff_222x4.5_r0.svg",
+          "path": "rect_ffffff_222x4.5_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_ffffff_223.5x12_r0.svg",
+          "path": "rect_ffffff_223.5x12_r0.svg",
+          "type": "Image"
+        },
+        {
+          "name": "rect_ffffff_392x21_r0.svg",
+          "path": "rect_ffffff_392x21_r0.svg",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

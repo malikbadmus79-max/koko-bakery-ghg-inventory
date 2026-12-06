@@ -1,0 +1,55 @@
+/// Published ranges of ingredient factors, kg CO2e/kg (docs/dashboard_spec.md, page 2). The value used is dim_line[factor] for the same line.
+table factor_ranges
+	lineageTag: b435a307-52ce-469a-82f1-5590ca769a3c
+
+	column ingredient
+		dataType: string
+		lineageTag: 74273089-1260-46c6-8193-fcbf22b69558
+		summarizeBy: none
+		sourceColumn: ingredient
+
+		annotation SummarizationSetBy = User
+
+	column line
+		dataType: string
+		lineageTag: 5ebe90ee-86c6-4b5f-916e-f1c4c0286261
+		summarizeBy: none
+		sourceColumn: line
+
+		annotation SummarizationSetBy = User
+
+	column low
+		dataType: double
+		lineageTag: 58689377-97e4-4165-90de-d772664fe209
+		summarizeBy: none
+		sourceColumn: low
+
+		annotation SummarizationSetBy = User
+
+	column high
+		dataType: double
+		lineageTag: 2833d15f-4c7a-4d2f-a238-5894839f2c0f
+		summarizeBy: none
+		sourceColumn: high
+
+		annotation SummarizationSetBy = User
+
+	column sort
+		dataType: int64
+		lineageTag: 98bea24f-12cd-49c1-8f8e-7f2922260804
+		summarizeBy: none
+		sourceColumn: sort
+
+		annotation SummarizationSetBy = User
+
+	partition factor_ranges = m
+		mode: import
+		source =
+				let
+				    Source = #table({"ingredient", "line", "low", "high", "sort"}, {{"Wheat flour", "3.1a", 0.79, 1.57, 1}, {"Sugar", "3.1b", 0.75, 3.2, 2}, {"Margarine", "3.1c", 2.0, 6.65, 3}, {"Fresh yeast (proxy)", "3.1d", 0.5, 3.0, 4}}),
+				    Typed = Table.TransformColumnTypes(Source, {{"ingredient", type text}, {"line", type text}, {"low", type number}, {"high", type number}, {"sort", Int64.Type}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

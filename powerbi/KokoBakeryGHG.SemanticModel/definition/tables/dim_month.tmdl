@@ -1,0 +1,59 @@
+table dim_month
+	lineageTag: 95025650-a103-4567-8226-edd5ec829219
+
+	column month
+		dataType: string
+		lineageTag: 1e18eb76-f6c0-4ece-ad5f-235ce47d2831
+		summarizeBy: none
+		sourceColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column month_name
+		dataType: string
+		lineageTag: 6a6ba849-e22a-498a-8b94-a79004207081
+		summarizeBy: none
+		sourceColumn: month_name
+		sortByColumn: month
+
+		annotation SummarizationSetBy = User
+
+	column month_start
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 7c304e08-ec6a-4ac0-b743-0808792321c4
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = User
+
+	column production_days
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e48a936-5ac1-4733-a938-fb430e0683a0
+		summarizeBy: none
+		sourceColumn: production_days
+
+		annotation SummarizationSetBy = User
+
+	column loaves
+		dataType: int64
+		formatString: 0
+		lineageTag: 12e60d44-7b1b-4f97-b901-7734993af5fb
+		summarizeBy: none
+		sourceColumn: loaves
+
+		annotation SummarizationSetBy = User
+
+	partition dim_month = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\dim_month.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"month", type text}, {"month_name", type text}, {"month_start", type date}, {"production_days", Int64.Type}, {"loaves", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

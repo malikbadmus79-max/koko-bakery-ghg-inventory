@@ -1,0 +1,90 @@
+table fact_abatement
+	lineageTag: 87ac8897-a1e6-48c2-9b80-1bcc242153cc
+
+	column option
+		dataType: string
+		lineageTag: 7a1f5510-1f29-4d9b-84c3-3b99120478f7
+		summarizeBy: none
+		sourceColumn: option
+
+		annotation SummarizationSetBy = User
+
+	column scope
+		dataType: string
+		lineageTag: 2bfc55c8-ab60-4347-9170-85bf7056d0c2
+		summarizeBy: none
+		sourceColumn: scope
+
+		annotation SummarizationSetBy = User
+
+	column tCO2e_avoided
+		dataType: double
+		lineageTag: ecf104ff-c69d-4a02-83b0-9bcd91782738
+		summarizeBy: none
+		sourceColumn: tCO2e_avoided
+
+		annotation SummarizationSetBy = User
+
+	column capex_ngn_m
+		dataType: double
+		lineageTag: 79245273-b172-4e24-a36a-1ca28f95cc2d
+		summarizeBy: none
+		sourceColumn: capex_ngn_m
+
+		annotation SummarizationSetBy = User
+
+	column life_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 8de3b3fc-c131-442f-8f62-85dbac041433
+		summarizeBy: none
+		sourceColumn: life_years
+
+		annotation SummarizationSetBy = User
+
+	column annual_cost_ngn_m
+		dataType: double
+		lineageTag: d8aa86a2-740f-4718-b6eb-71895399e7de
+		summarizeBy: none
+		sourceColumn: annual_cost_ngn_m
+
+		annotation SummarizationSetBy = User
+
+	column ngn_per_tCO2e
+		dataType: double
+		lineageTag: 21f49604-b8ac-485d-bea7-fa1cc4a9d09f
+		summarizeBy: none
+		sourceColumn: ngn_per_tCO2e
+
+		annotation SummarizationSetBy = User
+
+	column note
+		dataType: string
+		lineageTag: 73225e03-46a3-41fe-98fb-fe5b0e622d12
+		summarizeBy: none
+		sourceColumn: note
+
+		annotation SummarizationSetBy = User
+
+	column option_short
+		dataType: string
+		lineageTag: ba82dc5c-eecc-4408-b126-e9e87aba3972
+		summarizeBy: none
+		sourceColumn: option_short
+
+		annotation SummarizationSetBy = User
+
+	partition fact_abatement = m
+		mode: import
+		source =
+				let
+				    Labels = [#"Thinner bread bags (6 g to 5 g)" = "Thinner bread bags", #"Cut unsold bread from 3% to 2%" = "Less unsold bread", #"Oven efficiency (scheduling, burner tuning)" = "Oven efficiency", #"Recipe: sugar from 10% to 8% of flour" = "Less sugar in recipe", #"Oven fuel switch: diesel to LPG" = "Ovens: diesel to LPG", #"Solar + battery to replace the generator" = "Solar for generator", #"Delivery route planning" = "Route planning", #"Refrigerant leak checks" = "Refrigerant leak checks", #"Electric tricycles (6)" = "Electric tricycles"],
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\fact_abatement.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"option", type text}, {"scope", type text}, {"tCO2e_avoided", type number}, {"capex_ngn_m", type number}, {"life_years", Int64.Type}, {"annual_cost_ngn_m", type number}, {"ngn_per_tCO2e", type number}, {"note", type text}}, "en-US"),
+				    Added0 = Table.AddColumn(Typed, "option_short", each Record.FieldOrDefault(Labels, [option], [option]), type text)
+				in
+				    Added0
+
+	annotation PBI_ResultType = Table
+

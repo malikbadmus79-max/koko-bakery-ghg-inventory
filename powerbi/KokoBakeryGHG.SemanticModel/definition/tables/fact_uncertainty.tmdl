@@ -1,0 +1,55 @@
+table fact_uncertainty
+	lineageTag: 812e67a7-069a-4f80-8b2f-449cdf8bc684
+
+	column item
+		dataType: string
+		lineageTag: 65f4151a-4ebb-43ae-a679-b48a0f023fa0
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = User
+
+	column central
+		dataType: double
+		lineageTag: b4d1d812-54cc-413f-81a3-2ba114fa4195
+		summarizeBy: none
+		sourceColumn: central
+
+		annotation SummarizationSetBy = User
+
+	column 'p2.5'
+		dataType: double
+		lineageTag: 56dcae0b-91a4-49ed-b19d-dca870632c9e
+		summarizeBy: none
+		sourceColumn: p2.5
+
+		annotation SummarizationSetBy = User
+
+	column median
+		dataType: double
+		lineageTag: 49eef8f5-79bf-4d34-ba76-27c9926475a5
+		summarizeBy: none
+		sourceColumn: median
+
+		annotation SummarizationSetBy = User
+
+	column 'p97.5'
+		dataType: double
+		lineageTag: ad93d392-8894-4aac-85d6-caea140f6f8b
+		summarizeBy: none
+		sourceColumn: p97.5
+
+		annotation SummarizationSetBy = User
+
+	partition fact_uncertainty = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "data\powerbi\fact_uncertainty.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"item", type text}, {"central", type number}, {"p2.5", type number}, {"median", type number}, {"p97.5", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

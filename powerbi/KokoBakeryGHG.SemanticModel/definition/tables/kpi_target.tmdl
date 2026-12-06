@@ -1,0 +1,32 @@
+table kpi_target
+	lineageTag: ea99c02e-2ae4-411e-b770-e72332172c61
+
+	column item
+		dataType: string
+		lineageTag: 13b4baa6-41c9-408b-861a-7f11309d5d80
+		summarizeBy: none
+		sourceColumn: item
+
+		annotation SummarizationSetBy = User
+
+	column value
+		dataType: double
+		lineageTag: 724fae8f-d5ee-4f6b-aa6f-92d702852ce6
+		summarizeBy: none
+		sourceColumn: value
+
+		annotation SummarizationSetBy = User
+
+	partition kpi_target = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ProjectFolder & "outputs\target.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Renamed = Table.RenameColumns(Promoted, {{Table.ColumnNames(Promoted){0}, "item"}}),
+				    Typed = Table.TransformColumnTypes(Renamed, {{"item", type text}, {"value", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
